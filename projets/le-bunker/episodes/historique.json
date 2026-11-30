@@ -75,8 +75,8 @@
     "numero": 2,
     "titre": "La chambre des derniers",
     "format": "test / mise à l'épreuve",
-    "accroche_type": "aveu",
-    "cliff_type": "révélation coupée",
+    "accroche_type": "menace",
+    "cliff_type": "retour inattendu",
     "centre": "kevin",
     "lieu_principal": "terrain_bunker",
     "lieux": [
@@ -85,32 +85,31 @@
       "vestiaire_z"
     ],
     "fils_avances": [
-      "arthur",
-      "rang",
       "passe",
-      "moins_de_buts"
+      "rang",
+      "damien_coloc"
     ],
     "revele": [],
     "temps_parole": {
-      "leo": 9,
-      "jules": 6,
-      "bertrand": 7,
-      "kevin": 11,
-      "damien": 3
+      "kevin": 12,
+      "leo": 10,
+      "bertrand": 5,
+      "jules": 4,
+      "damien": 5
     },
     "repliques": [
-      "Le lion qui m'a humilié ? Je l'ai fumé.",
-      "Devant tout le dortoir ! Ça, c'est fou !",
+      "Je te passerai jamais le ballon. Même si on perd.",
+      "Si on perd, on arrête tous le foot !",
       "Vous êtes les onze derniers du classement.",
       "Alors maintenant, vous êtes une équipe.",
       "Avec Kévin ?!",
       "Ce soir, vous affrontez la chambre 7.",
       "Si vous perdez, vous êtes tous éliminés. Adieu le foot pro.",
-      "Et celui qui marque le moins… rentre aussi.",
-      "Le moins de buts… rentre ?!",
-      "Alors moi, je passe à personne.",
-      "Et si on perd, on rentre tous, génie.",
-      "Je perdrai pas.",
+      "Sauf celui qui aura marqué le plus.",
+      "Le meilleur buteur… reste ?!",
+      "Le meilleur buteur, ce sera moi. Point.",
+      "Et l'équipe, elle rentre à la maison ?",
+      "L'équipe, c'est moi.",
       "Onze joueurs, zéro passe. Des touristes !",
       "Les derniers, ça touche pas le ballon.",
       "Kévin, je suis seul !",
@@ -119,24 +118,24 @@
       "Toi, le trois cents, t'as touché zéro ballon !",
       "Parce que personne me la passe !",
       "Si on perd, c'est ta faute.",
-      "Si on perd, toi aussi tu rentres.",
+      "Toi aussi, t'as zéro but. Tu rentres avec nous.",
       "Les gars… on se fait des passes, ou on rentre tous ?",
       "Bon… Une passe. Une seule.",
       "Ma passe, ton but ! Ça, c'est fou !",
       "Deux partout ! On y croit !",
       "Le dernier but, il est pour moi !",
-      "Kévin ! Moi, j'ai zéro but !",
+      "Kévin ! Le gardien t'attend !",
       "Pas mon problème !",
       "Alors je me sers.",
       "Ça touche pas le ballon, les derniers ? Raté.",
       "Trois-deux… contre les derniers ?!",
       "On a gagné ! On reste tous !",
       "Il m'a volé mon but… mais bien joué.",
-      "Félicitations.",
-      "Maintenant… celui qui a marqué le moins.",
-      "On a gagné, non ?!"
+      "La chambre 7 est éliminée. Sauf son meilleur buteur.",
+      "Salut, les colocs. Je dors où ?",
+      "Toi… ici ?!"
     ],
-    "resume": "Léo savoure l'élimination d'Arthur. Le corbeau : vous êtes les 11 derniers, donc une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés, et celui qui marque le moins rentre aussi. Personne ne passe, 0-2, Damien les humilie. Clash à la mi-temps, ils se réveillent et reviennent à 2-2. À la dernière seconde, Léo, à zéro but, vole le ballon à Kévin et marque : 3-2. Fête au vestiaire, jusqu'à ce que le corbeau rappelle : maintenant, celui qui a marqué le moins…",
-    "fin": "Le corbeau : « Maintenant… celui qui a marqué le moins. » Jules : « On a gagné, non ?! »"
+    "resume": "Kévin refuse de passer le ballon à Léo, même si l'équipe perd. Le corbeau : les 11 derniers du classement forment une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés, sauf le meilleur buteur. Personne ne passe, 0-2, Damien les humilie. Clash à la mi-temps, ils se réveillent : 2-2. À la dernière seconde, Léo vole le ballon à Kévin et marque : 3-2, la fête. La chambre 7 est éliminée… sauf son meilleur buteur, Damien, qui s'installe chez eux.",
+    "fin": "Damien, sac sur l'épaule à la porte du vestiaire : « Salut, les colocs. Je dors où ? »"
   }
 ]

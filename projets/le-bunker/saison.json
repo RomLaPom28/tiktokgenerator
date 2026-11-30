@@ -11,12 +11,12 @@
     {
       "n": 2,
       "format": "test / mise à l'épreuve",
-      "pitch": "Léo savoure l'élimination d'Arthur. Le corbeau : vous êtes 11, donc une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés ; celui qui marque le moins rentre aussi. Personne ne passe, 0-2. À la mi-temps ils se réveillent, 2-2, Léo (0 but) vole le ballon à Kévin : 3-2, la fête. Le corbeau : maintenant, celui qui a le moins marqué…"
+      "pitch": "Kévin refuse de passer à Léo, même si l'équipe perd. Le corbeau : les 11 derniers forment une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés sauf le meilleur buteur. Personne ne passe, 0-2. Réveil à la mi-temps, 2-2, Léo vole le ballon à Kévin : 3-2, la fête. La chambre 7 est éliminée… sauf Damien, qui s'installe chez eux."
     },
     {
       "n": 3,
       "format": "trahison ultime",
-      "pitch": "La règle tombe : parmi ceux qui n'ont pas marqué, un seul rentre. Départage sous tension, Mathis vend des informations pour se sauver. Baptiste refuse toujours de sprinter."
+      "pitch": "Damien, nouveau coloc, veut prendre le contrôle de la chambre. Il achète Mathis, qui vend les tactiques de l'équipe contre des points de classement. Léo le démasque grâce à sa lecture du jeu."
     },
     {
       "n": 4,
@@ -86,9 +86,9 @@
       "texte": "si le Bunker perd son match final, le centre ferme et tous les joueurs sont bannis de l'équipe de France"
     },
     {
-      "id": "moins_de_buts",
+      "id": "damien_coloc",
       "statut": "ouvert",
-      "texte": "Règle du match des chambres : celui qui a le moins marqué est éliminé, même après la victoire ; le corbeau va l'appliquer"
+      "texte": "Damien, meilleur buteur de la chambre 7 éliminée, a été sauvé et s'installe dans la chambre de Léo"
     }
   ]
 }

@@ -2,37 +2,36 @@
   "numero": 2,
   "titre": "La chambre des derniers",
   "format": "test / mise à l'épreuve",
-  "accroche_type": "aveu",
-  "cliff_type": "révélation coupée",
+  "accroche_type": "menace",
+  "cliff_type": "retour inattendu",
   "centre": "kevin",
-  "texte_accroche": "Le lion ? Je l'ai fumé.",
+  "texte_accroche": "Perdre, plutôt que lui faire une passe.",
   "question_milieu": {
     "plan": 8,
     "texte": "Toi, tu ferais la passe ou tu gardes le ballon ? 🤔"
   },
   "vote_question": "Léo avait le droit de voler le ballon à Kévin ?",
   "fils_avances": [
-    "arthur",
-    "rang",
     "passe",
-    "moins_de_buts"
+    "rang",
+    "damien_coloc"
   ],
   "revele": [],
-  "reprend": "Fin de l'épisode 1 : Léo élimine Arthur au jeu du chat. Plan 1 : le lendemain, Léo savoure devant le lit vide d'Arthur.",
+  "reprend": "Suite de l'épisode 1 : il reste 11 joueurs dans la chambre de Léo après l'élimination d'Arthur. Le hook ne demande pas d'avoir vu l'épisode 1.",
   "moteur": {
-    "desir": "Léo et sa chambre veulent gagner pour ne pas être tous éliminés, et Léo doit marquer pour ne pas être le pire buteur",
+    "desir": "gagner le match pour que les 11 restent au Bunker",
     "injustice": "Kévin refuse de passer le ballon à Léo, et Damien humilie la chambre des derniers devant tout le Bunker",
     "antagoniste": "Damien, crocodile capitaine de la chambre 7 ; Kévin dans l'équipe ; le corbeau qui invente les règles",
-    "enjeu_chiffre": "défaite = 11 éliminés ; moins de buts = éliminé ; 0-2, 2-2, 3-2 ; Léo 0 but",
+    "enjeu_chiffre": "défaite = 11 éliminés sauf le meilleur buteur ; 0-2, 2-2, 3-2 ; dernière seconde",
     "force_cachee": "Léo lit le jeu et prend le ballon à Kévin au moment exact",
     "payoff": "Léo vole le ballon à Kévin, marque à la dernière seconde (3-2) et renvoie à Damien sa phrase",
     "callback": "ça touche pas le ballon",
-    "kicker": "en pleine fête, le corbeau rappelle que celui qui a le moins marqué va être éliminé"
+    "kicker": "la chambre 7 perd, mais son meilleur buteur Damien est sauvé et s'installe dans la chambre de Léo"
   },
   "hooks_alternatifs": [
-    "Hier, j'ai éliminé la star qui m'avait humilié. Ce soir, c'est mon tour.",
-    "Si on perd ce soir, on rentre tous. Et personne veut me passer le ballon.",
-    "Le lion m'a traité de passeur. Il est rentré chez lui."
+    "Si on perd ce soir, on arrête tous le foot. Et personne veut me passer le ballon.",
+    "Ce soir, seul le meilleur buteur est sûr de rester. Alors personne fait de passe.",
+    "Mon coéquipier préfère perdre plutôt que de me passer le ballon."
   ],
   "recettes_utilisees": [
     "Moteur d'histoire : payoff par la phrase du méchant (callback)",
@@ -51,49 +50,48 @@
       "cadrage": "PR",
       "angle": "face",
       "camera": "crash_zoom",
-      "comprendre": "Léo savoure : hier soir il a éliminé Arthur, le lion qui l'avait humilié, et son lit est vide.",
+      "comprendre": "Deux coéquipiers se déchirent : l'un refuse de passer le ballon même si l'équipe perd, et perdre veut dire la fin de leur carrière.",
       "persos": [
         {
-          "id": "jules",
+          "id": "kevin",
           "place": "gauche",
-          "jeu": "assis sur le lit vide du lion, rebondit dessus en riant"
+          "jeu": "bras croisés, mâchoire en avant, défenses visibles, regard de défi"
         },
         {
           "id": "leo",
           "place": "droite",
-          "jeu": "debout, bras croisés, sourire froid de vainqueur, yeux orange vif"
+          "jeu": "face à lui, poings serrés, oreilles plaquées"
         }
       ],
-      "detail_image": "le lit où est assis le singe a les draps défaits, une petite chaîne dorée oubliée sur l'oreiller",
       "timeline": [
         {
           "t": "0-3",
-          "action": "le renard sourit froidement en regardant le lit vide",
-          "son": "néons qui grésillent"
+          "action": "le sanglier se penche vers le renard, nez à nez",
+          "son": "grognement"
         },
         {
           "t": "3-6",
-          "action": "le petit singe rebondit sur le lit en applaudissant avec les pieds",
-          "son": "grincement de lit, rire de hyène"
+          "action": "le renard ne recule pas et le pointe du doigt",
+          "son": "néons qui grésillent"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-2.8",
-          "parle": "leo",
-          "fonction": "aveu",
-          "emotion": "froid, fier, sourire en coin",
-          "texte": "Le lion qui m'a humilié ? Je l'ai fumé."
+          "t": "0.2-3.0",
+          "parle": "kevin",
+          "fonction": "menace",
+          "emotion": "grogne, à deux centimètres",
+          "texte": "Je te passerai jamais le ballon. Même si on perd."
         },
         {
-          "t": "3.1-5.6",
-          "parle": "jules",
-          "fonction": "reaction",
-          "emotion": "aigu, surexcité",
-          "texte": "Devant tout le dortoir ! Ça, c'est fou !"
+          "t": "3.3-5.8",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "crie, incrédule",
+          "texte": "Si on perd, on arrête tous le foot !"
         }
       ],
-      "texte_ecran": "ARTHUR · ÉLIMINÉ PAR LÉO"
+      "texte_ecran": "KÉVIN · LE RAGEUX"
     },
     {
       "n": 2,
@@ -148,7 +146,7 @@
           "hors_champ": true
         }
       ],
-      "texte_ecran": "11 JOUEURS = 1 ÉQUIPE"
+      "texte_ecran": "UNE HEURE PLUS TÔT"
     },
     {
       "n": 3,
@@ -159,7 +157,7 @@
       "cadrage": "PE",
       "angle": "contre_plongee",
       "camera": "panoramique",
-      "comprendre": "Deux règles : si l'équipe perd, les 11 sont éliminés ; et celui qui marque le moins est éliminé aussi.",
+      "comprendre": "La règle : si l'équipe perd, tout le monde est éliminé, sauf le meilleur buteur. Donc chacun veut marquer lui-même.",
       "persos": [
         {
           "id": "bertrand",
@@ -186,7 +184,7 @@
           },
           {
             "id": "kevin",
-            "jeu": "yeux écarquillés, bouche ouverte"
+            "jeu": "sourire mauvais, il regarde déjà le renard de haut"
           },
           {
             "id": "leo",
@@ -206,7 +204,7 @@
         },
         {
           "t": "7-10",
-          "action": "le sanglier écarquille les yeux, bouche ouverte",
+          "action": "le sanglier sourit d'un air mauvais",
           "son": "note grave"
         }
       ],
@@ -226,21 +224,21 @@
           "texte": "Si vous perdez, vous êtes tous éliminés. Adieu le foot pro."
         },
         {
-          "t": "5.8-8.0",
+          "t": "5.8-7.8",
           "parle": "bertrand",
           "fonction": "menace",
           "emotion": "lent, presque amusé",
-          "texte": "Et celui qui marque le moins… rentre aussi."
+          "texte": "Sauf celui qui aura marqué le plus."
         },
         {
           "t": "8.2-9.8",
           "parle": "kevin",
           "fonction": "reaction",
-          "emotion": "choqué, aigu",
-          "texte": "Le moins de buts… rentre ?!"
+          "emotion": "yeux qui brillent",
+          "texte": "Le meilleur buteur… reste ?!"
         }
       ],
-      "texte_ecran": "DÉFAITE = TOUS DEHORS · MOINS DE BUTS = DEHORS"
+      "texte_ecran": "DÉFAITE = TOUS DEHORS · SAUF LE MEILLEUR BUTEUR"
     },
     {
       "n": 4,
@@ -251,7 +249,7 @@
       "cadrage": "PT",
       "angle": "profil",
       "camera": "epaule",
-      "comprendre": "Comme celui qui marque le moins est éliminé, chacun décide de garder le ballon pour lui.",
+      "comprendre": "Kévin veut être le meilleur buteur pour être sûr de rester : il ne passera à personne, même si l'équipe coule.",
       "persos": [
         {
           "id": "kevin",
@@ -277,28 +275,28 @@
       ],
       "dialogues": [
         {
-          "t": "0.2-1.9",
+          "t": "0.2-2.2",
           "parle": "kevin",
           "fonction": "attaque",
-          "emotion": "hurle, débit mitraillette",
-          "texte": "Alors moi, je passe à personne."
+          "emotion": "sûr de lui, débit mitraillette",
+          "texte": "Le meilleur buteur, ce sera moi. Point."
         },
         {
-          "t": "2.2-4.7",
+          "t": "2.5-4.7",
           "parle": "leo",
           "fonction": "riposte",
           "emotion": "sec, ironique",
-          "texte": "Et si on perd, on rentre tous, génie."
+          "texte": "Et l'équipe, elle rentre à la maison ?"
         },
         {
-          "t": "5.0-5.9",
+          "t": "4.9-6.0",
           "parle": "kevin",
           "fonction": "menace",
           "emotion": "grogne",
-          "texte": "Je perdrai pas."
+          "texte": "L'équipe, c'est moi."
         }
       ],
-      "texte_ecran": "KÉVIN · LE RAGEUX"
+      "texte_ecran": "CHACUN VEUT ÊTRE LE MEILLEUR BUTEUR"
     },
     {
       "n": 5,
@@ -495,11 +493,11 @@
           "texte": "Si on perd, c'est ta faute."
         },
         {
-          "t": "7.0-9.0",
+          "t": "7.0-9.5",
           "parle": "leo",
           "fonction": "riposte",
           "emotion": "froid",
-          "texte": "Si on perd, toi aussi tu rentres."
+          "texte": "Toi aussi, t'as zéro but. Tu rentres avec nous."
         }
       ]
     },
@@ -614,7 +612,7 @@
       "cadrage": "PE",
       "angle": "dos",
       "camera": "ralenti",
-      "comprendre": "Dernière seconde : Léo, seul à zéro but, risque d'être éliminé. Kévin refuse de passer, Léo lui prend le ballon et tire.",
+      "comprendre": "Dernière seconde à 2-2 : Kévin veut le but pour lui, Léo voit que le gardien va l'arrêter, lui prend le ballon et tire.",
       "persos": [
         {
           "id": "kevin",
@@ -666,11 +664,11 @@
           "texte": "Le dernier but, il est pour moi !"
         },
         {
-          "t": "2.5-4.4",
+          "t": "2.5-4.1",
           "parle": "leo",
-          "fonction": "aveu",
-          "emotion": "crie, désespéré",
-          "texte": "Kévin ! Moi, j'ai zéro but !"
+          "fonction": "revelation",
+          "emotion": "crie",
+          "texte": "Kévin ! Le gardien t'attend !"
         },
         {
           "t": "4.6-5.7",
@@ -798,60 +796,64 @@
       "duree": 6,
       "lieu": "vestiaire_z",
       "lumiere": "nuit_lampe",
-      "cadrage": "GP",
+      "cadrage": "PT",
       "angle": "face",
       "camera": "travelling_avant",
-      "comprendre": "La fête s'arrête : la règle tient toujours, celui qui a le moins marqué va être éliminé.",
+      "comprendre": "La règle s'applique aux perdants : la chambre 7 est éliminée sauf son meilleur buteur, Damien, qui vient vivre avec l'équipe de Léo.",
       "persos": [
         {
-          "id": "bertrand",
-          "place": "ecran",
-          "jeu": "en gros plan sur l'écran mural fissuré du vestiaire, nouille qui pend du bec, lunettes qui brillent"
+          "id": "damien",
+          "place": "gauche",
+          "jeu": "dans l'encadrement de la porte du vestiaire, sac de sport sur l'épaule, sourire plein de dents, dent en or"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "se retourne vers la porte, mâchoire qui tombe"
         }
       ],
-      "texte_decor": "en bas de l'écran : « MOINS DE BUTS = ÉLIMINÉ »",
       "timeline": [
         {
           "t": "0-3",
-          "action": "le corbeau aspire lentement une nouille",
-          "son": "aspiration de nouille, la fête se coupe net"
+          "action": "le crocodile s'appuie au cadre de la porte, sourire aux lèvres",
+          "son": "la fête se coupe net"
         },
         {
           "t": "3-6",
-          "action": "il penche la tête à 90 degrés"
+          "action": "il laisse tomber son sac par terre",
+          "son": "sac qui tombe lourdement, note grave"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-1.4",
-          "parle": "bertrand",
-          "fonction": "reaction",
-          "emotion": "monocorde",
-          "texte": "Félicitations."
+          "t": "0.2-2.7",
+          "parle": "damien",
+          "fonction": "revelation",
+          "emotion": "ravi, traînant",
+          "texte": "La chambre 7 est éliminée. Sauf son meilleur buteur."
         },
         {
-          "t": "1.8-4.2",
-          "parle": "bertrand",
+          "t": "2.9-4.8",
+          "parle": "damien",
           "fonction": "menace",
-          "emotion": "murmure glacial",
-          "texte": "Maintenant… celui qui a marqué le moins."
+          "emotion": "gros sourire",
+          "texte": "Salut, les colocs. Je dors où ?"
         },
         {
-          "t": "4.5-5.9",
-          "parle": "jules",
+          "t": "5.1-5.9",
+          "parle": "leo",
           "fonction": "reaction",
-          "emotion": "aigu, la voix qui casse",
-          "texte": "On a gagné, non ?!",
-          "hors_champ": true
+          "emotion": "choqué",
+          "texte": "Toi… ici ?!"
         }
       ],
       "texte_ecran": "PARTIE 3 ?"
     }
   ],
-  "resume": "Léo savoure l'élimination d'Arthur. Le corbeau : vous êtes les 11 derniers, donc une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés, et celui qui marque le moins rentre aussi. Personne ne passe, 0-2, Damien les humilie. Clash à la mi-temps, ils se réveillent et reviennent à 2-2. À la dernière seconde, Léo, à zéro but, vole le ballon à Kévin et marque : 3-2. Fête au vestiaire, jusqu'à ce que le corbeau rappelle : maintenant, celui qui a marqué le moins…",
-  "fin": "Le corbeau : « Maintenant… celui qui a marqué le moins. » Jules : « On a gagné, non ?! »",
+  "resume": "Kévin refuse de passer le ballon à Léo, même si l'équipe perd. Le corbeau : les 11 derniers du classement forment une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés, sauf le meilleur buteur. Personne ne passe, 0-2, Damien les humilie. Clash à la mi-temps, ils se réveillent : 2-2. À la dernière seconde, Léo vole le ballon à Kévin et marque : 3-2, la fête. La chambre 7 est éliminée… sauf son meilleur buteur, Damien, qui s'installe chez eux.",
+  "fin": "Damien, sac sur l'épaule à la porte du vestiaire : « Salut, les colocs. Je dors où ? »",
   "titre_couverture": "Les derniers contre tous",
-  "legende": "Partie 2 · Les 11 derniers du Bunker deviennent une équipe. S'ils perdent, ils sont tous éliminés. Et celui qui marque le moins rentre aussi… alors personne ne fait de passe 😳",
+  "legende": "Partie 2 · Ce soir, l'équipe qui perd est éliminée. Sauf son meilleur buteur. Alors personne ne veut faire de passe… 😳",
   "hashtags": [
     "#foot",
     "#animation",
