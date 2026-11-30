@@ -215,20 +215,20 @@
       "id": "romain",
       "nom": "Romain",
       "animal": "paresseux",
-      "etiquette": "le grand paresseux gris",
+      "etiquette": "le grand paresseux blanc",
       "arrive": 4,
       "arme": "le contrôle parfait : il amortit n'importe quel ballon comme un coussin",
-      "adn": "Romain, jeune paresseux de 18 ans, très grand et mou, pelage gris-beige ébouriffé, masque brun autour des yeux mi-clos, longues griffes, toujours une console de jeu à la main",
+      "adn": "Romain, jeune paresseux de 18 ans, très grand et mou, pelage blanc cassé ébouriffé, masque gris clair autour des yeux mi-clos, longues griffes, toujours une console de jeu à la main",
       "tenues": {
         "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 45 »"
       },
       "voix": "voix de jeune homme de 18 ans, lente, endormie, soupire entre chaque mot",
-      "caractere": "génie qui a commencé le foot il y a six mois, trouve tout « relou »",
-      "objectif": "trouver quelque chose qui l'amuse vraiment",
+      "caractere": "génie qui a commencé le foot il y a six mois, n'a jamais perdu un match ni transpiré, trouve tout « relou », joue à moitié allongé",
+      "objectif": "trouver enfin quelqu'un qui le surprend",
       "secret": "il ne joue que parce que Victor le lui a demandé",
       "tics": [
         "bâille",
-        "s'endort debout",
+        "s'endort n'importe où, même sur la pelouse",
         "dit « relou » en soupirant"
       ],
       "replique_fetiche": "Trop relou…",
@@ -240,19 +240,19 @@
       "animal": "lévrier afghan",
       "etiquette": "le lévrier aux longs poils violets",
       "arrive": 4,
-      "arme": "le caméléon : il copie le style de n'importe quel joueur",
+      "arme": "excellent partout : il fait tout à 90 %, et plus tard il copiera le style de n'importe quel joueur",
       "adn": "Victor, jeune lévrier afghan de 18 ans, élancé, long pelage soyeux violet pâle qui tombe comme une chevelure, museau fin, montre dorée au poignet, sourire de fils riche",
       "tenues": {
         "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 38 »"
       },
       "voix": "voix de jeune homme de 18 ans, élégante, sûre d'elle, un peu snob",
-      "caractere": "fils de milliardaire, brillant, a tout eu sauf la gloire",
+      "caractere": "fils de milliardaire, a tout réussi sans effort et s'ennuyait, jusqu'au jour où il a trouvé Romain ; snob avec les autres",
       "objectif": "gagner la Coupe du monde avec Romain",
       "secret": "il a peur que Romain n'ait plus besoin de lui",
       "tics": [
+        "appelle Romain « mon trésor »",
         "remet son pelage en arrière",
-        "regarde sa montre",
-        "claque des doigts"
+        "regarde sa montre dorée"
       ],
       "replique_fetiche": "Moi, j'achète pas. Je gagne.",
       "ref": "refs/victor.png"

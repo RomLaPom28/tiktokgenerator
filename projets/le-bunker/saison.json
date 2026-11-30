@@ -15,23 +15,23 @@
     },
     {
       "n": 3,
-      "format": "trahison ultime",
-      "pitch": "Damien, nouveau coloc, veut prendre le contrôle de la chambre. Il achète Mathis, qui vend les tactiques de l'équipe contre des points de classement. Léo le démasque grâce à sa lecture du jeu."
+      "format": "évènement public",
+      "pitch": "Dernier match de la première sélection : gagner = qualifiés, perdre = les onze éliminés. En face, Romain, génie qui joue depuis six mois, et Victor, fils de milliardaire. Romain dort en plein match à 0-2. Léo lit ses contrôles, revient à 2-2, vole le ballon à Romain réveillé et fait la passe à Damien, qui marque et l'insulte. 3-2, qualifiés. Romain, surpris pour la première fois, veut Léo avec lui ; Victor blêmit."
     },
     {
       "n": 4,
-      "format": "révélation en cascade",
-      "pitch": "Match contre Romain, le génie paresseux qui a commencé le foot il y a six mois, et Victor, son ami riche. Baptiste ose enfin sprinter, Jules libère son dribble fou, Léo marque le but de la victoire sur le fil."
+      "format": "course contre la montre",
+      "pitch": "Deuxième sélection, chacun pour soi : seul contre un gardien robot, 100 buts en 90 minutes, difficulté qui monte à 30 puis 60 buts. Léo bloque à 99 alors que le chrono s'emballe."
     },
     {
       "n": 5,
-      "format": "course contre la montre",
-      "pitch": "Deuxième sélection : seul contre un gardien robot, 100 buts en 90 minutes, difficulté qui monte à 30 puis 60 buts. Léo bloque à 99 alors que le chrono s'emballe."
+      "format": "piège",
+      "pitch": "Équipes de trois : le gagnant vole un joueur au perdant, celui qui reste seul est éliminé. Rayan, le n°1 glacial, bat Léo et lui prend Jules."
     },
     {
       "n": 6,
-      "format": "piège",
-      "pitch": "Équipes de trois : le gagnant vole un joueur au perdant, celui qui reste seul est éliminé. Rayan, le n°1 glacial, bat Léo et lui prend Jules."
+      "format": "test / mise à l'épreuve",
+      "pitch": "Léo se retrouve seul, personne ne veut de lui. Il doit se faire choisir avant la fin du chrono, et Romain lui tend la main sous les yeux de Victor."
     },
     {
       "n": 7,
@@ -89,6 +89,11 @@
       "id": "damien_coloc",
       "statut": "ouvert",
       "texte": "Damien, meilleur buteur de la chambre 7 éliminée, a été sauvé et s'installe dans la chambre de Léo"
+    },
+    {
+      "id": "romain_victor",
+      "statut": "ouvert",
+      "texte": "Romain, réveillé par Léo, veut jouer avec lui ; Victor a peur de le perdre"
     }
   ]
 }

@@ -36,6 +36,18 @@
       "nom": "Vestiaire de l'équipe Z",
       "desc": "petit vestiaire en béton noir, bancs en métal, casiers noirs cabossés marqués d'un grand « Z » orange, une seule ampoule orange qui pend du plafond, écran mural fissuré, serviettes jetées par terre",
       "son": "ampoule qui grésille, goutte d'eau qui tombe, souffles lourds"
+    },
+    {
+      "id": "tunnel_bunker",
+      "nom": "Tunnel d'entrée de l'arène",
+      "desc": "long tunnel de béton noir qui mène à l'arène, néons orange en bande au plafond, sol en caoutchouc noir, grandes flèches orange peintes au mur avec « ARÈNE », au bout une lumière blanche aveuglante et le grondement de la foule",
+      "son": "écho de pas, grondement lointain de la foule, néons qui bourdonnent"
+    },
+    {
+      "id": "arene_bunker",
+      "nom": "Arène centrale du Bunker",
+      "desc": "immense arène souterraine circulaire, pelouse verte éclatante sous une lumière blanche, gradins de béton noir en cercle pleins de jeunes attaquants animaux en combinaisons noires avec rang LED orange sur la poitrine, énorme cube d'écrans orange suspendu au-dessus du rond central, tribune vitrée en hauteur, buts aux filets orange",
+      "son": "foule énorme qui gronde en écho, sifflets, tambours"
     }
   ]
 }
