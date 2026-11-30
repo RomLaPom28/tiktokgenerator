@@ -96,7 +96,20 @@ def _persos(b, persos):
             + f" : {p['jeu']}." for p in persos]
 
 
-def prompt_image(b, plan, fin=False):
+def absents(b, ep):
+    """Personnages déjà vus dans la série mais absents de cet épisode : on interdit de les dessiner
+    (sinon ChatGPT les ressort de la conversation précédente, ex. le lion éliminé)."""
+    if not ep:
+        return ""
+    ici = {p["id"] for pl in ep["plans"] for p in pl["persos"] + pl.get("fin", {}).get("persos", [])}
+    vus = [x for x in b.persos.values() if x["id"] not in ici and int(x.get("arrive", 99)) < int(ep.get("numero", 1))]
+    if not vus:
+        return ""
+    return ("Ces personnages ne sont PAS dans cet épisode, ne les dessine jamais, même en figurant : "
+            + ", ".join(x.get("etiquette") or x["animal"] for x in vus) + ".")
+
+
+def prompt_image(b, plan, fin=False, ep=None):
     """Image de début du plan (ou image de fin si fin=True et plan['fin'] existe)."""
     r = b.real
     lieu = b.lieux[plan["lieu"]]
@@ -114,7 +127,7 @@ def prompt_image(b, plan, fin=False):
     ]
     if src.get("detail_image"):
         morceaux.append(_phrase(src["detail_image"]).rstrip(".") + ".")
-    morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE, AUCUN_HUMAIN,
+    morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE, AUCUN_HUMAIN, absents(b, ep),
                  "Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de "
                  "référence et les images précédentes. Format vertical 9:16.", _texte(plan)]
     return " ".join(morceaux)
@@ -211,6 +224,7 @@ def ouverture_chatgpt(b, ep):
             "« sur l'écran » est une image vidéo affichée sur l'écran, jamais en vrai dans la pièce.\n\n"
             f"STYLE : {b.style}\n\n"
             f"PERSONNAGES DE CET ÉPISODE (looks fixes) :\n{fiches}\n\n"
+            + (absents(b, ep) + " Oublie les images des épisodes précédents.\n\n" if absents(b, ep) else "") +
             "Si leurs portraits ont déjà été générés plus haut dans cette conversation, ou si je joins des images de "
             "référence, ce sont ces personnages : reprends exactement ces visages et ces couleurs.\n"
             "Je vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image "

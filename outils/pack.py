@@ -28,8 +28,8 @@ def construire(b, nom):
             "dialogues": [{"t": d["t"], "qui": b.nom(d["parle"]), "texte": d["texte"]} for d in dialogues(p)],
             "replique": compat_plan(p)["replique"], "parle": compat_plan(p)["parle"],
             "texte_ecran": p.get("texte_ecran", ""),
-            "image": prompt_image(b, p),
-            "image_fin": prompt_image(b, p, fin=True) if p.get("fin") else "",
+            "image": prompt_image(b, p, ep=ep),
+            "image_fin": prompt_image(b, p, fin=True, ep=ep) if p.get("fin") else "",
             "grok": prompt_grok(b, p),
         })
     pack = {
