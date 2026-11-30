@@ -357,7 +357,8 @@
       "persos": [
         {
           "id": "leo",
-          "jeu": "assis au bord du lit dans le noir, tête basse, une larme qui commence à couler, ne remarque pas encore la lettre noire qui glisse sous la porte"
+          "jeu": "assis au bord du lit dans le noir, tête basse, une larme qui commence à couler, ne remarque pas encore la lettre noire qui glisse sous la porte",
+          "tenue": "maison"
         }
       ],
       "detail_image": "une enveloppe noire marquée d'un hexagone orange à moitié glissée sous la porte de la chambre",
@@ -404,7 +405,8 @@
       "persos": [
         {
           "id": "leo",
-          "jeu": "seules ses pattes rousses visibles, qui commencent à déplier une lettre noire"
+          "jeu": "seules ses pattes rousses visibles, qui commencent à déplier une lettre noire",
+          "tenue": "maison"
         }
       ],
       "texte_decor": "lettre noire aux lettres orange fluo : « CONVOCATION · LE BUNKER · 300 ATTAQUANTS · 1 SEUL SURVIVRA »",
@@ -457,7 +459,6 @@
       "persos": [
         {
           "id": "leo",
-          "tenue": "bunker",
           "jeu": "vu de dos, deux pattes posées sur une immense porte noire qu'il commence tout juste à pousser, un filet de lumière orange qui passe"
         },
         {
@@ -480,11 +481,10 @@
           },
           {
             "id": "leo",
-            "tenue": "bunker",
             "jeu": "au fond, minuscule devant l'écran, rang LED « 300 » sur la poitrine"
           }
         ],
-        "detail_image": "300 jeunes attaquants animaux en combinaisons noires, tous les rangs LED orange allumés dans la pénombre"
+        "detail_image": "300 jeunes attaquants animaux en combinaisons noires, tous les rangs LED orange allumés dans la pénombre ; dans la foule, trois joueurs qui se démarquent : un jeune loup gris aux yeux turquoise avec une frange sur un œil et le rang « 1 », un jeune guépard doré aux cheveux blonds en queue de cheval avec une genouillère grise, un grand paresseux gris-beige qui joue à une console sans regarder l'écran"
       },
       "timeline": [
         {
@@ -625,7 +625,6 @@
         },
         {
           "id": "leo",
-          "tenue": "bunker",
           "jeu": "qui franchit tout juste la porte du dortoir, rang LED « 300 » sur la poitrine"
         },
         {
@@ -633,8 +632,8 @@
           "jeu": "suspendu la tête en bas au lit du haut, queue qui se tortille"
         }
       ],
-      "texte_decor": "sur les poitrines, les rangs LED orange : « 12 » chez Arthur, « 300 » chez Léo, « 287 » chez Jules",
-      "detail_image": "derrière eux, la rangée de lits superposés métalliques côté porte blindée « 4B »",
+      "texte_decor": "sur les poitrines, les rangs LED orange : « 12 » chez Arthur, « 300 » chez Léo, « 293 » chez Jules",
+      "detail_image": "derrière eux, la rangée de lits superposés métalliques côté porte blindée « 4B » ; sur les lits, d'autres colocataires qui observent : un jeune taureau roux avec un anneau doré dans le nez, un petit hérisson rond aux joues roses, un jeune sanglier brun-noir au bandeau rouge",
       "timeline": [
         {
           "t": "0-2",
@@ -697,7 +696,6 @@
         },
         {
           "id": "leo",
-          "tenue": "bunker",
           "jeu": "en retrait contre un lit, yeux qui commencent à suivre la trappe"
         },
         {
@@ -706,7 +704,7 @@
         }
       ],
       "texte_decor": "chrono géant orange sur l'écran mural : « 02:00 »",
-      "detail_image": "vue d'en haut, la trappe du plafond qui commence à s'ouvrir, un ballon noir et orange sur le bord",
+      "detail_image": "vue d'en haut, la trappe du plafond qui commence à s'ouvrir, un ballon noir et orange sur le bord ; autour, les colocataires prêts à esquiver : le jeune taureau roux, le petit hérisson rond, le jeune sanglier au bandeau rouge",
       "fin": {
         "cadrage": "PR",
         "angle": "face",
@@ -717,7 +715,6 @@
           },
           {
             "id": "leo",
-            "tenue": "bunker",
             "jeu": "au second plan, dos au mur, yeux plissés qui deviennent orange vif"
           }
         ],
@@ -798,7 +795,6 @@
       "persos": [
         {
           "id": "leo",
-          "tenue": "bunker",
           "jeu": "yeux ambrés plissés qui commencent à virer à l'orange vif, reflet d'un ballon qui arrive droit sur lui dans les pupilles"
         }
       ],
@@ -853,7 +849,6 @@
       "persos": [
         {
           "id": "leo",
-          "tenue": "bunker",
           "jeu": "de profil, jambe qui commence à frapper le ballon, regard de tueur"
         },
         {
@@ -923,7 +918,6 @@
         },
         {
           "id": "leo",
-          "tenue": "bunker",
           "jeu": "de dos en amorce, immobile, oreilles dressées"
         }
       ],

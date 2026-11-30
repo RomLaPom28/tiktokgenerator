@@ -155,7 +155,8 @@ def ouverture_chatgpt(b, ep):
             "(tableau d'affichage, banderole, maillot), écrit sans faute.\n\n"
             f"STYLE : {b.style}\n\n"
             f"PERSONNAGES DE CET ÉPISODE (looks fixes) :\n{fiches}\n\n"
-            "Si je joins des images de référence, ce sont ces personnages : respecte-les à la lettre.\n"
+            "Si leurs portraits ont déjà été générés plus haut dans cette conversation, ou si je joins des images de "
+            "référence, ce sont ces personnages : reprends exactement ces visages et ces couleurs.\n"
             "Je vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image "
             "demandée, sans commentaire. Réponds juste OK à ce message."), refs
 
@@ -168,4 +169,4 @@ def prompt_portrait(b, pid):
             f"expression typique de son caractère ({x.get('caractere', '')}), fond uni dégradé chaud, lumière studio douce. "
             f"Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux "
             f"brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. "
-            f"STYLE : {b.style} Vertical 9:16, aucun texte, aucun logo.")
+            f"STYLE : {b.style} Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche.")
