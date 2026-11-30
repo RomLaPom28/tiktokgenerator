@@ -91,3 +91,15 @@ Une suite de gags ne tient pas. Ce qui tient 75 s : le spectateur VEUT voir quel
 - Le méchant a une phrase-signature (« Les vieux, chez moi, ça finit sur le banc ») → le héros la lui renvoie au payoff.
 - Témoin qui dit tout haut ce que pense le spectateur, 1-3 mots, juste après la réplique-choc.
 - Parole quasi continue : au moins 55 % de chaque plan parlé, jamais plus de 1,5 s de silence (sauf plan muet volontaire).
+
+## Lisibilité « comme au cinéma » (retour utilisateur 30/11/2026 : « on comprend pas ce qui se passe »)
+Le spectateur n'a vu ni l'épisode précédent ni l'œuvre qui nous inspire. Chaque scène doit se comprendre seule.
+- **Champ `comprendre` dans chaque plan** : une phrase qui dit ce que le spectateur doit avoir compris à la fin du plan. Si on ne peut pas l'écrire simplement, le plan est flou : le réécrire.
+- **Une règle = une phrase + un texte à l'écran** : toute règle de jeu ou enjeu est dite à voix haute en 10 mots max ET affichée (« 3 DÉFAITES = DEHORS »). Jamais une règle sous-entendue.
+- **Carte d'identité** au montage (`texte_ecran`) à la 1re apparition de chaque personnage : « KÉVIN · 291e · LE RAGEUX ».
+- **Cartes de temps et de score** : « LE LENDEMAIN », « 80e MINUTE · 0-4 ». Elles remplacent les scènes de transition qu'on n'a pas le temps de tourner.
+- **Cause → effet visible** : chaque retournement montre ce qui le provoque (le rang LED qui a changé, le ballon volé). Pas de « on apprend que » hors champ.
+- **Un fil principal par épisode** (+ un kicker qui lance le suivant). Les fils de saison secondaires : une réplique, pas plus.
+- **Le thème dit une fois en clair** par un personnage (« Personne passe, tout le monde veut tirer ») : c'est ce que le spectateur retiendra.
+- **Pas de nombre long à l'oral** (« 297 » = 5 mots prononcés, la synchro décroche) : le chiffre va dans le décor ou à l'écran.
+- **Personnage sur un écran mural** : cadrage GP/PR + place `ecran`, jamais le cadrage `ECRAN` (= cadre de smartphone).

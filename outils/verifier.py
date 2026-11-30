@@ -167,6 +167,8 @@ def verifier(projet, nom):
     ok(len(ep.get("hooks_alternatifs", [])) >= 3, "3 hooks de rechange (A/B test)", len(ep.get("hooks_alternatifs", [])))
     ok(any(p.get("texte_decor") for p in plans), "Au moins un gros chiffre/texte lisible dans le décor",
        sum(1 for p in plans if p.get("texte_decor")), "À VOIR")
+    sans_c = [p["n"] for p in bruts if not p.get("comprendre")]
+    ok(not sans_c, "Chaque plan dit ce que le spectateur doit comprendre (champ comprendre)", sans_c or "oui", "À VOIR")
     muets = sum(1 for p in plans if not p.get("replique"))
     ok(muets <= 1, "Au plus 1 plan muet", muets)
 

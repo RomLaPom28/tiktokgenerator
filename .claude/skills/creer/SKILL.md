@@ -47,6 +47,7 @@ Modèle EXACT du nouveau format : `projets/faux-joueur-district/episodes/ep001/e
 **Chaque plan** :
 ```
 {n, role: accroche|developpement|retournement|temoin|climax|cliff, duree: 6|10, lieu, lumiere, cadrage, angle, camera,
+ comprendre,                            // UNE phrase : ce que le spectateur a compris à la fin du plan (section « Lisibilité » de recettes.md)
  persos:[{id, tenue?, place?, jeu}],    // = IMAGE DE DÉBUT ; 3 persos max ; place obligatoire dès 2 persos (gauche|droite|centre|premier_plan|fond|ecran)
  detail_image?, texte_decor?,           // texte_decor = texte lisible DANS le décor (tableau d'affichage, banderole, chiffre géant)
  fin?: {cadrage?, angle?, persos:[{id, jeu}], detail_image?},   // OBLIGATOIRE si duree 10 = IMAGE DE FIN

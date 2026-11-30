@@ -63,7 +63,11 @@ CAMERAS_GROK = {"fixe", "travelling_avant", "travelling_lateral", "panoramique",
                 "ralenti", "secousse", "choc", "epaule"}
 
 PLACES = {"gauche": "à gauche de l'image", "droite": "à droite de l'image", "centre": "au centre de l'image",
-          "premier_plan": "au premier plan, de dos, flou", "fond": "à l'arrière-plan", "ecran": "sur l'écran"}
+          "premier_plan": "au premier plan, de dos, flou", "fond": "à l'arrière-plan",
+          "ecran": "affiché en vidéo sur l'écran (il n'est PAS physiquement dans la pièce)"}
+
+AUCUN_HUMAIN = ("Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes "
+                "habillés comme des humains.")
 
 
 def _place(p):
@@ -110,7 +114,7 @@ def prompt_image(b, plan, fin=False):
     ]
     if src.get("detail_image"):
         morceaux.append(_phrase(src["detail_image"]).rstrip(".") + ".")
-    morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE,
+    morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE, AUCUN_HUMAIN,
                  "Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de "
                  "référence et les images précédentes. Format vertical 9:16.", _texte(plan)]
     return " ".join(morceaux)
@@ -152,7 +156,15 @@ def prompt_grok(b, plan):
         lignes.append("À l'image, et personne d'autre :")
         for p in visibles:
             x = b.persos[p["id"]]
-            lignes.append(f"- {_etiquette(b, p)} ({x['nom']}) — voix : {x['voix']}.")
+            lignes.append(f"- {_etiquette(b, p)} — voix : {x['voix']}.")
+    ordre = []
+    for di in dialogues(plan):
+        qui = ("une voix hors champ, de quelqu'un qu'on ne voit pas" if di["parle"] not in {p["id"] for p in visibles}
+               or di.get("hors_champ") else _etiquette(b, next(p for p in visibles if p["id"] == di["parle"])))
+        if not ordre or ordre[-1] != qui:
+            ordre.append(qui)
+    if ordre:
+        lignes.append("Qui parle, dans l'ordre : " + ", puis ".join(ordre) + ". Personne d'autre n'ouvre la bouche.")
     cam = plan.get("camera", "fixe")
     lignes.append(f"Caméra : {r['cameras'].get(cam, cam)}, un seul mouvement, lent et continu.")
     evts = []
@@ -165,10 +177,10 @@ def prompt_grok(b, plan):
         x = b.persos[di["parle"]]
         emo = di.get("emotion") or "naturel"
         if di["parle"] in ids and not di.get("hors_champ"):
-            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} {_phrase(_etiquette(b, ids[di['parle']]))} ({x['nom']}) parle, {emo} : "
-                                             f"« {di['texte']} » Les autres ont la bouche fermée."))
+            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} {_phrase(_etiquette(b, ids[di['parle']]))} parle, {emo} : "
+                                             f"« {di['texte']} »"))
         else:
-            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} Voix hors champ de {x['nom']} ({x['voix']}, {emo}) : "
+            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} Voix hors champ ({x['voix']}, {emo}) : "
                                              f"« {di['texte']} » Personne à l'image ne bouge les lèvres."))
     lignes.append("Déroulé :")
     lignes += [x for _, _, x in sorted(evts)]
@@ -195,7 +207,8 @@ def ouverture_chatgpt(b, ep):
     return ("Tu vas générer les images d'une vidéo. Toutes les images : format vertical 9:16, même style, "
             "mêmes personnages avec EXACTEMENT les mêmes visages, couleurs et accessoires d'une image à l'autre. "
             "Aucun sous-titre ni bulle ; le seul texte autorisé est celui que je décris dans le décor "
-            "(tableau d'affichage, banderole, maillot), écrit sans faute.\n\n"
+            "(tableau d'affichage, banderole, maillot), écrit sans faute. " + AUCUN_HUMAIN + " Un personnage dit "
+            "« sur l'écran » est une image vidéo affichée sur l'écran, jamais en vrai dans la pièce.\n\n"
             f"STYLE : {b.style}\n\n"
             f"PERSONNAGES DE CET ÉPISODE (looks fixes) :\n{fiches}\n\n"
             "Si leurs portraits ont déjà été générés plus haut dans cette conversation, ou si je joins des images de "

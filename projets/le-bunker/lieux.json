@@ -24,6 +24,18 @@
       "nom": "Dortoir 4B du Bunker",
       "desc": "dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires",
       "son": "néons qui grésillent, ventilation, souffles tendus"
+    },
+    {
+      "id": "terrain_bunker",
+      "nom": "Terrain souterrain du Bunker",
+      "desc": "terrain de foot souterrain du Bunker, pelouse synthétique vert sombre sous des rampes de projecteurs orange, murs en béton noir, tribunes en gradins de béton remplies de jeunes attaquants animaux en combinaisons noires avec rang LED orange sur la poitrine, tableau d'affichage géant orange, buts aux filets noirs",
+      "son": "écho de stade souterrain, huées et rires des tribunes, crampons sur le synthétique, coups de sifflet"
+    },
+    {
+      "id": "vestiaire_z",
+      "nom": "Vestiaire de l'équipe Z",
+      "desc": "petit vestiaire en béton noir, bancs en métal, casiers noirs cabossés marqués d'un grand « Z » orange, une seule ampoule orange qui pend du plafond, écran mural fissuré, serviettes jetées par terre",
+      "son": "ampoule qui grésille, goutte d'eau qui tombe, souffles lourds"
     }
   ]
 }

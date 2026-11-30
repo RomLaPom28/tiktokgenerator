@@ -174,7 +174,8 @@
       "arme": "le jeu de tête sur corner, toujours placé au bon endroit",
       "adn": "Mathis, jeune fouine de 18 ans, très fin, pelage brun chocolat avec la gorge crème, museau pointu, petits yeux noirs rusés, sourire en coin, mèche lissée sur le côté",
       "tenues": {
-        "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 297 »"
+        "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 297 »",
+        "monte": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 277 »"
       },
       "voix": "voix de jeune homme de 18 ans, mielleuse et rapide, chuchote souvent",
       "caractere": "sympa en façade, calculateur, toujours du côté du plus fort",
@@ -187,6 +188,29 @@
       ],
       "replique_fetiche": "Moi ? Jamais, frérot.",
       "ref": "refs/mathis.png"
+    },
+    {
+      "id": "damien",
+      "nom": "Damien",
+      "animal": "crocodile",
+      "etiquette": "le crocodile vert olive",
+      "arrive": 2,
+      "arme": "le tir en force du pied droit, en pleine lucarne",
+      "adn": "Damien, jeune crocodile de 18 ans, grand et large d'épaules, écailles vert olive foncé et ventre jaune pâle, long museau plein de dents pointues avec une dent en or sur le devant, petits yeux jaunes aux pupilles fendues, brassard de capitaine orange au bras",
+      "tenues": {
+        "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 44 »"
+      },
+      "voix": "voix de jeune homme de 18 ans, grave et gouailleuse, gros rire qui claque",
+      "caractere": "capitaine de l'équipe W, chef de meute moqueur, écrase les faibles pour faire rire les tribunes",
+      "objectif": "finir dans le top 10 du Bunker",
+      "secret": "il était le dernier de son centre de formation",
+      "tics": [
+        "claque des mâchoires",
+        "tapote sa dent en or",
+        "rit la gueule grande ouverte"
+      ],
+      "replique_fetiche": "Les derniers, ça touche pas le ballon.",
+      "ref": "refs/damien.png"
     },
     {
       "id": "romain",
