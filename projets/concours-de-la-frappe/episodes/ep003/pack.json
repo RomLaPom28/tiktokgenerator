@@ -1,0 +1,351 @@
+{
+  "id": "ep003",
+  "numero": 3,
+  "titre": "La finale",
+  "resume": "Léa prévient Tom : son ballon de finale est en béton. Maxime frappe à 238 km/h. Tom tape le ballon en béton « normal » : il explose, radar ERREUR puis 412 km/h. Maxime se trahit (« avec un ballon en béton ?! »), Léa le confond, il est disqualifié. Au chantier, Tom et Jules : « Fini le chantier, frérot ! », puis une affiche : Concours du gardien, 20 M€.",
+  "projet": "concours-de-la-frappe",
+  "projet_titre": "Le concours de la frappe",
+  "type": "serie",
+  "portraits": [
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "ref": "refs/tom.png",
+      "prompt": "Fiche de référence personnage : Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (ouvrier modeste et naïf, ne se rend absolument pas compte de sa force, ne se vante jamais), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "jules",
+      "nom": "Jules",
+      "ref": "refs/jules.png",
+      "prompt": "Fiche de référence personnage : Jules, énorme bison brun de 26 ans à la barbe frisée, cornes courtes, gros sourcils, ventre rond, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (pote de chantier, grande gueule, croit en Tom plus que Tom lui-même), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "lea",
+      "nom": "Léa",
+      "ref": "refs/lea.png",
+      "prompt": "Fiche de référence personnage : Léa, flamant rose élégant de 28 ans, long cou, grandes lunettes rondes, chignon de plumes, tailleur doré à épaulettes, badge « ORGANISATION », stylo et registre à la main. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (hôtesse d'inscription qui a tout vu, retient un fou rire), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "christophe",
+      "nom": "Christophe",
+      "ref": "refs/christophe.png",
+      "prompt": "Fiche de référence personnage : Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (présentateur-arbitre du concours, adore le spectacle), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "maxime",
+      "nom": "Maxime",
+      "ref": "refs/maxime.png",
+      "prompt": "Fiche de référence personnage : Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (champion invaincu du concours, calme et terrifiant), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Vertical 9:16, aucun texte, aucun logo."
+    }
+  ],
+  "ouverture": "Tu vas générer les images d'une vidéo. Toutes les images : format vertical 9:16, même style, mêmes personnages avec EXACTEMENT les mêmes visages, couleurs et accessoires d'une image à l'autre. Aucun sous-titre ni bulle ; le seul texte autorisé est celui que je décris dans le décor (tableau d'affichage, banderole, maillot), écrit sans faute.\n\nSTYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque.\n\nPERSONNAGES DE CET ÉPISODE (looks fixes) :\n- Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette. Tenue : gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité.\n- Jules, énorme bison brun de 26 ans à la barbe frisée, cornes courtes, gros sourcils, ventre rond. Tenue : gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité.\n- Léa, flamant rose élégant de 28 ans, long cou, grandes lunettes rondes, chignon de plumes. Tenue : tailleur doré à épaulettes, badge « ORGANISATION », stylo et registre à la main.\n- Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense. Tenue : maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main.\n- Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur. Tenue : maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants.\n\nSi je joins des images de référence, ce sont ces personnages : respecte-les à la lettre.\nJe vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image demandée, sans commentaire. Réponds juste OK à ce message.",
+  "refs": [
+    "refs/lea.png",
+    "refs/tom.png",
+    "refs/jules.png",
+    "refs/christophe.png",
+    "refs/maxime.png"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "duree": 6,
+      "role": "accroche",
+      "titre": "Couloir du stade · GP",
+      "dialogues": [
+        {
+          "t": "0.2-2.9",
+          "qui": "Léa",
+          "texte": "Tom ! Ton ballon de la finale est en béton !"
+        },
+        {
+          "t": "3.0-4.5",
+          "qui": "Tom",
+          "texte": "Ah. C'est lourd, le béton ?"
+        },
+        {
+          "t": "4.6-5.8",
+          "qui": "Jules",
+          "texte": "Frérot, vingt kilos !"
+        }
+      ],
+      "replique": "Tom ! Ton ballon de la finale est en béton ! Ah. C'est lourd, le béton ? Frérot, vingt kilos !",
+      "parle": "lea",
+      "texte_ecran": "BALLON EN BÉTON 😱",
+      "image": "Image 1 : gros plan sur le visage et le haut des épaules, caméra à hauteur des yeux. Décor : couloir de stade en béton éclairé au néon, affiches « CONCOURS DE LA FRAPPE » aux murs, porte ouverte au fond sur la lumière aveuglante de l'arène. Lumière : néons froids avec touches de couleur. Léa, flamant rose élégant de 28 ans, long cou, grandes lunettes rondes, chignon de plumes, tailleur doré à épaulettes, badge « ORGANISATION », stylo et registre à la main : accourt essoufflée, aile tendue vers Tom, lunettes de travers, yeux paniqués. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : croque un sandwich, tourne la tête vers elle, l'air paisible. Jules, énorme bison brun de 26 ans à la barbe frisée, cornes courtes, gros sourcils, ventre rond, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : derrière Tom, gros sandwich à la patte, sourcils levés. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : affiche au mur : « GRANDE FINALE · 10 000 000 € ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Léa déboule en courant dans le couloir. Caméra : caméra à l'épaule, légèrement nerveuse. Bruitage : pas précipités, talons qui claquent.\n[0.2-2.9s] LÉA (voix de femme de 28 ans, polie et légèrement moqueuse, paniquée, essoufflée) dit en français : « Tom ! Ton ballon de la finale est en béton ! »\n[3-6s] Jules s'étouffe avec son sandwich, Tom continue de mâcher tranquillement. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : toux étranglée.\n[3.0-4.5s] TOM (voix de jeune homme de 24 ans, douce et tranquille, un peu naïve, accent de banlieue parisienne, jamais de cri, tranquille, bouche pleine) dit en français : « Ah. C'est lourd, le béton ? »\n[4.6-5.8s] JULES (voix d'homme de 26 ans, grave et enthousiaste, accent de banlieue parisienne, dit « frérot » tout le temps, s'étrangle) dit en français : « Frérot, vingt kilos ! »\nAmbiance sonore : grondement de la foule à travers les murs, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 2,
+      "duree": 6,
+      "role": "developpement",
+      "titre": "Arène du concours · PE",
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "qui": "Christophe",
+          "texte": "Grande finale ! Dix millions en jeu !"
+        },
+        {
+          "t": "2.4-4.2",
+          "qui": "Maxime",
+          "texte": "Plus d'excuse ce soir, le maigre."
+        },
+        {
+          "t": "4.4-5.8",
+          "qui": "Tom",
+          "texte": "J'en ai jamais eu."
+        }
+      ],
+      "replique": "Grande finale ! Dix millions en jeu ! Plus d'excuse ce soir, le maigre. J'en ai jamais eu.",
+      "parle": "christophe",
+      "texte_ecran": "",
+      "image": "Image 2 : plan d'ensemble qui montre tout le décor et les personnages en pied, caméra en plongée, au-dessus, qui écrase le personnage. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main : au centre de l'arène, micro doré levé au ciel. Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants : immense, se penche vers Tom avec un sourire mauvais. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : minuscule, finit son sandwich, pas impressionné. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : écran géant : « GRANDE FINALE · TOM CONTRE MAXIME · 10 000 000 € ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Plongée sur l'arène pleine, Christophe lève le micro. Caméra : plan aérien qui plonge vers la scène. Bruitage : foule en délire.\n[0.2-2.2s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, tonitruant) dit en français : « Grande finale ! Dix millions en jeu ! »\n[2.4-4.2s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, glacial) dit en français : « Plus d'excuse ce soir, le maigre. »\n[3-6s] Maxime se penche vers Tom. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : souffle de naseaux.\n[4.4-5.8s] TOM (voix de jeune homme de 24 ans, douce et tranquille, un peu naïve, accent de banlieue parisienne, jamais de cri, tranquille) dit en français : « J'en ai jamais eu. »\nAmbiance sonore : foule en délire, tambours, sifflet, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 3,
+      "duree": 10,
+      "role": "retournement",
+      "titre": "Arène du concours · PA",
+      "dialogues": [
+        {
+          "t": "0.3-1.9",
+          "qui": "Maxime",
+          "texte": "Regarde bien, le maigre."
+        },
+        {
+          "t": "2.2-3.4",
+          "qui": "Christophe",
+          "texte": "Quelle frappe !"
+        },
+        {
+          "t": "3.6-5.0",
+          "qui": "Christophe",
+          "texte": "Le radar s'allume…"
+        },
+        {
+          "t": "5.2-7.4",
+          "qui": "Christophe",
+          "texte": "238 km/h ! Presque le record !"
+        },
+        {
+          "t": "7.8-9.6",
+          "qui": "Maxime",
+          "texte": "À toi, le maigre."
+        }
+      ],
+      "replique": "Regarde bien, le maigre. Quelle frappe ! Le radar s'allume… 238 km/h ! Presque le record ! À toi, le maigre.",
+      "parle": "maxime",
+      "texte_ecran": "238 KM/H",
+      "image": "Image 3 : plan américain, de la tête aux genoux, caméra en contre-plongée, en dessous, qui rend le personnage imposant. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants : devant un ballon blanc normal, prend un élan énorme, jambe tirée loin en arrière, regard de tueur. Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main : sur le côté, micro serré contre lui, retient son souffle. Le radar géant au-dessus du but est éteint. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "Image 3 FIN (dernière image du plan, quelques secondes plus tard) : gros plan sur le visage et le haut des épaules, caméra en contre-plongée, en dessous, qui rend le personnage imposant. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants : pied reposé, bras levés vers la foule, sourire triomphant. Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main : hurle dans son micro, yeux exorbités. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : radar géant : « 238 KM/H » en vert. Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes à partir de l'image jointe (l'image de fin jointe est la dernière image à atteindre). Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Maxime prend son élan, la foule retient son souffle. Bruitage : silence tendu.\n[0.3-1.9s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, menaçant) dit en français : « Regarde bien, le maigre. »\n[2.2-3.4s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, souffle coupé) dit en français : « Quelle frappe ! »\n[3-5s] Maxime frappe de toutes ses forces. Caméra : ralenti dramatique d'une seconde puis reprise à vitesse normale. Bruitage : BOUM, filet qui claque.\n[3.6-5.0s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, tendu) dit en français : « Le radar s'allume… »\n[5-7s] Le radar s'allume et affiche 238. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : bip du radar.\n[5.2-7.4s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, hurle) dit en français : « 238 km/h ! Presque le record ! »\n[7-10s] Maxime lève les bras, la foule explose. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : foule en délire.\n[7.8-9.6s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, triomphant) dit en français : « À toi, le maigre. »\nAmbiance sonore : foule en délire, tambours, sifflet, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 4,
+      "duree": 6,
+      "role": "developpement",
+      "titre": "Banc des candidats · GP",
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "qui": "Maxime",
+          "texte": "238. Avec ton caillou, tu fais 50."
+        },
+        {
+          "t": "2.4-3.4",
+          "qui": "Tom",
+          "texte": "On parie ?"
+        },
+        {
+          "t": "3.6-5.6",
+          "qui": "Maxime",
+          "texte": "Ha ! Je parie tout."
+        }
+      ],
+      "replique": "238. Avec ton caillou, tu fais 50. On parie ? Ha ! Je parie tout.",
+      "parle": "maxime",
+      "texte_ecran": "",
+      "image": "Image 4 : gros plan sur le visage et le haut des épaules, cadre légèrement penché pour le malaise. Décor : banc doré des candidats au bord de l'arène, serviettes, bouteilles d'eau, seau de glace, projecteurs en contre-jour, foule floue derrière. Lumière : lumières colorées de fête, boule à facettes. Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants : penché sur Tom, tapote du doigt le ballon gris posé sur le banc, sourire mauvais. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : assis, la patte posée sur le ballon gris, tranquille. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Maxime tapote le ballon gris, il sonne comme une pierre. Bruitage : « tonk tonk » de pierre.\n[0.2-2.2s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, moqueur) dit en français : « 238. Avec ton caillou, tu fais 50. »\n[2.4-3.4s] TOM (voix de jeune homme de 24 ans, douce et tranquille, un peu naïve, accent de banlieue parisienne, jamais de cri, tranquille) dit en français : « On parie ? »\n[3-6s] Tom sourit, Maxime éclate de rire. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : rire grave.\n[3.6-5.6s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, rit) dit en français : « Ha ! Je parie tout. »\nAmbiance sonore : foule au loin, glaçons qui tintent, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 5,
+      "duree": 6,
+      "role": "temoin",
+      "titre": "Zone de tir · PR",
+      "dialogues": [
+        {
+          "t": "1.0-2.6",
+          "qui": "Jules",
+          "texte": "Frérot, le sol a craqué !"
+        },
+        {
+          "t": "2.8-4.4",
+          "qui": "Tom",
+          "texte": "C'est rien. Il est juste lourd."
+        },
+        {
+          "t": "4.6-5.8",
+          "qui": "Jules",
+          "texte": "Vas-y, frérot !"
+        }
+      ],
+      "replique": "Frérot, le sol a craqué ! C'est rien. Il est juste lourd. Vas-y, frérot !",
+      "parle": "jules",
+      "texte_ecran": "",
+      "image": "Image 5 : plan rapproché, de la tête à la poitrine, caméra à hauteur des yeux. Décor : point de tir doré au centre de l'arène, ballon posé sur une ligne dorée lumineuse, but géant derrière, radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, tribunes pleines à craquer de spectateurs animaux juste derrière un grillage doré. Lumière : lumières colorées de fête, boule à facettes. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : porte sous le bras un ballon gris trop gros pour lui, s'approche tranquillement de la ligne dorée. Jules, énorme bison brun de 26 ans à la barbe frisée, cornes courtes, gros sourcils, ventre rond, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : derrière le grillage de la tribune, sandwich à la patte, inquiet. Le radar géant au-dessus du but est éteint. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Tom pose le ballon gris sur la ligne, le sol se fissure dessous. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : BOUM sourd, craquement.\n[1.0-2.6s] JULES (voix d'homme de 26 ans, grave et enthousiaste, accent de banlieue parisienne, dit « frérot » tout le temps, choqué) dit en français : « Frérot, le sol a craqué ! »\n[2.8-4.4s] TOM (voix de jeune homme de 24 ans, douce et tranquille, un peu naïve, accent de banlieue parisienne, jamais de cri, tranquille) dit en français : « C'est rien. Il est juste lourd. »\n[3-6s] La foule retient son souffle, Jules se mord les doigts. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : silence total.\n[4.6-5.8s] JULES (voix d'homme de 26 ans, grave et enthousiaste, accent de banlieue parisienne, dit « frérot » tout le temps, hurle) dit en français : « Vas-y, frérot ! »\nAmbiance sonore : foule qui retient son souffle, tambours, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 6,
+      "duree": 10,
+      "role": "developpement",
+      "titre": "Arène du concours · PT",
+      "dialogues": [
+        {
+          "t": "0.3-1.9",
+          "qui": "Christophe",
+          "texte": "Silence dans le stade…"
+        },
+        {
+          "t": "2.1-3.4",
+          "qui": "Tom",
+          "texte": "Je tape normal, cette fois."
+        },
+        {
+          "t": "4.8-6.2",
+          "qui": "Christophe",
+          "texte": "Le ballon… a explosé ?!"
+        },
+        {
+          "t": "7.2-8.6",
+          "qui": "Christophe",
+          "texte": "ERREUR ?!"
+        }
+      ],
+      "replique": "Silence dans le stade… Je tape normal, cette fois. Le ballon… a explosé ?! ERREUR ?!",
+      "parle": "christophe",
+      "texte_ecran": "ERREUR ?!",
+      "image": "Image 6 : plan taille, personnage vu de dos. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : de dos, minuscule, face au ballon gris, recule d'un tout petit pas, aucun élan. Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main : sur le côté, micro tendu, yeux plissés. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : radar géant au-dessus du but : « À BATTRE : 238 KM/H ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 6 FIN (dernière image du plan, quelques secondes plus tard) : gros plan sur le visage et le haut des épaules, personnage vu de dos. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : pied reposé, se gratte l'oreille, l'air de rien. Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main : bouche grande ouverte, micro qui lui tombe des pattes. Derrière, le filet du but est déchiré et plein de morceaux de béton gris. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : radar géant : « ERREUR » en rouge clignotant. Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes à partir de l'image jointe (l'image de fin jointe est la dernière image à atteindre). Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Silence total, Tom recule d'un tout petit pas. Bruitage : une mouche qui vole.\n[0.3-1.9s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, chuchote) dit en français : « Silence dans le stade… »\n[2.1-3.4s] TOM (voix de jeune homme de 24 ans, douce et tranquille, un peu naïve, accent de banlieue parisienne, jamais de cri, tranquille) dit en français : « Je tape normal, cette fois. »\n[3-5s] Tom touche le ballon du bout du pied. Caméra : ralenti dramatique d'une seconde puis reprise à vitesse normale. Bruitage : BOUM énorme.\n[4.8-6.2s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, sidéré) dit en français : « Le ballon… a explosé ?! »\n[5-7s] Le ballon explose en morceaux dans le filet qui se déchire. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : fracas de béton.\n[7-10s] Le radar grésille et affiche ERREUR. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : alarme qui sonne.\n[7.2-8.6s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, hurle) dit en français : « ERREUR ?! »\nAmbiance sonore : foule en délire, tambours, sifflet, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 7,
+      "duree": 10,
+      "role": "retournement",
+      "titre": "Arène du concours · PE",
+      "dialogues": [
+        {
+          "t": "0.3-1.9",
+          "qui": "Christophe",
+          "texte": "Le radar redémarre…"
+        },
+        {
+          "t": "2.2-3.8",
+          "qui": "Maxime",
+          "texte": "C'est impossible…"
+        },
+        {
+          "t": "5.2-6.8",
+          "qui": "Christophe",
+          "texte": "Quatre cent douze… km/h ?!"
+        },
+        {
+          "t": "7.0-8.6",
+          "qui": "Maxime",
+          "texte": "Avec un ballon en béton ?!"
+        }
+      ],
+      "replique": "Le radar redémarre… C'est impossible… Quatre cent douze… km/h ?! Avec un ballon en béton ?!",
+      "parle": "christophe",
+      "texte_ecran": "412 KM/H",
+      "image": "Image 7 : plan d'ensemble qui montre tout le décor et les personnages en pied, personnage vu de dos. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main : de dos, micro à la main, fixe le radar qui grésille. Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants : de dos à côté de lui, se tient la tête à deux mains. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : minuscule entre eux, de dos, les pattes dans les poches. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : radar géant : « ERREUR » en rouge. Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 7 FIN (dernière image du plan, quelques secondes plus tard) : gros plan sur le visage et le haut des épaules, personnage vu de dos. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants : face à nous, mâchoire tombée, larmes qui montent. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : à côté de lui, petit sourire tranquille. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : radar géant : « 412 KM/H » en lettres de feu. Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes à partir de l'image jointe (l'image de fin jointe est la dernière image à atteindre). Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Le radar grésille puis se rallume. Bruitage : bip bip bip.\n[0.3-1.9s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, tendu) dit en français : « Le radar redémarre… »\n[2.2-3.8s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, panique) dit en français : « C'est impossible… »\n[3-5s] Les chiffres défilent à toute vitesse. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : roulement de tambour.\n[5-7s] Le radar s'arrête sur 412, la foule hurle. Caméra : zoom rapide et court sur le visage au moment de la révélation (une seule fois par épisode maximum). Bruitage : explosion de la foule.\n[5.2-6.8s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, hurle) dit en français : « Quatre cent douze… km/h ?! »\n[7-10s] Maxime se retourne, effondré, Tom sourit. Caméra : lent travelling avant vers le visage.\n[7.0-8.6s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, crie sans réfléchir) dit en français : « Avec un ballon en béton ?! »\nAmbiance sonore : foule en délire, tambours, sifflet, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 8,
+      "duree": 6,
+      "role": "climax",
+      "titre": "Arène du concours · TGP",
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "qui": "Léa",
+          "texte": "Comment tu sais qu'il est en béton ?"
+        },
+        {
+          "t": "2.4-3.4",
+          "qui": "Maxime",
+          "texte": "Je… euh…"
+        },
+        {
+          "t": "3.6-5.0",
+          "qui": "Christophe",
+          "texte": "Maxime, disqualifié !"
+        }
+      ],
+      "replique": "Comment tu sais qu'il est en béton ? Je… euh… Maxime, disqualifié !",
+      "parle": "lea",
+      "texte_ecran": "DISQUALIFIÉ",
+      "image": "Image 8 : très gros plan sur le visage, les yeux remplissent le cadre, caméra à hauteur des yeux. Décor : stade plein à craquer de spectateurs animaux, projecteurs, fumée dorée, un but géant au centre, un radar géant lumineux au-dessus du but qui affiche la vitesse en KM/H, banderoles « 10 000 000 € ». Lumière : lumières colorées de fête, boule à facettes. Maxime, rhinocéros géant gris de 35 ans, trois fois plus grand que les autres, corne énorme, cicatrices sur le visage, regard de tueur, maillot de catcheur noir à ceinture de champion dorée « INVAINCU », crampons noirs géants : visage en sueur, yeux exorbités, comprend ce qu'il vient de dire. Léa, flamant rose élégant de 28 ans, long cou, grandes lunettes rondes, chignon de plumes, tailleur doré à épaulettes, badge « ORGANISATION », stylo et registre à la main : en amorce, brandit un morceau de béton gris, regard sévère par-dessus ses lunettes. Christophe, gros morse de 50 ans aux longues défenses blanches, moustache énorme, sourire immense, maillot d'arbitre rayé noir et blanc, sifflet doré autour du cou, micro doré à la main : derrière, siffle dans son sifflet doré. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Léa brandit le morceau de béton sous le nez de Maxime. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : « ohhh » de la foule.\n[0.2-2.2s] LÉA (voix de femme de 28 ans, polie et légèrement moqueuse, glaciale) dit en français : « Comment tu sais qu'il est en béton ? »\n[2.4-3.4s] MAXIME (voix d'homme de 35 ans, très grave et lente, méprisante, bafouille) dit en français : « Je… euh… »\n[3-6s] Christophe siffle, Maxime s'effondre à genoux. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : coup de sifflet.\n[3.6-5.0s] CHRISTOPHE (voix d'homme de 50 ans, tonitruante de présentateur de télé, roule les R, fait monter le suspense, solennel) dit en français : « Maxime, disqualifié ! »\nAmbiance sonore : foule en délire, tambours, sifflet, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 9,
+      "duree": 10,
+      "role": "cliff",
+      "titre": "Chantier · PA",
+      "dialogues": [
+        {
+          "t": "0.3-2.3",
+          "qui": "Jules",
+          "texte": "Dix millions, frérot. Dix millions !"
+        },
+        {
+          "t": "2.5-4.3",
+          "qui": "Tom",
+          "texte": "On retourne bosser lundi ?"
+        },
+        {
+          "t": "4.5-6.3",
+          "qui": "Jules",
+          "texte": "Fini le chantier, frérot !"
+        },
+        {
+          "t": "7.4-8.8",
+          "qui": "Tom",
+          "texte": "Wesh… vingt millions ?"
+        }
+      ],
+      "replique": "Dix millions, frérot. Dix millions ! On retourne bosser lundi ? Fini le chantier, frérot ! Wesh… vingt millions ?",
+      "parle": "jules",
+      "texte_ecran": "QUEL CONCOURS ENSUITE ?",
+      "image": "Image 9 : plan américain, de la tête aux genoux, caméra à hauteur des yeux. Décor : chantier d'immeuble en construction en banlieue parisienne, échafaudages, grue jaune, piles de parpaings et de sacs de ciment, bétonnière orange, tours d'immeubles autour, ouvriers animaux en gilets orange. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : au milieu du chantier, tient un chèque géant deux fois plus grand que lui. Jules, énorme bison brun de 26 ans à la barbe frisée, cornes courtes, gros sourcils, ventre rond, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : à côté, larmes de joie, casque de chantier à la main. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : chèque géant : « 10 000 000 € · TOM ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 9 FIN (dernière image du plan, quelques secondes plus tard) : plan d'ensemble qui montre tout le décor et les personnages en pied, caméra à hauteur des yeux. Décor : chantier d'immeuble en construction en banlieue parisienne, échafaudages, grue jaune, piles de parpaings et de sacs de ciment, bétonnière orange, tours d'immeubles autour, ouvriers animaux en gilets orange. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Tom, minuscule souris grise de 24 ans, grandes oreilles roses, petit museau, yeux noirs ronds et doux, corps fin comme une allumette, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : se retourne vers la palissade, oreilles dressées. Jules, énorme bison brun de 26 ans à la barbe frisée, cornes courtes, gros sourcils, ventre rond, gilet orange fluo de chantier sur un débardeur blanc taché, casque de chantier jaune, pantalon de travail gris plein de poussière, grosses chaussures de sécurité : se retourne aussi, bouche grande ouverte. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée. Contraste comique énorme entre le minuscule héros et des concurrents aux muscles démesurés. Couleurs très saturées, lumière dorée, projecteurs et paillettes. Univers : chantier de banlieue, grande avenue, arène de stade dorée façon émission télé, remplis de figurants animaux. Chiffres écrits en très gros sur les objets (radar, affiches). Aucun vrai logo, aucune vraie marque. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : affiche neuve collée sur la palissade du chantier : « CONCOURS DU GARDIEN · 20 000 000 € ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes à partir de l'image jointe (l'image de fin jointe est la dernière image à atteindre). Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Les ouvriers applaudissent Tom et Jules. Bruitage : applaudissements, bétonnière.\n[0.3-2.3s] JULES (voix d'homme de 26 ans, grave et enthousiaste, accent de banlieue parisienne, dit « frérot » tout le temps, en larmes de joie) dit en français : « Dix millions, frérot. Dix millions ! »\n[2.5-4.3s] TOM (voix de jeune homme de 24 ans, douce et tranquille, un peu naïve, accent de banlieue parisienne, jamais de cri, sincèrement naïf) dit en français : « On retourne bosser lundi ? »\n[3-5s] Jules lance son casque en l'air. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : whoosh.\n[4.5-6.3s] JULES (voix d'homme de 26 ans, grave et enthousiaste, accent de banlieue parisienne, dit « frérot » tout le temps, lance son casque) dit en français : « Fini le chantier, frérot ! »\n[5-7s] Tom lance le sien, trop fort : le casque disparaît dans le ciel. Caméra : ralenti dramatique d'une seconde puis reprise à vitesse normale. Bruitage : « piouuu » puis « ding » très loin.\n[7-10s] Ils se retournent vers une affiche neuve sur la palissade. Caméra : travelling arrière qui révèle le décor. Bruitage : petit « ding ».\n[7.4-8.8s] TOM (voix de jeune homme de 24 ans, douce et tranquille, un peu naïve, accent de banlieue parisienne, jamais de cri, les yeux ronds) dit en français : « Wesh… vingt millions ? »\nAmbiance sonore : marteau-piqueur, bétonnière, grue, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    }
+  ],
+  "titre_couverture": "412 KM/H AVEC UN BALLON EN BÉTON",
+  "publication": "La finale à 10 millions… avec un ballon en béton de 20 kilos 😳 Partie 3 (fin)\n\n#partie3 #foot #concours #histoire #animation #ia",
+  "commentaire": "Quel concours ensuite ? 🧤 gardien / ⚽ jongles",
+  "texte_accroche": "Son ballon de finale est en béton",
+  "hooks_alternatifs": [
+    "Ton ballon de finale pèse 20 kilos. Il est en béton.",
+    "Il va taper la finale à 10 millions avec un ballon en béton.",
+    "Le champion a triché. Le petit s'en fiche."
+  ],
+  "question_milieu": {
+    "plan": 5,
+    "texte": "Il bat les 238 ? 🐭 oui / 🦏 non"
+  },
+  "duree_totale": 70
+}

@@ -126,5 +126,71 @@
     ],
     "resume": "Tom passe l'épreuve 1 à 121 km/h « en faisant doucement », Kévin se moque. Épreuve 2 à 180 : Kévin s'explose le pied à 163 et pleure, éliminé. Maxime fait 194 sans élan. Tom tape en marchant : 181, encore pile. Maxime comprend qu'il fait semblant. Finale annoncée, record du radar 250. Dans le couloir, Maxime fait remplacer le ballon de Tom par un ballon en béton, et Léa entend tout.",
     "fin": "Maxime au téléphone : « Mets celui en béton. » Léa, derrière la porte : « En béton ?! »"
+  },
+  {
+    "numero": 3,
+    "titre": "La finale",
+    "format": "révélation en cascade",
+    "accroche_type": "cri",
+    "cliff_type": "fin ouverte au vote",
+    "centre": "maxime",
+    "lieu_principal": "stade_frappe",
+    "lieux": [
+      "banc_candidats",
+      "chantier",
+      "couloir_stade",
+      "stade_frappe",
+      "zone_tir"
+    ],
+    "fils_avances": [
+      "ballon_beton",
+      "radar_limite",
+      "moqueurs",
+      "maxime_comprend"
+    ],
+    "revele": [],
+    "temps_parole": {
+      "lea": 2,
+      "tom": 7,
+      "jules": 5,
+      "christophe": 10,
+      "maxime": 8
+    },
+    "repliques": [
+      "Tom ! Ton ballon de la finale est en béton !",
+      "Ah. C'est lourd, le béton ?",
+      "Frérot, vingt kilos !",
+      "Grande finale ! Dix millions en jeu !",
+      "Plus d'excuse ce soir, le maigre.",
+      "J'en ai jamais eu.",
+      "Regarde bien, le maigre.",
+      "Quelle frappe !",
+      "Le radar s'allume…",
+      "238 km/h ! Presque le record !",
+      "À toi, le maigre.",
+      "238. Avec ton caillou, tu fais 50.",
+      "On parie ?",
+      "Ha ! Je parie tout.",
+      "Frérot, le sol a craqué !",
+      "C'est rien. Il est juste lourd.",
+      "Vas-y, frérot !",
+      "Silence dans le stade…",
+      "Je tape normal, cette fois.",
+      "Le ballon… a explosé ?!",
+      "ERREUR ?!",
+      "Le radar redémarre…",
+      "C'est impossible…",
+      "Quatre cent douze… km/h ?!",
+      "Avec un ballon en béton ?!",
+      "Comment tu sais qu'il est en béton ?",
+      "Je… euh…",
+      "Maxime, disqualifié !",
+      "Dix millions, frérot. Dix millions !",
+      "On retourne bosser lundi ?",
+      "Fini le chantier, frérot !",
+      "Wesh… vingt millions ?"
+    ],
+    "resume": "Léa prévient Tom : son ballon de finale est en béton. Maxime frappe à 238 km/h. Tom tape le ballon en béton « normal » : il explose, radar ERREUR puis 412 km/h. Maxime se trahit (« avec un ballon en béton ?! »), Léa le confond, il est disqualifié. Au chantier, Tom et Jules : « Fini le chantier, frérot ! », puis une affiche : Concours du gardien, 20 M€.",
+    "fin": "Au chantier, Tom et Jules découvrent l'affiche « Concours du gardien · 20 000 000 € » : « Wesh… vingt millions ? »"
   }
 ]

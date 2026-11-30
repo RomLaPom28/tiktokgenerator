@@ -279,9 +279,10 @@
           "jeu": "s'avance lentement vers le ballon, fait craquer sa nuque"
         }
       ],
-      "texte_decor": "radar géant : « 194 KM/H » en vert",
+      "detail_image": "le radar géant au-dessus du but est éteint",
       "fin": {
         "cadrage": "GP",
+        "texte_decor": "radar géant : « 194 KM/H » en vert",
         "persos": [
           {
             "id": "maxime",
@@ -423,9 +424,10 @@
           "jeu": "derrière le grillage de la tribune, sandwich géant à la patte, mains en porte-voix"
         }
       ],
-      "texte_decor": "radar géant : « 181 KM/H »",
+      "detail_image": "le radar géant au-dessus du but est éteint",
       "fin": {
         "cadrage": "GP",
+        "texte_decor": "radar géant : « 181 KM/H »",
         "persos": [
           {
             "id": "tom",

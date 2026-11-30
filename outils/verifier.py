@@ -136,6 +136,15 @@ def verifier(projet, nom):
     ok(len(ep.get("hooks_alternatifs", [])) >= 3, "3 hooks de rechange (A/B test)", len(ep.get("hooks_alternatifs", [])))
     ok(any(p.get("texte_decor") for p in plans), "Au moins un gros chiffre/texte lisible dans le décor",
        sum(1 for p in plans if p.get("texte_decor")), "À VOIR")
+    # anti-spoil : un chiffre annoncé APRÈS 1,5 s dans le plan ne doit pas déjà être écrit dans l'image de début
+    spoils = []
+    for p in bruts:
+        deco = p.get("texte_decor", "") + " " + p.get("detail_image", "")
+        nombres = set(re.findall(r"\d{2,}", deco))
+        for di in dialogues(p):
+            if float(str(di["t"]).split("-")[0]) > 1.5:
+                spoils += [f"plan {p['n']} : « {n} » déjà visible au début" for n in re.findall(r"\d{2,}", di["texte"]) if n in nombres]
+    ok(not spoils, "Image de début sans spoil (le résultat va dans fin.texte_decor ou texte_ecran)", "; ".join(spoils) or "oui", "À VOIR")
     muets = sum(1 for p in plans if not p.get("replique"))
     ok(muets <= 1, "Au plus 1 plan muet", muets)
 

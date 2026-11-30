@@ -69,6 +69,7 @@ Règles d'écriture (HYPER DYNAMIQUE) :
 - **Gros chiffre / texte lisible** dans au moins un `texte_decor` (score, prix, « 80 M€ »), noms 100 % fictifs.
 - **Varier** : jamais 2 cadrages identiques d'affilée, 5 cadrages et 4 caméras min, 3 angles, 3 lieux (sauf huis clos), 2 lumières.
 - **Jeu** : expressions cartoon EXAGÉRÉES (yeux exorbités, mâchoire qui tombe, oreilles qui se plaquent), tics de la fiche, au moins un contraste comique.
+- **Image de début = l'instant AVANT** (retour utilisateur : les images de début spoilaient la scène) : jamais le résultat (chiffre du radar, objet cassé, personnage qui pleure, gagnant) dans `persos[].jeu`, `detail_image` ou `texte_decor` du début. Le résultat va dans `fin` (avec `fin.texte_decor` pour un chiffre) ou dans `texte_ecran` au montage. Un plan de révélation = plutôt 10 s avec image de fin.
 - Actions Grok simples et lisibles (pointer, se lever d'un bond, claquer, lancer un objet, s'effondrer à genoux) : l'histoire passe par les dialogues.
 - `recettes_utilisees` : au moins 3 recettes de `recettes.md`.
 - Publication : `titre_couverture`, `legende`, 4 à 7 `hashtags`, `commentaire_epingle` = question binaire avec 2 émojis et un « / », `vote_question`.

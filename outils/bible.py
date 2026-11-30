@@ -92,7 +92,9 @@ def prompt_image(b, plan, fin=False):
         morceaux.append(_phrase(src["detail_image"]).rstrip(".") + ".")
     morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE,
                  "Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de "
-                 "référence et les images précédentes. Format vertical 9:16.", _texte(plan, b)]
+                 "référence et les images précédentes. Format vertical 9:16.",
+                 # l'image de fin peut avoir son propre texte (résultat révélé) : il n'apparaît jamais dans l'image de début
+                 _texte(dict(plan, texte_decor=src["texte_decor"]) if fin and src.get("texte_decor") else plan, b)]
     return " ".join(morceaux)
 
 
