@@ -1,0 +1,988 @@
+{
+  "numero": 1,
+  "titre": "La passe",
+  "format": "arrivée d'un nouveau",
+  "accroche_type": "action en cours",
+  "cliff_type": "phrase interrompue",
+  "centre": "leo",
+  "texte_accroche": "Il pouvait tirer. Il a passé.",
+  "question_milieu": {
+    "plan": 8,
+    "texte": "Toi, t'aurais tiré ou passé ? 🤔"
+  },
+  "vote_question": "En finale, Léo devait tirer ou passer ?",
+  "fils_avances": [
+    "passe",
+    "rang",
+    "arthur"
+  ],
+  "revele": [],
+  "reprend": "",
+  "moteur": {
+    "desir": "Léo veut devenir un vrai attaquant, oser tirer, et jouer un jour en équipe de France",
+    "injustice": "il fait la passe qu'il fallait faire, son pote rate, et Arthur l'humilie devant tout le stade puis le retrouve au Bunker où Léo est classé dernier",
+    "antagoniste": "Arthur, lion blanc star de la région, arrogant, qui l'humilie en public et le vise au jeu du chat ; au-dessus, Bertrand le corbeau fou",
+    "enjeu_chiffre": "300 attaquants, 1 seul ira en équipe de France ; Léo rang 300, Arthur rang 12 ; chrono 02:00",
+    "force_cachee": "Léo lit le jeu avant tout le monde : il voit le ballon arriver une seconde avant, l'esquive et le contrôle",
+    "payoff": "à 00:00, Léo tire au lieu de passer et élimine Arthur au jeu du chat, devant tout le dortoir",
+    "callback": "T'es né pour faire des passes",
+    "kicker": "Arthur, éliminé, chuchote que le Bunker n'est pas ce que Léo croit… et la porte blindée lui coupe la phrase"
+  },
+  "hooks_alternatifs": [
+    "Une passe. Une seule passe. Et j'ai tout perdu.",
+    "300 attaquants. Un seul ira en équipe de France. Moi, je suis 300e.",
+    "Dernière seconde de la finale. Le but est vide. Et je passe."
+  ],
+  "resume": "En finale régionale, Léo promet de tout détruire mais fait la passe au lieu de tirer : Maxime touche le poteau, le match est perdu, Arthur l'humilie. Une convocation noire l'envoie au Bunker, où un corbeau fou enferme 300 attaquants pour n'en garder qu'un. Classé dernier, Léo élimine Arthur au jeu du chat d'une frappe à la dernière seconde. Arthur tente de lui révéler un secret sur le Bunker, la porte se ferme.",
+  "fin": "Arthur, emmené hors du dortoir, chuchote « Le Bunker, c'est pas ce que… » et la porte blindée claque.",
+  "recettes_utilisees": [
+    "Humilié → transformation",
+    "Sous-estimé à force cachée",
+    "Témoin choqué après chaque réplique-choc",
+    "Gros chiffre lisible à l'écran",
+    "Moteur d'histoire : payoff par la phrase du méchant (callback)"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "role": "accroche",
+      "duree": 6,
+      "lieu": "stade_finale",
+      "lumiere": "fin_journee",
+      "cadrage": "TGP",
+      "angle": "face",
+      "camera": "crash_zoom",
+      "persos": [
+        {
+          "id": "leo",
+          "tenue": "match",
+          "jeu": "visage en sueur, yeux ambrés qui se lèvent vers le but, ballon sous le pied, le corps qui commence tout juste à se pencher en avant pour démarrer sa course"
+        }
+      ],
+      "detail_image": "en arrière-plan flou, la tribune nord pleine de supporters en vert avec des fumigènes verts",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Léo relève les yeux vers le but, regard de tueur",
+          "camera": "crash_zoom",
+          "son": "battement de cœur, foule étouffée"
+        },
+        {
+          "t": "2-4",
+          "action": "il démarre sa course balle au pied, la caméra recule avec lui",
+          "camera": "suivi_course",
+          "son": "crampons sur la pelouse"
+        },
+        {
+          "t": "4-6",
+          "action": "Maxime surgit à sa droite en levant le bras",
+          "camera": "whip_pan",
+          "son": "rugissement de la foule"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.1-1.6",
+          "parle": "leo",
+          "fonction": "promesse",
+          "emotion": "rage contenue, mâchoire serrée",
+          "texte": "On va les détruire."
+        },
+        {
+          "t": "1.9-3.6",
+          "parle": "leo",
+          "fonction": "promesse",
+          "emotion": "crié en courant",
+          "texte": "Ce soir, on monte en national !"
+        },
+        {
+          "t": "4.0-5.6",
+          "parle": "maxime",
+          "fonction": "reaction",
+          "emotion": "hurle, essoufflé",
+          "texte": "Léo ! Je suis seul !",
+          "hors_champ": true
+        }
+      ],
+      "texte_ecran": "92e MINUTE · 1-1"
+    },
+    {
+      "n": 2,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "stade_finale",
+      "lumiere": "fin_journee",
+      "cadrage": "PE",
+      "angle": "plongee",
+      "camera": "plongee_drone",
+      "persos": [
+        {
+          "id": "leo",
+          "tenue": "match",
+          "jeu": "petit au centre du terrain, balle au pied, en pleine course vers le but adverse"
+        },
+        {
+          "id": "arthur",
+          "tenue": "match",
+          "jeu": "plus loin, venant de la droite, qui commence à sprinter vers Léo, sourire supérieur"
+        }
+      ],
+      "texte_decor": "tableau d'affichage électronique géant : « TILLEULS FC 1 – 1 AS MONT-ROYAL · 92' »",
+      "detail_image": "vue du ciel, tout le stade visible, fumigènes verts d'un côté et dorés de l'autre",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "la caméra plonge du ciel vers Léo qui court",
+          "camera": "plongee_drone",
+          "son": "vent, foule qui monte"
+        },
+        {
+          "t": "2-4",
+          "action": "Arthur fonce sur lui en le pointant du menton",
+          "camera": "suivi_course"
+        },
+        {
+          "t": "4-6",
+          "action": "Léo l'efface d'un crochet et se retrouve face au but",
+          "camera": "whip_pan",
+          "son": "whoosh, cri de la foule"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "arthur",
+          "fonction": "attaque",
+          "emotion": "moqueur, traînant, en courant",
+          "texte": "Le petit renard va encore faire une passe !"
+        },
+        {
+          "t": "2.9-4.2",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "sec, concentré",
+          "texte": "Pas ce soir."
+        },
+        {
+          "t": "4.5-5.8",
+          "parle": "maxime",
+          "fonction": "reaction",
+          "emotion": "hurle",
+          "texte": "Il est passé !",
+          "hors_champ": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "stade_finale",
+      "lumiere": "fin_journee",
+      "cadrage": "PA",
+      "angle": "dos",
+      "camera": "ralenti",
+      "persos": [
+        {
+          "id": "leo",
+          "tenue": "match",
+          "jeu": "vu de dos face au but, jambe droite qui commence à peine à s'armer pour frapper"
+        },
+        {
+          "id": "maxime",
+          "jeu": "sur la droite, démarqué, bras levé, bouche ouverte qui commence à crier"
+        }
+      ],
+      "detail_image": "en face, le gardien adverse qui commence à plonger, et derrière le but la tribune sud dorée de l'AS Mont-Royal",
+      "fin": {
+        "cadrage": "PE",
+        "angle": "face",
+        "persos": [
+          {
+            "id": "maxime",
+            "jeu": "à genoux sur la pelouse, deux pattes sur la tête, bandeau de travers, effondré"
+          },
+          {
+            "id": "leo",
+            "tenue": "match",
+            "jeu": "au second plan, figé, oreilles plaquées, regard vide"
+          }
+        ],
+        "detail_image": "le ballon qui roule hors du terrain après avoir touché le poteau, l'arbitre qui siffle la fin"
+      },
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Léo arme sa frappe au ralenti, le but s'ouvre devant lui",
+          "camera": "ralenti",
+          "son": "souffle ralenti, cœur qui bat"
+        },
+        {
+          "t": "2-4",
+          "action": "son regard glisse vers Maxime, ses oreilles se plaquent, il hésite",
+          "camera": "crash_zoom"
+        },
+        {
+          "t": "4-6",
+          "action": "au dernier moment, il fait la passe à Maxime",
+          "camera": "whip_pan",
+          "son": "frappe sourde"
+        },
+        {
+          "t": "6-8",
+          "action": "Maxime frappe, le ballon heurte le poteau",
+          "camera": "secousse",
+          "son": "TOINNG métallique"
+        },
+        {
+          "t": "8-10",
+          "action": "le ballon sort, coup de sifflet final, Maxime tombe à genoux",
+          "son": "long coup de sifflet, la foule adverse explose"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.8",
+          "parle": "maxime",
+          "fonction": "reaction",
+          "emotion": "hurle",
+          "texte": "Léo ! Ouvert !"
+        },
+        {
+          "t": "2.0-3.6",
+          "parle": "leo",
+          "fonction": "aveu",
+          "emotion": "pensée intérieure, paniqué",
+          "texte": "Tirer… ou passer ?"
+        },
+        {
+          "t": "4.0-5.6",
+          "parle": "leo",
+          "fonction": "promesse",
+          "emotion": "crié",
+          "texte": "Prends-la, Max !"
+        },
+        {
+          "t": "6.2-7.6",
+          "parle": "maxime",
+          "fonction": "reaction",
+          "emotion": "cri déchirant",
+          "texte": "Non, non, non !"
+        },
+        {
+          "t": "8.2-9.8",
+          "parle": "arthur",
+          "fonction": "attaque",
+          "emotion": "rire par le nez, ravi",
+          "texte": "Merci pour la passe !",
+          "hors_champ": true
+        }
+      ],
+      "texte_ecran": "IL A PASSÉ 😱"
+    },
+    {
+      "n": 4,
+      "role": "temoin",
+      "duree": 6,
+      "lieu": "stade_finale",
+      "lumiere": "fin_journee",
+      "cadrage": "GP",
+      "angle": "contre_plongee",
+      "camera": "epaule",
+      "persos": [
+        {
+          "id": "arthur",
+          "tenue": "match",
+          "jeu": "penché vers Léo, se recoiffe la crinière d'une patte, le coin de la bouche qui commence à se relever en sourire"
+        },
+        {
+          "id": "leo",
+          "tenue": "match",
+          "jeu": "de dos en amorce, flou, épaules basses"
+        }
+      ],
+      "detail_image": "derrière Arthur, la tribune ouest blanche et or en fête sous les fumigènes dorés",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Arthur se penche vers Léo et rit par le nez",
+          "camera": "epaule",
+          "son": "foule adverse qui chante"
+        },
+        {
+          "t": "2-4",
+          "action": "Léo relève la tête d'un coup, yeux humides mais furieux",
+          "camera": "crash_zoom"
+        },
+        {
+          "t": "4-6",
+          "action": "Arthur lui tapote la joue et s'éloigne en riant",
+          "son": "petit rire nasal"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "arthur",
+          "fonction": "attaque",
+          "emotion": "méprisant, traînant",
+          "texte": "T'es né pour faire des passes, toi."
+        },
+        {
+          "t": "2.7-4.1",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "voix qui tremble mais ferme",
+          "texte": "La prochaine fois, je tire."
+        },
+        {
+          "t": "4.4-5.8",
+          "parle": "arthur",
+          "fonction": "menace",
+          "emotion": "glacial, en s'éloignant",
+          "texte": "Y'aura pas de prochaine fois."
+        }
+      ],
+      "texte_ecran": "NÉ POUR FAIRE DES PASSES 😤"
+    },
+    {
+      "n": 5,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "chambre_leo",
+      "lumiere": "nuit_lampe",
+      "cadrage": "PR",
+      "angle": "debullee",
+      "camera": "travelling_avant",
+      "persos": [
+        {
+          "id": "leo",
+          "jeu": "assis au bord du lit dans le noir, tête basse, une larme qui commence à couler, ne remarque pas encore la lettre noire qui glisse sous la porte"
+        }
+      ],
+      "detail_image": "une enveloppe noire marquée d'un hexagone orange à moitié glissée sous la porte de la chambre",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "Léo essuie une larme du revers de la patte",
+          "camera": "travelling_avant",
+          "son": "pluie sur la fenêtre"
+        },
+        {
+          "t": "3-6",
+          "action": "l'enveloppe noire finit de glisser sous la porte, Léo relève la tête",
+          "camera": "whip_pan",
+          "son": "frottement de papier, note grave"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-2.4",
+          "parle": "leo",
+          "fonction": "aveu",
+          "emotion": "brisé, à voix basse",
+          "texte": "J'aurais dû tirer. Juste une fois."
+        },
+        {
+          "t": "3.4-5.6",
+          "parle": "leo",
+          "fonction": "reaction",
+          "emotion": "intrigué, inquiet",
+          "texte": "Une lettre… toute noire ?"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "chambre_leo",
+      "lumiere": "nuit_lampe",
+      "cadrage": "INSERT",
+      "angle": "plongee",
+      "camera": "fixe",
+      "persos": [
+        {
+          "id": "leo",
+          "jeu": "seules ses pattes rousses visibles, qui commencent à déplier une lettre noire"
+        }
+      ],
+      "texte_decor": "lettre noire aux lettres orange fluo : « CONVOCATION · LE BUNKER · 300 ATTAQUANTS · 1 SEUL SURVIVRA »",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "les pattes de Léo déplient la lettre, les lettres orange s'allument",
+          "son": "papier qui se déplie, bourdonnement électrique"
+        },
+        {
+          "t": "2-4",
+          "action": "la lettre se met à briller comme un écran",
+          "camera": "crash_zoom",
+          "son": "grésillement"
+        },
+        {
+          "t": "4-6",
+          "action": "les pattes de Léo serrent la lettre et la froissent de détermination",
+          "son": "papier froissé"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.8",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "monocorde, glaçant, voix sortant de la lettre",
+          "texte": "Trois cents attaquants. Un seul survivra.",
+          "hors_champ": true
+        },
+        {
+          "t": "3.2-5.6",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "à voix basse, déterminé",
+          "texte": "Alors ce sera moi."
+        }
+      ],
+      "texte_ecran": "300 → 1"
+    },
+    {
+      "n": 7,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "hall_bunker",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "dos",
+      "camera": "travelling_arriere",
+      "persos": [
+        {
+          "id": "leo",
+          "tenue": "bunker",
+          "jeu": "vu de dos, deux pattes posées sur une immense porte noire qu'il commence tout juste à pousser, un filet de lumière orange qui passe"
+        },
+        {
+          "id": "jules",
+          "jeu": "à côté de lui, accroché la tête en bas à une barre, qui commence à tourner la tête vers la porte"
+        }
+      ],
+      "detail_image": "par l'entrebâillement de la porte, des néons orange et des silhouettes en combinaisons noires",
+      "fin": {
+        "cadrage": "PE",
+        "angle": "contre_plongee",
+        "persos": [
+          {
+            "id": "bertrand",
+            "jeu": "sur l'écran géant au-dessus de la foule, bol de nouilles à la main, tête penchée à 90 degrés, lunettes qui reflètent la foule"
+          },
+          {
+            "id": "arthur",
+            "jeu": "au premier rang de la foule, se retourne vers Léo avec un sourire supérieur"
+          },
+          {
+            "id": "leo",
+            "tenue": "bunker",
+            "jeu": "au fond, minuscule devant l'écran, rang LED « 300 » sur la poitrine"
+          }
+        ],
+        "detail_image": "300 jeunes attaquants animaux en combinaisons noires, tous les rangs LED orange allumés dans la pénombre"
+      },
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Léo pousse la porte, la lumière orange l'éblouit",
+          "camera": "travelling_arriere",
+          "son": "grincement de porte blindée"
+        },
+        {
+          "t": "2-4",
+          "action": "la caméra recule et révèle les 300 attaquants qui se retournent",
+          "son": "murmure de foule qui enfle"
+        },
+        {
+          "t": "4-6",
+          "action": "Arthur se retourne au premier rang et pointe Léo du menton",
+          "camera": "whip_pan"
+        },
+        {
+          "t": "6-8",
+          "action": "l'écran géant s'allume sur le corbeau qui aspire une nouille",
+          "camera": "crash_zoom",
+          "son": "aspiration de nouille amplifiée"
+        },
+        {
+          "t": "8-10",
+          "action": "silence total, tout le hall lève les yeux vers l'écran",
+          "son": "bourdonnement des néons"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-1.8",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu, choqué",
+          "texte": "Trois cents ?! Sérieux ?"
+        },
+        {
+          "t": "2.2-4.0",
+          "parle": "arthur",
+          "fonction": "attaque",
+          "emotion": "traînant, moqueur, à voix haute",
+          "texte": "Tiens, le roi de la passe."
+        },
+        {
+          "t": "4.3-5.8",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid",
+          "texte": "Ici, on verra qui tire."
+        },
+        {
+          "t": "6.4-9.6",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "monocorde, glacial, après une nouille",
+          "texte": "Bienvenue au Bunker. Deux cent quatre-vingt-dix-neuf vont pleurer."
+        }
+      ],
+      "texte_ecran": "LE BUNKER"
+    },
+    {
+      "n": 8,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "hall_bunker",
+      "lumiere": "neon",
+      "cadrage": "GP",
+      "angle": "face",
+      "camera": "zoom_dramatique",
+      "persos": [
+        {
+          "id": "bertrand",
+          "jeu": "sur l'écran géant, une nouille qui pend du bec, qui commence à remonter ses lunettes d'une plume"
+        }
+      ],
+      "texte_decor": "en bas de l'écran géant : « 300 ATTAQUANTS · 1 PLACE · ÉQUIPE DE FRANCE »",
+      "detail_image": "contrechamp : l'écran vu de face, sous lui les nuques de la foule en combinaisons noires",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Bertrand aspire sa nouille et remonte ses lunettes",
+          "son": "aspiration de nouille"
+        },
+        {
+          "t": "2-4",
+          "action": "il penche la tête à 90 degrés, regard vide",
+          "camera": "zoom_dramatique",
+          "son": "note grave"
+        },
+        {
+          "t": "4-6",
+          "action": "la foule recule d'un pas",
+          "camera": "secousse",
+          "son": "brouhaha choqué"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-2.6",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "lent, glacial",
+          "texte": "Éliminés ? Plus jamais l'équipe de France."
+        },
+        {
+          "t": "2.9-3.9",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "hurle dans les aigus",
+          "texte": "QUOI ?!",
+          "hors_champ": true
+        },
+        {
+          "t": "4.2-5.9",
+          "parle": "bertrand",
+          "fonction": "revelation",
+          "emotion": "murmure",
+          "texte": "L'égoïsme, c'est le talent."
+        }
+      ],
+      "texte_ecran": "Toi, t'aurais tiré ou passé ? 🤔"
+    },
+    {
+      "n": 9,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "profil",
+      "camera": "whip_pan",
+      "persos": [
+        {
+          "id": "arthur",
+          "jeu": "assis sur un lit du bas, rang LED « 12 » sur la poitrine, qui commence à tourner la tête vers la porte"
+        },
+        {
+          "id": "leo",
+          "tenue": "bunker",
+          "jeu": "qui franchit tout juste la porte du dortoir, rang LED « 300 » sur la poitrine"
+        },
+        {
+          "id": "jules",
+          "jeu": "suspendu la tête en bas au lit du haut, queue qui se tortille"
+        }
+      ],
+      "texte_decor": "sur les poitrines, les rangs LED orange : « 12 » chez Arthur, « 300 » chez Léo, « 287 » chez Jules",
+      "detail_image": "derrière eux, la rangée de lits superposés métalliques côté porte blindée « 4B »",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Arthur tourne la tête et voit le rang de Léo",
+          "camera": "whip_pan",
+          "son": "porte qui claque"
+        },
+        {
+          "t": "2-4",
+          "action": "Léo s'avance d'un pas, regard droit dans les yeux d'Arthur",
+          "camera": "crash_zoom"
+        },
+        {
+          "t": "4-6",
+          "action": "Jules se balance la tête en bas entre eux deux",
+          "son": "grincement de lit"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.0",
+          "parle": "arthur",
+          "fonction": "attaque",
+          "emotion": "rire par le nez",
+          "texte": "Rang 300 ? Logique, le passeur."
+        },
+        {
+          "t": "2.3-3.8",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "calme, menaçant",
+          "texte": "Un classement, ça bouge."
+        },
+        {
+          "t": "4.1-5.6",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "rire de hyène",
+          "texte": "Ouh, ça chauffe ici !"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "plongee",
+      "camera": "panoramique",
+      "persos": [
+        {
+          "id": "bertrand",
+          "jeu": "sur l'écran mural, bol de nouilles à la main, regard vide"
+        },
+        {
+          "id": "arthur",
+          "jeu": "debout au centre, qui commence à lever les pattes vers la trappe du plafond"
+        },
+        {
+          "id": "leo",
+          "tenue": "bunker",
+          "jeu": "en retrait contre un lit, yeux qui commencent à suivre la trappe"
+        },
+        {
+          "id": "jules",
+          "jeu": "accroupi sur un lit du haut, prêt à bondir"
+        }
+      ],
+      "texte_decor": "chrono géant orange sur l'écran mural : « 02:00 »",
+      "detail_image": "vue d'en haut, la trappe du plafond qui commence à s'ouvrir, un ballon noir et orange sur le bord",
+      "fin": {
+        "cadrage": "PR",
+        "angle": "face",
+        "persos": [
+          {
+            "id": "arthur",
+            "jeu": "ballon noir et orange en main, bras armé, visant Léo, sourire de prédateur"
+          },
+          {
+            "id": "leo",
+            "tenue": "bunker",
+            "jeu": "au second plan, dos au mur, yeux plissés qui deviennent orange vif"
+          }
+        ],
+        "detail_image": "le chrono sur l'écran mural affiche « 00:05 »"
+      },
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "la trappe s'ouvre, le ballon tombe au centre du dortoir",
+          "camera": "panoramique",
+          "son": "sas qui s'ouvre, rebond lourd"
+        },
+        {
+          "t": "2-4",
+          "action": "Arthur l'attrape et le lance sur Jules",
+          "camera": "whip_pan",
+          "son": "whoosh"
+        },
+        {
+          "t": "4-6",
+          "action": "Jules l'esquive d'une pirouette, le ballon ricoche partout",
+          "camera": "secousse",
+          "son": "rebonds métalliques, cris"
+        },
+        {
+          "t": "6-8",
+          "action": "le chrono défile, les joueurs se jettent le ballon dans tous les sens",
+          "son": "bip du chrono qui accélère"
+        },
+        {
+          "t": "8-10",
+          "action": "Arthur récupère le ballon et vise Léo",
+          "camera": "crash_zoom",
+          "son": "bip, bip, bip"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "monocorde",
+          "texte": "Le ballon à la fin ? Éliminé."
+        },
+        {
+          "t": "2.7-4.0",
+          "parle": "arthur",
+          "fonction": "attaque",
+          "emotion": "ricanant",
+          "texte": "Les petits d'abord !"
+        },
+        {
+          "t": "4.3-6.0",
+          "parle": "jules",
+          "fonction": "riposte",
+          "emotion": "aigu, en pleine pirouette",
+          "texte": "Raté, la crinière !"
+        },
+        {
+          "t": "7.4-9.6",
+          "parle": "arthur",
+          "fonction": "menace",
+          "emotion": "glacial, sourire",
+          "texte": "Toi, le passeur. T'es le prochain."
+        }
+      ],
+      "texte_ecran": "JEU DU CHAT"
+    },
+    {
+      "n": 11,
+      "role": "climax",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "TGP",
+      "angle": "face",
+      "camera": "ralenti",
+      "persos": [
+        {
+          "id": "leo",
+          "tenue": "bunker",
+          "jeu": "yeux ambrés plissés qui commencent à virer à l'orange vif, reflet d'un ballon qui arrive droit sur lui dans les pupilles"
+        }
+      ],
+      "detail_image": "derrière lui, l'écran mural avec le chrono « 00:03 » flou",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Léo esquive le ballon d'un pas de côté, comme s'il l'avait vu venir",
+          "camera": "ralenti",
+          "son": "souffle ralenti"
+        },
+        {
+          "t": "2-4",
+          "action": "il contrôle le ballon du pied d'un geste parfait",
+          "camera": "crash_zoom",
+          "son": "contrôle mat"
+        },
+        {
+          "t": "4-6",
+          "action": "le bout blanc de sa queue frémit, il arme sa frappe",
+          "son": "bip final du chrono"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.8",
+          "parle": "arthur",
+          "fonction": "attaque",
+          "emotion": "moqueur",
+          "texte": "Passe-la, comme d'hab !",
+          "hors_champ": true
+        },
+        {
+          "t": "2.1-4.2",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "voix froide, déterminée",
+          "texte": "Non. Cette fois, je tire."
+        }
+      ],
+      "texte_ecran": "00:03"
+    },
+    {
+      "n": 12,
+      "role": "climax",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "PA",
+      "angle": "profil",
+      "camera": "choc",
+      "persos": [
+        {
+          "id": "leo",
+          "tenue": "bunker",
+          "jeu": "de profil, jambe qui commence à frapper le ballon, regard de tueur"
+        },
+        {
+          "id": "arthur",
+          "jeu": "à quelques mètres, qui commence à se retourner pour fuir, crinière en l'air"
+        }
+      ],
+      "detail_image": "contrechamp côté écran mural : le chrono « 00:01 » et les autres joueurs plaqués contre les lits",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Léo frappe de toutes ses forces",
+          "camera": "choc",
+          "son": "frappe qui claque"
+        },
+        {
+          "t": "2-4",
+          "action": "le ballon touche Arthur dans le dos pile à 00:00, son rang LED passe au rouge « ÉLIMINÉ »",
+          "camera": "secousse",
+          "son": "buzzer strident"
+        },
+        {
+          "t": "4-6",
+          "action": "Jules saute du lit en hurlant, Arthur reste figé",
+          "camera": "whip_pan"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.1-2.3",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "crié en frappant",
+          "texte": "T'es né pour faire des passes ? Regarde."
+        },
+        {
+          "t": "2.5-3.4",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "hurle dans les aigus",
+          "texte": "QUOI ?!",
+          "hors_champ": true
+        },
+        {
+          "t": "3.6-5.6",
+          "parle": "arthur",
+          "fonction": "reaction",
+          "emotion": "incrédule, voix qui se casse",
+          "texte": "Non… pas moi… pas moi !"
+        }
+      ],
+      "texte_ecran": "ÉLIMINÉ 🔥"
+    },
+    {
+      "n": 13,
+      "role": "cliff",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "GP",
+      "angle": "contre_plongee",
+      "camera": "orbite",
+      "persos": [
+        {
+          "id": "arthur",
+          "jeu": "rang LED rouge « ÉLIMINÉ », emmené vers la porte blindée, qui commence à se pencher vers Léo, regard soudain effrayé"
+        },
+        {
+          "id": "leo",
+          "tenue": "bunker",
+          "jeu": "de dos en amorce, immobile, oreilles dressées"
+        }
+      ],
+      "detail_image": "derrière Arthur, la porte blindée noire « 4B » ouverte sur un couloir sombre",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "Arthur se penche vers l'oreille de Léo",
+          "camera": "orbite",
+          "son": "néons qui grésillent"
+        },
+        {
+          "t": "2-4",
+          "action": "il chuchote, les yeux pleins de peur",
+          "camera": "travelling_avant"
+        },
+        {
+          "t": "4-6",
+          "action": "la porte blindée claque entre eux, noir complet",
+          "camera": "secousse",
+          "son": "BOUM métallique, silence"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.8",
+          "parle": "arthur",
+          "fonction": "menace",
+          "emotion": "chuchoté, essoufflé",
+          "texte": "Tu crois que t'as gagné ?"
+        },
+        {
+          "t": "2.0-4.0",
+          "parle": "arthur",
+          "fonction": "revelation",
+          "emotion": "chuchoté, effrayé",
+          "texte": "Le Bunker, c'est pas ce que…"
+        },
+        {
+          "t": "4.4-5.4",
+          "parle": "leo",
+          "fonction": "reaction",
+          "emotion": "choqué",
+          "texte": "Quoi ?!"
+        }
+      ],
+      "texte_ecran": "PARTIE 2 ?"
+    }
+  ],
+  "titre_couverture": "Il a passé. Il l'a payé.",
+  "legende": "Partie 1 · Une passe en finale, et sa vie bascule. 300 attaquants enfermés au Bunker, un seul ira en équipe de France. Lui est classé dernier 😳",
+  "hashtags": [
+    "#foot",
+    "#animation",
+    "#serie",
+    "#lebunker",
+    "#ia",
+    "#partie1"
+  ],
+  "commentaire_epingle": "En finale, Léo devait faire quoi ? ⚽ Tirer / 🤝 Passer à Maxime",
+  "texte_ecran_final": "PARTIE 2 ?"
+}

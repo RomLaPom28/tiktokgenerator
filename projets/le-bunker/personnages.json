@@ -1,0 +1,109 @@
+{
+  "_lisez_moi": "ADN = description copiée MOT POUR MOT dans chaque prompt image où le personnage apparaît. voix = copiée mot pour mot dans chaque prompt Grok. Tous les joueurs ont 18 ans.",
+  "style": "Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor.",
+  "personnages": [
+    {
+      "id": "leo",
+      "nom": "Léo",
+      "animal": "renard",
+      "adn": "Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front",
+      "tenues": {
+        "base": "sweat gris à capuche trop grand, jogging noir, chaussettes dépareillées",
+        "match": "maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés",
+        "bunker": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 »"
+      },
+      "voix": "voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide",
+      "caractere": "lit le jeu avant tout le monde, gentil, trop collectif, doute de lui, explose quand on le pousse à bout",
+      "objectif": "devenir un vrai attaquant, oser tirer, et jouer un jour en équipe de France",
+      "secret": "il voit les trajectoires une seconde avant les autres, mais il a peur d'être celui qui rate",
+      "tics": [
+        "ses oreilles se plaquent quand il doute",
+        "le bout blanc de sa queue frémit quand il voit une ouverture",
+        "ses yeux se plissent et deviennent orange vif quand il se décide"
+      ],
+      "replique_fetiche": "Je l'ai vu avant toi.",
+      "ref": "refs/leo.png"
+    },
+    {
+      "id": "maxime",
+      "nom": "Maxime",
+      "animal": "ours brun",
+      "adn": "Maxime, jeune ours brun de 18 ans, massif et doux, pelage brun chocolat, grosses joues rondes, bandeau éponge vert sur le front, brassard de capitaine jaune au bras",
+      "tenues": {
+        "base": "maillot vert sapin des Tilleuls FC numéro 9, short blanc, chaussettes vertes"
+      },
+      "voix": "voix grave et chaleureuse de grand gaillard de 18 ans, qui se brise quand il est ému",
+      "caractere": "meilleur pote de Léo, capitaine au grand cœur, pas assez rapide pour le haut niveau",
+      "objectif": "monter en national avec ses potes",
+      "secret": "il n'a pas été convoqué au Bunker et ne l'a dit à personne",
+      "tics": [
+        "se frotte la nuque quand il est gêné",
+        "tape l'épaule de Léo",
+        "réajuste son bandeau avant chaque action"
+      ],
+      "replique_fetiche": "Ensemble ou rien, frérot.",
+      "ref": "refs/maxime.png"
+    },
+    {
+      "id": "arthur",
+      "nom": "Arthur",
+      "animal": "lion blanc",
+      "adn": "Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent",
+      "tenues": {
+        "match": "maillot blanc et or de l'AS Mont-Royal numéro 10, brassard doré, short blanc, crampons dorés",
+        "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 »"
+      },
+      "voix": "voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal",
+      "caractere": "star régionale arrogante, humilie les faibles en public, se croit déjà pro",
+      "objectif": "sortir n°1 du Bunker et signer pro",
+      "secret": "il sait quelque chose sur le Bunker que les autres ignorent",
+      "tics": [
+        "se recoiffe la crinière d'une patte",
+        "rit par le nez",
+        "pointe les gens du menton"
+      ],
+      "replique_fetiche": "T'es né pour faire des passes.",
+      "ref": "refs/arthur.png"
+    },
+    {
+      "id": "jules",
+      "nom": "Jules",
+      "animal": "singe capucin",
+      "adn": "Jules, jeune singe capucin de 18 ans, petit et ultra souple, pelage brun clair avec une calotte noire sur le crâne, immense sourire plein de dents, longue queue toujours en mouvement, bracelet de perles orange au poignet",
+      "tenues": {
+        "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 287 »"
+      },
+      "voix": "voix aiguë et rapide de jeune homme de 18 ans, rire de hyène, part dans les aigus quand il est choqué",
+      "caractere": "dribbleur fou, imprévisible, rigole de tout, premier allié de Léo",
+      "objectif": "trouver quelqu'un qui joue aussi fou que lui",
+      "secret": "il parle tout seul à un « monstre » dans sa tête quand il dribble",
+      "tics": [
+        "se suspend la tête en bas n'importe où",
+        "applaudit avec les pieds",
+        "sa queue se tortille en point d'interrogation quand il est choqué"
+      ],
+      "replique_fetiche": "Ça, c'est fou !",
+      "ref": "refs/jules.png"
+    },
+    {
+      "id": "bertrand",
+      "nom": "Bertrand",
+      "animal": "corbeau",
+      "adn": "Bertrand, corbeau maigre d'une quarantaine d'années, plumes noires ébouriffées, coupe au bol de plumes noires, petites lunettes rondes cerclées de métal, cernes profonds, bec long et pâle, regard vide et inquiétant",
+      "tenues": {
+        "base": "long manteau noir à col montant boutonné jusqu'au bec, bol de nouilles instantanées fumant toujours à la main"
+      },
+      "voix": "voix d'homme de 45 ans, monocorde, lente et glaciale, jamais plus forte qu'un murmure, aspire ses nouilles bruyamment entre deux phrases",
+      "caractere": "créateur fou du Bunker, n'apparaît que sur écran géant, méprise le collectif, ne croit qu'à l'égoïsme",
+      "objectif": "fabriquer l'attaquant le plus égoïste du monde pour faire gagner la France",
+      "secret": "il a été écarté de l'équipe de France à 18 ans pour avoir fait une passe",
+      "tics": [
+        "aspire une nouille en plein milieu d'une phrase",
+        "remonte ses lunettes d'une plume",
+        "penche la tête à 90 degrés comme un oiseau"
+      ],
+      "replique_fetiche": "L'égoïsme, c'est le talent.",
+      "ref": "refs/bertrand.png"
+    }
+  ]
+}

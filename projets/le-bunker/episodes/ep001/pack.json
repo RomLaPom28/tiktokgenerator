@@ -1,0 +1,447 @@
+{
+  "id": "ep001",
+  "numero": 1,
+  "titre": "La passe",
+  "resume": "En finale régionale, Léo promet de tout détruire mais fait la passe au lieu de tirer : Maxime touche le poteau, le match est perdu, Arthur l'humilie. Une convocation noire l'envoie au Bunker, où un corbeau fou enferme 300 attaquants pour n'en garder qu'un. Classé dernier, Léo élimine Arthur au jeu du chat d'une frappe à la dernière seconde. Arthur tente de lui révéler un secret sur le Bunker, la porte se ferme.",
+  "projet": "le-bunker",
+  "projet_titre": "Le Bunker",
+  "type": "serie",
+  "portraits": [
+    {
+      "id": "leo",
+      "nom": "Léo",
+      "ref": "refs/leo.png",
+      "prompt": "Fiche de référence personnage : Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, sweat gris à capuche trop grand, jogging noir, chaussettes dépareillées. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (lit le jeu avant tout le monde, gentil, trop collectif, doute de lui, explose quand on le pousse à bout), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "maxime",
+      "nom": "Maxime",
+      "ref": "refs/maxime.png",
+      "prompt": "Fiche de référence personnage : Maxime, jeune ours brun de 18 ans, massif et doux, pelage brun chocolat, grosses joues rondes, bandeau éponge vert sur le front, brassard de capitaine jaune au bras, maillot vert sapin des Tilleuls FC numéro 9, short blanc, chaussettes vertes. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (meilleur pote de Léo, capitaine au grand cœur, pas assez rapide pour le haut niveau), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "arthur",
+      "nom": "Arthur",
+      "ref": "refs/arthur.png",
+      "prompt": "Fiche de référence personnage : Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (star régionale arrogante, humilie les faibles en public, se croit déjà pro), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "jules",
+      "nom": "Jules",
+      "ref": "refs/jules.png",
+      "prompt": "Fiche de référence personnage : Jules, jeune singe capucin de 18 ans, petit et ultra souple, pelage brun clair avec une calotte noire sur le crâne, immense sourire plein de dents, longue queue toujours en mouvement, bracelet de perles orange au poignet, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 287 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (dribbleur fou, imprévisible, rigole de tout, premier allié de Léo), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte, aucun logo."
+    },
+    {
+      "id": "bertrand",
+      "nom": "Bertrand",
+      "ref": "refs/bertrand.png",
+      "prompt": "Fiche de référence personnage : Bertrand, corbeau maigre d'une quarantaine d'années, plumes noires ébouriffées, coupe au bol de plumes noires, petites lunettes rondes cerclées de métal, cernes profonds, bec long et pâle, regard vide et inquiétant, long manteau noir à col montant boutonné jusqu'au bec, bol de nouilles instantanées fumant toujours à la main. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (créateur fou du Bunker, n'apparaît que sur écran géant, méprise le collectif, ne croit qu'à l'égoïsme), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte, aucun logo."
+    }
+  ],
+  "ouverture": "Tu vas générer les images d'une vidéo. Toutes les images : format vertical 9:16, même style, mêmes personnages avec EXACTEMENT les mêmes visages, couleurs et accessoires d'une image à l'autre. Aucun sous-titre ni bulle ; le seul texte autorisé est celui que je décris dans le décor (tableau d'affichage, banderole, maillot), écrit sans faute.\n\nSTYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor.\n\nPERSONNAGES DE CET ÉPISODE (looks fixes) :\n- Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front. Tenues : maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés / sweat gris à capuche trop grand, jogging noir, chaussettes dépareillées / combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 ».\n- Maxime, jeune ours brun de 18 ans, massif et doux, pelage brun chocolat, grosses joues rondes, bandeau éponge vert sur le front, brassard de capitaine jaune au bras. Tenue : maillot vert sapin des Tilleuls FC numéro 9, short blanc, chaussettes vertes.\n- Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent. Tenues : maillot blanc et or de l'AS Mont-Royal numéro 10, brassard doré, short blanc, crampons dorés / combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 ».\n- Jules, jeune singe capucin de 18 ans, petit et ultra souple, pelage brun clair avec une calotte noire sur le crâne, immense sourire plein de dents, longue queue toujours en mouvement, bracelet de perles orange au poignet. Tenue : combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 287 ».\n- Bertrand, corbeau maigre d'une quarantaine d'années, plumes noires ébouriffées, coupe au bol de plumes noires, petites lunettes rondes cerclées de métal, cernes profonds, bec long et pâle, regard vide et inquiétant. Tenue : long manteau noir à col montant boutonné jusqu'au bec, bol de nouilles instantanées fumant toujours à la main.\n\nSi je joins des images de référence, ce sont ces personnages : respecte-les à la lettre.\nJe vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image demandée, sans commentaire. Réponds juste OK à ce message.",
+  "refs": [
+    "refs/leo.png",
+    "refs/arthur.png",
+    "refs/maxime.png",
+    "refs/jules.png",
+    "refs/bertrand.png"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "duree": 6,
+      "role": "accroche",
+      "titre": "Stade de la finale régionale · TGP",
+      "dialogues": [
+        {
+          "t": "0.1-1.6",
+          "qui": "Léo",
+          "texte": "On va les détruire."
+        },
+        {
+          "t": "1.9-3.6",
+          "qui": "Léo",
+          "texte": "Ce soir, on monte en national !"
+        },
+        {
+          "t": "4.0-5.6",
+          "qui": "Maxime",
+          "texte": "Léo ! Je suis seul !"
+        }
+      ],
+      "replique": "On va les détruire. Ce soir, on monte en national ! Léo ! Je suis seul !",
+      "parle": "leo",
+      "texte_ecran": "92e MINUTE · 1-1",
+      "image": "Image 1 : très gros plan sur le visage, les yeux remplissent le cadre, caméra à hauteur des yeux. Décor : grand stade régional plein à craquer au coucher du soleil, pelouse verte rayée, tribunes remplies de supporters animaux, fumigènes verts d'un côté et dorés de l'autre, banderoles « FINALE RÉGIONALE U19 · ACCESSION NATIONALE », grand tableau d'affichage électronique. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés : visage en sueur, yeux ambrés qui se lèvent vers le but, ballon sous le pied, le corps qui commence tout juste à se pencher en avant pour démarrer sa course. En arrière-plan flou, la tribune nord pleine de supporters en vert avec des fumigènes verts. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Léo relève les yeux vers le but, regard de tueur. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : battement de cœur, foule étouffée.\n[0.1-1.6s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, rage contenue, mâchoire serrée) dit en français : « On va les détruire. »\n[1.9-3.6s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, crié en courant) dit en français : « Ce soir, on monte en national ! »\n[2-4s] Il démarre sa course balle au pied, la caméra recule avec lui. Caméra : caméra qui court au ras du sol avec le personnage. Bruitage : crampons sur la pelouse.\n[4-6s] Maxime surgit à sa droite en levant le bras. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : rugissement de la foule.\n[4.0-5.6s] MAXIME (hors champ) (voix grave et chaleureuse de grand gaillard de 18 ans, qui se brise quand il est ému, hurle, essoufflé) dit en français : « Léo ! Je suis seul ! »\nAmbiance sonore : foule qui gronde, tambours, sifflets, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 2,
+      "duree": 6,
+      "role": "developpement",
+      "titre": "Stade de la finale régionale · PE",
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "qui": "Arthur",
+          "texte": "Le petit renard va encore faire une passe !"
+        },
+        {
+          "t": "2.9-4.2",
+          "qui": "Léo",
+          "texte": "Pas ce soir."
+        },
+        {
+          "t": "4.5-5.8",
+          "qui": "Maxime",
+          "texte": "Il est passé !"
+        }
+      ],
+      "replique": "Le petit renard va encore faire une passe ! Pas ce soir. Il est passé !",
+      "parle": "arthur",
+      "texte_ecran": "",
+      "image": "Image 2 : plan d'ensemble qui montre tout le décor et les personnages en pied, caméra en plongée, au-dessus, qui écrase le personnage. Décor : grand stade régional plein à craquer au coucher du soleil, pelouse verte rayée, tribunes remplies de supporters animaux, fumigènes verts d'un côté et dorés de l'autre, banderoles « FINALE RÉGIONALE U19 · ACCESSION NATIONALE », grand tableau d'affichage électronique. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés : petit au centre du terrain, balle au pied, en pleine course vers le but adverse. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, maillot blanc et or de l'AS Mont-Royal numéro 10, brassard doré, short blanc, crampons dorés : plus loin, venant de la droite, qui commence à sprinter vers Léo, sourire supérieur. Vue du ciel, tout le stade visible, fumigènes verts d'un côté et dorés de l'autre. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : tableau d'affichage électronique géant : « TILLEULS FC 1 – 1 AS MONT-ROYAL · 92' ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] La caméra plonge du ciel vers Léo qui court. Caméra : plan aérien qui plonge vers la scène. Bruitage : vent, foule qui monte.\n[0.2-2.6s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, moqueur, traînant, en courant) dit en français : « Le petit renard va encore faire une passe ! »\n[2-4s] Arthur fonce sur lui en le pointant du menton. Caméra : caméra qui court au ras du sol avec le personnage.\n[2.9-4.2s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, sec, concentré) dit en français : « Pas ce soir. »\n[4-6s] Léo l'efface d'un crochet et se retrouve face au but. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : whoosh, cri de la foule.\n[4.5-5.8s] MAXIME (hors champ) (voix grave et chaleureuse de grand gaillard de 18 ans, qui se brise quand il est ému, hurle) dit en français : « Il est passé ! »\nAmbiance sonore : foule qui gronde, tambours, sifflets, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 3,
+      "duree": 10,
+      "role": "retournement",
+      "titre": "Stade de la finale régionale · PA",
+      "dialogues": [
+        {
+          "t": "0.2-1.8",
+          "qui": "Maxime",
+          "texte": "Léo ! Ouvert !"
+        },
+        {
+          "t": "2.0-3.6",
+          "qui": "Léo",
+          "texte": "Tirer… ou passer ?"
+        },
+        {
+          "t": "4.0-5.6",
+          "qui": "Léo",
+          "texte": "Prends-la, Max !"
+        },
+        {
+          "t": "6.2-7.6",
+          "qui": "Maxime",
+          "texte": "Non, non, non !"
+        },
+        {
+          "t": "8.2-9.8",
+          "qui": "Arthur",
+          "texte": "Merci pour la passe !"
+        }
+      ],
+      "replique": "Léo ! Ouvert ! Tirer… ou passer ? Prends-la, Max ! Non, non, non ! Merci pour la passe !",
+      "parle": "maxime",
+      "texte_ecran": "IL A PASSÉ 😱",
+      "image": "Image 3 : plan américain, de la tête aux genoux, personnage vu de dos. Décor : grand stade régional plein à craquer au coucher du soleil, pelouse verte rayée, tribunes remplies de supporters animaux, fumigènes verts d'un côté et dorés de l'autre, banderoles « FINALE RÉGIONALE U19 · ACCESSION NATIONALE », grand tableau d'affichage électronique. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés : vu de dos face au but, jambe droite qui commence à peine à s'armer pour frapper. Maxime, jeune ours brun de 18 ans, massif et doux, pelage brun chocolat, grosses joues rondes, bandeau éponge vert sur le front, brassard de capitaine jaune au bras, maillot vert sapin des Tilleuls FC numéro 9, short blanc, chaussettes vertes : sur la droite, démarqué, bras levé, bouche ouverte qui commence à crier. En face, le gardien adverse qui commence à plonger, et derrière le but la tribune sud dorée de l'AS Mont-Royal. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "Image 3 FIN (dernière image du plan, quelques secondes plus tard) : plan d'ensemble qui montre tout le décor et les personnages en pied, caméra à hauteur des yeux. Décor : grand stade régional plein à craquer au coucher du soleil, pelouse verte rayée, tribunes remplies de supporters animaux, fumigènes verts d'un côté et dorés de l'autre, banderoles « FINALE RÉGIONALE U19 · ACCESSION NATIONALE », grand tableau d'affichage électronique. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Maxime, jeune ours brun de 18 ans, massif et doux, pelage brun chocolat, grosses joues rondes, bandeau éponge vert sur le front, brassard de capitaine jaune au bras, maillot vert sapin des Tilleuls FC numéro 9, short blanc, chaussettes vertes : à genoux sur la pelouse, deux pattes sur la tête, bandeau de travers, effondré. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés : au second plan, figé, oreilles plaquées, regard vide. Le ballon qui roule hors du terrain après avoir touché le poteau, l'arbitre qui siffle la fin. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes à partir de l'image jointe (l'image de fin jointe est la dernière image à atteindre). Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Léo arme sa frappe au ralenti, le but s'ouvre devant lui. Caméra : ralenti dramatique d'une seconde puis reprise à vitesse normale. Bruitage : souffle ralenti, cœur qui bat.\n[0.2-1.8s] MAXIME (voix grave et chaleureuse de grand gaillard de 18 ans, qui se brise quand il est ému, hurle) dit en français : « Léo ! Ouvert ! »\n[2-4s] Son regard glisse vers Maxime, ses oreilles se plaquent, il hésite. Caméra : zoom éclair sur le visage au moment de la réplique-choc.\n[2.0-3.6s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, pensée intérieure, paniqué) dit en français : « Tirer… ou passer ? »\n[4-6s] Au dernier moment, il fait la passe à Maxime. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : frappe sourde.\n[4.0-5.6s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, crié) dit en français : « Prends-la, Max ! »\n[6-8s] Maxime frappe, le ballon heurte le poteau. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : TOINNG métallique.\n[6.2-7.6s] MAXIME (voix grave et chaleureuse de grand gaillard de 18 ans, qui se brise quand il est ému, cri déchirant) dit en français : « Non, non, non ! »\n[8-10s] Le ballon sort, coup de sifflet final, Maxime tombe à genoux. Bruitage : long coup de sifflet, la foule adverse explose.\n[8.2-9.8s] ARTHUR (hors champ) (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, rire par le nez, ravi) dit en français : « Merci pour la passe ! »\nAmbiance sonore : foule qui gronde, tambours, sifflets, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 4,
+      "duree": 6,
+      "role": "temoin",
+      "titre": "Stade de la finale régionale · GP",
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "qui": "Arthur",
+          "texte": "T'es né pour faire des passes, toi."
+        },
+        {
+          "t": "2.7-4.1",
+          "qui": "Léo",
+          "texte": "La prochaine fois, je tire."
+        },
+        {
+          "t": "4.4-5.8",
+          "qui": "Arthur",
+          "texte": "Y'aura pas de prochaine fois."
+        }
+      ],
+      "replique": "T'es né pour faire des passes, toi. La prochaine fois, je tire. Y'aura pas de prochaine fois.",
+      "parle": "arthur",
+      "texte_ecran": "NÉ POUR FAIRE DES PASSES 😤",
+      "image": "Image 4 : gros plan sur le visage et le haut des épaules, caméra en contre-plongée, en dessous, qui rend le personnage imposant. Décor : grand stade régional plein à craquer au coucher du soleil, pelouse verte rayée, tribunes remplies de supporters animaux, fumigènes verts d'un côté et dorés de l'autre, banderoles « FINALE RÉGIONALE U19 · ACCESSION NATIONALE », grand tableau d'affichage électronique. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, maillot blanc et or de l'AS Mont-Royal numéro 10, brassard doré, short blanc, crampons dorés : penché vers Léo, se recoiffe la crinière d'une patte, le coin de la bouche qui commence à se relever en sourire. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés : de dos en amorce, flou, épaules basses. Derrière Arthur, la tribune ouest blanche et or en fête sous les fumigènes dorés. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Arthur se penche vers Léo et rit par le nez. Caméra : caméra à l'épaule, légèrement nerveuse. Bruitage : foule adverse qui chante.\n[0.2-2.4s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, méprisant, traînant) dit en français : « T'es né pour faire des passes, toi. »\n[2-4s] Léo relève la tête d'un coup, yeux humides mais furieux. Caméra : zoom éclair sur le visage au moment de la réplique-choc.\n[2.7-4.1s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, voix qui tremble mais ferme) dit en français : « La prochaine fois, je tire. »\n[4-6s] Arthur lui tapote la joue et s'éloigne en riant. Bruitage : petit rire nasal.\n[4.4-5.8s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, glacial, en s'éloignant) dit en français : « Y'aura pas de prochaine fois. »\nAmbiance sonore : foule qui gronde, tambours, sifflets, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 5,
+      "duree": 6,
+      "role": "developpement",
+      "titre": "Chambre de Léo · PR",
+      "dialogues": [
+        {
+          "t": "0.3-2.4",
+          "qui": "Léo",
+          "texte": "J'aurais dû tirer. Juste une fois."
+        },
+        {
+          "t": "3.4-5.6",
+          "qui": "Léo",
+          "texte": "Une lettre… toute noire ?"
+        }
+      ],
+      "replique": "J'aurais dû tirer. Juste une fois. Une lettre… toute noire ?",
+      "parle": "leo",
+      "texte_ecran": "",
+      "image": "Image 5 : plan rapproché, de la tête à la poitrine, cadre légèrement penché pour le malaise. Décor : petite chambre d'ado de nuit, posters de foot fictifs aux murs, crampons usés au pied du lit, médailles de district sur une étagère, fenêtre sur les toits de la ville. Lumière : nuit, une seule lampe chaude, fortes ombres. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, sweat gris à capuche trop grand, jogging noir, chaussettes dépareillées : assis au bord du lit dans le noir, tête basse, une larme qui commence à couler, ne remarque pas encore la lettre noire qui glisse sous la porte. Une enveloppe noire marquée d'un hexagone orange à moitié glissée sous la porte de la chambre. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-3s] Léo essuie une larme du revers de la patte. Caméra : lent travelling avant vers le visage. Bruitage : pluie sur la fenêtre.\n[0.3-2.4s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, brisé, à voix basse) dit en français : « J'aurais dû tirer. Juste une fois. »\n[3-6s] L'enveloppe noire finit de glisser sous la porte, Léo relève la tête. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : frottement de papier, note grave.\n[3.4-5.6s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, intrigué, inquiet) dit en français : « Une lettre… toute noire ? »\nAmbiance sonore : silence, pluie fine sur la fenêtre, horloge, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 6,
+      "duree": 6,
+      "role": "developpement",
+      "titre": "Chambre de Léo · INSERT",
+      "dialogues": [
+        {
+          "t": "0.2-2.8",
+          "qui": "Bertrand",
+          "texte": "Trois cents attaquants. Un seul survivra."
+        },
+        {
+          "t": "3.2-5.6",
+          "qui": "Léo",
+          "texte": "Alors ce sera moi."
+        }
+      ],
+      "replique": "Trois cents attaquants. Un seul survivra. Alors ce sera moi.",
+      "parle": "bertrand",
+      "texte_ecran": "300 → 1",
+      "image": "Image 6 : très gros plan sur un objet ou une main, caméra en plongée, au-dessus, qui écrase le personnage. Décor : petite chambre d'ado de nuit, posters de foot fictifs aux murs, crampons usés au pied du lit, médailles de district sur une étagère, fenêtre sur les toits de la ville. Lumière : nuit, une seule lampe chaude, fortes ombres. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, sweat gris à capuche trop grand, jogging noir, chaussettes dépareillées : seules ses pattes rousses visibles, qui commencent à déplier une lettre noire. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : lettre noire aux lettres orange fluo : « CONVOCATION · LE BUNKER · 300 ATTAQUANTS · 1 SEUL SURVIVRA ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Les pattes de Léo déplient la lettre, les lettres orange s'allument. Bruitage : papier qui se déplie, bourdonnement électrique.\n[0.2-2.8s] BERTRAND (hors champ) (voix d'homme de 45 ans, monocorde, lente et glaciale, jamais plus forte qu'un murmure, aspire ses nouilles bruyamment entre deux phrases, monocorde, glaçant, voix sortant de la lettre) dit en français : « Trois cents attaquants. Un seul survivra. »\n[2-4s] La lettre se met à briller comme un écran. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : grésillement.\n[3.2-5.6s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, à voix basse, déterminé) dit en français : « Alors ce sera moi. »\n[4-6s] Les pattes de Léo serrent la lettre et la froissent de détermination. Bruitage : papier froissé.\nAmbiance sonore : silence, pluie fine sur la fenêtre, horloge, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 7,
+      "duree": 10,
+      "role": "retournement",
+      "titre": "Grand hall du Bunker · PE",
+      "dialogues": [
+        {
+          "t": "0.3-1.8",
+          "qui": "Jules",
+          "texte": "Trois cents ?! Sérieux ?"
+        },
+        {
+          "t": "2.2-4.0",
+          "qui": "Arthur",
+          "texte": "Tiens, le roi de la passe."
+        },
+        {
+          "t": "4.3-5.8",
+          "qui": "Léo",
+          "texte": "Ici, on verra qui tire."
+        },
+        {
+          "t": "6.4-9.6",
+          "qui": "Bertrand",
+          "texte": "Bienvenue au Bunker. Deux cent quatre-vingt-dix-neuf vont pleurer."
+        }
+      ],
+      "replique": "Trois cents ?! Sérieux ? Tiens, le roi de la passe. Ici, on verra qui tire. Bienvenue au Bunker. Deux cent quatre-vingt-dix-neuf vont pleurer.",
+      "parle": "jules",
+      "texte_ecran": "LE BUNKER",
+      "image": "Image 7 : plan d'ensemble qui montre tout le décor et les personnages en pied, personnage vu de dos. Décor : immense hall souterrain en béton noir, néons orange fluo au plafond, 300 jeunes attaquants animaux en combinaisons noires avec rang LED orange sur la poitrine, écran géant suspendu, logo orange en hexagone avec un B stylisé peint au sol. Lumière : néons froids avec touches de couleur. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : vu de dos, deux pattes posées sur une immense porte noire qu'il commence tout juste à pousser, un filet de lumière orange qui passe. Jules, jeune singe capucin de 18 ans, petit et ultra souple, pelage brun clair avec une calotte noire sur le crâne, immense sourire plein de dents, longue queue toujours en mouvement, bracelet de perles orange au poignet, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 287 » : à côté de lui, accroché la tête en bas à une barre, qui commence à tourner la tête vers la porte. Par l'entrebâillement de la porte, des néons orange et des silhouettes en combinaisons noires. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "Image 7 FIN (dernière image du plan, quelques secondes plus tard) : plan d'ensemble qui montre tout le décor et les personnages en pied, caméra en contre-plongée, en dessous, qui rend le personnage imposant. Décor : immense hall souterrain en béton noir, néons orange fluo au plafond, 300 jeunes attaquants animaux en combinaisons noires avec rang LED orange sur la poitrine, écran géant suspendu, logo orange en hexagone avec un B stylisé peint au sol. Lumière : néons froids avec touches de couleur. Bertrand, corbeau maigre d'une quarantaine d'années, plumes noires ébouriffées, coupe au bol de plumes noires, petites lunettes rondes cerclées de métal, cernes profonds, bec long et pâle, regard vide et inquiétant, long manteau noir à col montant boutonné jusqu'au bec, bol de nouilles instantanées fumant toujours à la main : sur l'écran géant au-dessus de la foule, bol de nouilles à la main, tête penchée à 90 degrés, lunettes qui reflètent la foule. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 » : au premier rang de la foule, se retourne vers Léo avec un sourire supérieur. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : au fond, minuscule devant l'écran, rang LED « 300 » sur la poitrine. 300 jeunes attaquants animaux en combinaisons noires, tous les rangs LED orange allumés dans la pénombre. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes à partir de l'image jointe (l'image de fin jointe est la dernière image à atteindre). Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Léo pousse la porte, la lumière orange l'éblouit. Caméra : travelling arrière qui révèle le décor. Bruitage : grincement de porte blindée.\n[0.3-1.8s] JULES (voix aiguë et rapide de jeune homme de 18 ans, rire de hyène, part dans les aigus quand il est choqué, aigu, choqué) dit en français : « Trois cents ?! Sérieux ? »\n[2-4s] La caméra recule et révèle les 300 attaquants qui se retournent. Bruitage : murmure de foule qui enfle.\n[2.2-4.0s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, traînant, moqueur, à voix haute) dit en français : « Tiens, le roi de la passe. »\n[4-6s] Arthur se retourne au premier rang et pointe Léo du menton. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant.\n[4.3-5.8s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, froid) dit en français : « Ici, on verra qui tire. »\n[6-8s] L'écran géant s'allume sur le corbeau qui aspire une nouille. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : aspiration de nouille amplifiée.\n[6.4-9.6s] BERTRAND (voix d'homme de 45 ans, monocorde, lente et glaciale, jamais plus forte qu'un murmure, aspire ses nouilles bruyamment entre deux phrases, monocorde, glacial, après une nouille) dit en français : « Bienvenue au Bunker. Deux cent quatre-vingt-dix-neuf vont pleurer. »\n[8-10s] Silence total, tout le hall lève les yeux vers l'écran. Bruitage : bourdonnement des néons.\nAmbiance sonore : écho métallique, bourdonnement des néons, murmures de foule, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 8,
+      "duree": 6,
+      "role": "developpement",
+      "titre": "Grand hall du Bunker · GP",
+      "dialogues": [
+        {
+          "t": "0.3-2.6",
+          "qui": "Bertrand",
+          "texte": "Éliminés ? Plus jamais l'équipe de France."
+        },
+        {
+          "t": "2.9-3.9",
+          "qui": "Jules",
+          "texte": "QUOI ?!"
+        },
+        {
+          "t": "4.2-5.9",
+          "qui": "Bertrand",
+          "texte": "L'égoïsme, c'est le talent."
+        }
+      ],
+      "replique": "Éliminés ? Plus jamais l'équipe de France. QUOI ?! L'égoïsme, c'est le talent.",
+      "parle": "bertrand",
+      "texte_ecran": "Toi, t'aurais tiré ou passé ? 🤔",
+      "image": "Image 8 : gros plan sur le visage et le haut des épaules, caméra à hauteur des yeux. Décor : immense hall souterrain en béton noir, néons orange fluo au plafond, 300 jeunes attaquants animaux en combinaisons noires avec rang LED orange sur la poitrine, écran géant suspendu, logo orange en hexagone avec un B stylisé peint au sol. Lumière : néons froids avec touches de couleur. Bertrand, corbeau maigre d'une quarantaine d'années, plumes noires ébouriffées, coupe au bol de plumes noires, petites lunettes rondes cerclées de métal, cernes profonds, bec long et pâle, regard vide et inquiétant, long manteau noir à col montant boutonné jusqu'au bec, bol de nouilles instantanées fumant toujours à la main : sur l'écran géant, une nouille qui pend du bec, qui commence à remonter ses lunettes d'une plume. Contrechamp : l'écran vu de face, sous lui les nuques de la foule en combinaisons noires. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : en bas de l'écran géant : « 300 ATTAQUANTS · 1 PLACE · ÉQUIPE DE FRANCE ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Bertrand aspire sa nouille et remonte ses lunettes. Bruitage : aspiration de nouille.\n[0.3-2.6s] BERTRAND (voix d'homme de 45 ans, monocorde, lente et glaciale, jamais plus forte qu'un murmure, aspire ses nouilles bruyamment entre deux phrases, lent, glacial) dit en français : « Éliminés ? Plus jamais l'équipe de France. »\n[2-4s] Il penche la tête à 90 degrés, regard vide. Caméra : zoom rapide et court sur le visage au moment de la révélation (une seule fois par épisode maximum). Bruitage : note grave.\n[2.9-3.9s] JULES (hors champ) (voix aiguë et rapide de jeune homme de 18 ans, rire de hyène, part dans les aigus quand il est choqué, hurle dans les aigus) dit en français : « QUOI ?! »\n[4-6s] La foule recule d'un pas. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : brouhaha choqué.\n[4.2-5.9s] BERTRAND (voix d'homme de 45 ans, monocorde, lente et glaciale, jamais plus forte qu'un murmure, aspire ses nouilles bruyamment entre deux phrases, murmure) dit en français : « L'égoïsme, c'est le talent. »\nAmbiance sonore : écho métallique, bourdonnement des néons, murmures de foule, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 9,
+      "duree": 6,
+      "role": "developpement",
+      "titre": "Dortoir 4B du Bunker · PR",
+      "dialogues": [
+        {
+          "t": "0.2-2.0",
+          "qui": "Arthur",
+          "texte": "Rang 300 ? Logique, le passeur."
+        },
+        {
+          "t": "2.3-3.8",
+          "qui": "Léo",
+          "texte": "Un classement, ça bouge."
+        },
+        {
+          "t": "4.1-5.6",
+          "qui": "Jules",
+          "texte": "Ouh, ça chauffe ici !"
+        }
+      ],
+      "replique": "Rang 300 ? Logique, le passeur. Un classement, ça bouge. Ouh, ça chauffe ici !",
+      "parle": "arthur",
+      "texte_ecran": "",
+      "image": "Image 9 : plan rapproché, de la tête à la poitrine, personnage de profil. Décor : dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires. Lumière : néons froids avec touches de couleur. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 » : assis sur un lit du bas, rang LED « 12 » sur la poitrine, qui commence à tourner la tête vers la porte. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : qui franchit tout juste la porte du dortoir, rang LED « 300 » sur la poitrine. Jules, jeune singe capucin de 18 ans, petit et ultra souple, pelage brun clair avec une calotte noire sur le crâne, immense sourire plein de dents, longue queue toujours en mouvement, bracelet de perles orange au poignet, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 287 » : suspendu la tête en bas au lit du haut, queue qui se tortille. Derrière eux, la rangée de lits superposés métalliques côté porte blindée « 4B ». STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur les poitrines, les rangs LED orange : « 12 » chez Arthur, « 300 » chez Léo, « 287 » chez Jules. Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Arthur tourne la tête et voit le rang de Léo. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : porte qui claque.\n[0.2-2.0s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, rire par le nez) dit en français : « Rang 300 ? Logique, le passeur. »\n[2-4s] Léo s'avance d'un pas, regard droit dans les yeux d'Arthur. Caméra : zoom éclair sur le visage au moment de la réplique-choc.\n[2.3-3.8s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, calme, menaçant) dit en français : « Un classement, ça bouge. »\n[4-6s] Jules se balance la tête en bas entre eux deux. Bruitage : grincement de lit.\n[4.1-5.6s] JULES (voix aiguë et rapide de jeune homme de 18 ans, rire de hyène, part dans les aigus quand il est choqué, rire de hyène) dit en français : « Ouh, ça chauffe ici ! »\nAmbiance sonore : néons qui grésillent, ventilation, souffles tendus, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 10,
+      "duree": 10,
+      "role": "retournement",
+      "titre": "Dortoir 4B du Bunker · PE",
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "qui": "Bertrand",
+          "texte": "Le ballon à la fin ? Éliminé."
+        },
+        {
+          "t": "2.7-4.0",
+          "qui": "Arthur",
+          "texte": "Les petits d'abord !"
+        },
+        {
+          "t": "4.3-6.0",
+          "qui": "Jules",
+          "texte": "Raté, la crinière !"
+        },
+        {
+          "t": "7.4-9.6",
+          "qui": "Arthur",
+          "texte": "Toi, le passeur. T'es le prochain."
+        }
+      ],
+      "replique": "Le ballon à la fin ? Éliminé. Les petits d'abord ! Raté, la crinière ! Toi, le passeur. T'es le prochain.",
+      "parle": "bertrand",
+      "texte_ecran": "JEU DU CHAT",
+      "image": "Image 10 : plan d'ensemble qui montre tout le décor et les personnages en pied, caméra en plongée, au-dessus, qui écrase le personnage. Décor : dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires. Lumière : néons froids avec touches de couleur. Bertrand, corbeau maigre d'une quarantaine d'années, plumes noires ébouriffées, coupe au bol de plumes noires, petites lunettes rondes cerclées de métal, cernes profonds, bec long et pâle, regard vide et inquiétant, long manteau noir à col montant boutonné jusqu'au bec, bol de nouilles instantanées fumant toujours à la main : sur l'écran mural, bol de nouilles à la main, regard vide. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 » : debout au centre, qui commence à lever les pattes vers la trappe du plafond. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : en retrait contre un lit, yeux qui commencent à suivre la trappe. Jules, jeune singe capucin de 18 ans, petit et ultra souple, pelage brun clair avec une calotte noire sur le crâne, immense sourire plein de dents, longue queue toujours en mouvement, bracelet de perles orange au poignet, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 287 » : accroupi sur un lit du haut, prêt à bondir. Vue d'en haut, la trappe du plafond qui commence à s'ouvrir, un ballon noir et orange sur le bord. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : chrono géant orange sur l'écran mural : « 02:00 ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 10 FIN (dernière image du plan, quelques secondes plus tard) : plan rapproché, de la tête à la poitrine, caméra à hauteur des yeux. Décor : dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires. Lumière : néons froids avec touches de couleur. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 » : ballon noir et orange en main, bras armé, visant Léo, sourire de prédateur. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : au second plan, dos au mur, yeux plissés qui deviennent orange vif. Le chrono sur l'écran mural affiche « 00:05 ». STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : chrono géant orange sur l'écran mural : « 02:00 ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes à partir de l'image jointe (l'image de fin jointe est la dernière image à atteindre). Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] La trappe s'ouvre, le ballon tombe au centre du dortoir. Caméra : panoramique qui passe d'un personnage à l'autre. Bruitage : sas qui s'ouvre, rebond lourd.\n[0.2-2.4s] BERTRAND (voix d'homme de 45 ans, monocorde, lente et glaciale, jamais plus forte qu'un murmure, aspire ses nouilles bruyamment entre deux phrases, monocorde) dit en français : « Le ballon à la fin ? Éliminé. »\n[2-4s] Arthur l'attrape et le lance sur Jules. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant. Bruitage : whoosh.\n[2.7-4.0s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, ricanant) dit en français : « Les petits d'abord ! »\n[4-6s] Jules l'esquive d'une pirouette, le ballon ricoche partout. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : rebonds métalliques, cris.\n[4.3-6.0s] JULES (voix aiguë et rapide de jeune homme de 18 ans, rire de hyène, part dans les aigus quand il est choqué, aigu, en pleine pirouette) dit en français : « Raté, la crinière ! »\n[6-8s] Le chrono défile, les joueurs se jettent le ballon dans tous les sens. Bruitage : bip du chrono qui accélère.\n[7.4-9.6s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, glacial, sourire) dit en français : « Toi, le passeur. T'es le prochain. »\n[8-10s] Arthur récupère le ballon et vise Léo. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : bip, bip, bip.\nAmbiance sonore : néons qui grésillent, ventilation, souffles tendus, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 11,
+      "duree": 6,
+      "role": "climax",
+      "titre": "Dortoir 4B du Bunker · TGP",
+      "dialogues": [
+        {
+          "t": "0.2-1.8",
+          "qui": "Arthur",
+          "texte": "Passe-la, comme d'hab !"
+        },
+        {
+          "t": "2.1-4.2",
+          "qui": "Léo",
+          "texte": "Non. Cette fois, je tire."
+        }
+      ],
+      "replique": "Passe-la, comme d'hab ! Non. Cette fois, je tire.",
+      "parle": "arthur",
+      "texte_ecran": "00:03",
+      "image": "Image 11 : très gros plan sur le visage, les yeux remplissent le cadre, caméra à hauteur des yeux. Décor : dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires. Lumière : néons froids avec touches de couleur. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : yeux ambrés plissés qui commencent à virer à l'orange vif, reflet d'un ballon qui arrive droit sur lui dans les pupilles. Derrière lui, l'écran mural avec le chrono « 00:03 » flou. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Léo esquive le ballon d'un pas de côté, comme s'il l'avait vu venir. Caméra : ralenti dramatique d'une seconde puis reprise à vitesse normale. Bruitage : souffle ralenti.\n[0.2-1.8s] ARTHUR (hors champ) (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, moqueur) dit en français : « Passe-la, comme d'hab ! »\n[2-4s] Il contrôle le ballon du pied d'un geste parfait. Caméra : zoom éclair sur le visage au moment de la réplique-choc. Bruitage : contrôle mat.\n[2.1-4.2s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, voix froide, déterminée) dit en français : « Non. Cette fois, je tire. »\n[4-6s] Le bout blanc de sa queue frémit, il arme sa frappe. Bruitage : bip final du chrono.\nAmbiance sonore : néons qui grésillent, ventilation, souffles tendus, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 12,
+      "duree": 6,
+      "role": "climax",
+      "titre": "Dortoir 4B du Bunker · PA",
+      "dialogues": [
+        {
+          "t": "0.1-2.3",
+          "qui": "Léo",
+          "texte": "T'es né pour faire des passes ? Regarde."
+        },
+        {
+          "t": "2.5-3.4",
+          "qui": "Jules",
+          "texte": "QUOI ?!"
+        },
+        {
+          "t": "3.6-5.6",
+          "qui": "Arthur",
+          "texte": "Non… pas moi… pas moi !"
+        }
+      ],
+      "replique": "T'es né pour faire des passes ? Regarde. QUOI ?! Non… pas moi… pas moi !",
+      "parle": "leo",
+      "texte_ecran": "ÉLIMINÉ 🔥",
+      "image": "Image 12 : plan américain, de la tête aux genoux, personnage de profil. Décor : dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires. Lumière : néons froids avec touches de couleur. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : de profil, jambe qui commence à frapper le ballon, regard de tueur. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 » : à quelques mètres, qui commence à se retourner pour fuir, crinière en l'air. Contrechamp côté écran mural : le chrono « 00:01 » et les autres joueurs plaqués contre les lits. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Léo frappe de toutes ses forces. Caméra : caméra fixe avec une secousse brève au moment de l'impact. Bruitage : frappe qui claque.\n[0.1-2.3s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, crié en frappant) dit en français : « T'es né pour faire des passes ? Regarde. »\n[2-4s] Le ballon touche Arthur dans le dos pile à 00:00, son rang LED passe au rouge « ÉLIMINÉ ». Caméra : secousse cartoon de la caméra à l'impact. Bruitage : buzzer strident.\n[2.5-3.4s] JULES (hors champ) (voix aiguë et rapide de jeune homme de 18 ans, rire de hyène, part dans les aigus quand il est choqué, hurle dans les aigus) dit en français : « QUOI ?! »\n[3.6-5.6s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, incrédule, voix qui se casse) dit en français : « Non… pas moi… pas moi ! »\n[4-6s] Jules saute du lit en hurlant, Arthur reste figé. Caméra : panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant.\nAmbiance sonore : néons qui grésillent, ventilation, souffles tendus, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    },
+    {
+      "n": 13,
+      "duree": 6,
+      "role": "cliff",
+      "titre": "Dortoir 4B du Bunker · GP",
+      "dialogues": [
+        {
+          "t": "0.2-1.8",
+          "qui": "Arthur",
+          "texte": "Tu crois que t'as gagné ?"
+        },
+        {
+          "t": "2.0-4.0",
+          "qui": "Arthur",
+          "texte": "Le Bunker, c'est pas ce que…"
+        },
+        {
+          "t": "4.4-5.4",
+          "qui": "Léo",
+          "texte": "Quoi ?!"
+        }
+      ],
+      "replique": "Tu crois que t'as gagné ? Le Bunker, c'est pas ce que… Quoi ?!",
+      "parle": "arthur",
+      "texte_ecran": "PARTIE 2 ?",
+      "image": "Image 13 : gros plan sur le visage et le haut des épaules, caméra en contre-plongée, en dessous, qui rend le personnage imposant. Décor : dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires. Lumière : néons froids avec touches de couleur. Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 » : rang LED rouge « ÉLIMINÉ », emmené vers la porte blindée, qui commence à se pencher vers Léo, regard soudain effrayé. Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 » : de dos en amorce, immobile, oreilles dressées. Derrière Arthur, la porte blindée noire « 4B » ouverte sur un couloir sombre. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Aucun texte, aucun sous-titre, aucune bulle, aucun logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes à partir de l'image jointe. Animation 3D cartoon, rythme très nerveux, aucun temps mort.\n[0-2s] Arthur se penche vers l'oreille de Léo. Caméra : caméra qui tourne lentement autour du personnage. Bruitage : néons qui grésillent.\n[0.2-1.8s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, chuchoté, essoufflé) dit en français : « Tu crois que t'as gagné ? »\n[2-4s] Il chuchote, les yeux pleins de peur. Caméra : lent travelling avant vers le visage.\n[2.0-4.0s] ARTHUR (voix de jeune homme de 18 ans, posée, traînante et méprisante, petit rire nasal, chuchoté, effrayé) dit en français : « Le Bunker, c'est pas ce que… »\n[4-6s] La porte blindée claque entre eux, noir complet. Caméra : secousse cartoon de la caméra à l'impact. Bruitage : BOUM métallique, silence.\n[4.4-5.4s] LÉO (voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide, choqué) dit en français : « Quoi ?! »\nAmbiance sonore : néons qui grésillent, ventilation, souffles tendus, bruitages cartoon bien appuyés (whoosh, impacts, chocs).\nRègles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique."
+    }
+  ],
+  "titre_couverture": "Il a passé. Il l'a payé.",
+  "publication": "Partie 1 · Une passe en finale, et sa vie bascule. 300 attaquants enfermés au Bunker, un seul ira en équipe de France. Lui est classé dernier 😳\n\n#foot #animation #serie #lebunker #ia #partie1",
+  "commentaire": "En finale, Léo devait faire quoi ? ⚽ Tirer / 🤝 Passer à Maxime",
+  "texte_accroche": "Il pouvait tirer. Il a passé.",
+  "hooks_alternatifs": [
+    "Une passe. Une seule passe. Et j'ai tout perdu.",
+    "300 attaquants. Un seul ira en équipe de France. Moi, je suis 300e.",
+    "Dernière seconde de la finale. Le but est vide. Et je passe."
+  ],
+  "question_milieu": {
+    "plan": 8,
+    "texte": "Toi, t'aurais tiré ou passé ? 🤔"
+  },
+  "duree_totale": 90
+}

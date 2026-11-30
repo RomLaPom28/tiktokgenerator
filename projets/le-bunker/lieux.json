@@ -1,0 +1,29 @@
+{
+  "_lisez_moi": "desc = recopiée mot pour mot dans chaque prompt image ; le côté du décor visible change à chaque plan via detail_image (contrechamps). son = ambiance des prompts Grok.",
+  "lieux": [
+    {
+      "id": "stade_finale",
+      "nom": "Stade de la finale régionale",
+      "desc": "grand stade régional plein à craquer au coucher du soleil, pelouse verte rayée, tribunes remplies de supporters animaux, fumigènes verts d'un côté et dorés de l'autre, banderoles « FINALE RÉGIONALE U19 · ACCESSION NATIONALE », grand tableau d'affichage électronique",
+      "son": "foule qui gronde, tambours, sifflets"
+    },
+    {
+      "id": "chambre_leo",
+      "nom": "Chambre de Léo",
+      "desc": "petite chambre d'ado de nuit, posters de foot fictifs aux murs, crampons usés au pied du lit, médailles de district sur une étagère, fenêtre sur les toits de la ville",
+      "son": "silence, pluie fine sur la fenêtre, horloge"
+    },
+    {
+      "id": "hall_bunker",
+      "nom": "Grand hall du Bunker",
+      "desc": "immense hall souterrain en béton noir, néons orange fluo au plafond, 300 jeunes attaquants animaux en combinaisons noires avec rang LED orange sur la poitrine, écran géant suspendu, logo orange en hexagone avec un B stylisé peint au sol",
+      "son": "écho métallique, bourdonnement des néons, murmures de foule"
+    },
+    {
+      "id": "dortoir_bunker",
+      "nom": "Dortoir 4B du Bunker",
+      "desc": "dortoir en béton noir aux néons orange, onze lits superposés métalliques, écran mural avec un chrono géant, trappe au plafond, porte blindée noire marquée « 4B », jeunes attaquants animaux en combinaisons noires",
+      "son": "néons qui grésillent, ventilation, souffles tendus"
+    }
+  ]
+}
