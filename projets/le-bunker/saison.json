@@ -11,12 +11,12 @@
     {
       "n": 2,
       "format": "test / mise à l'épreuve",
-      "pitch": "Les 11 de la chambre forment une équipe contre les 11 meilleurs. Règle : pas de victoire = celui qui a le moins marqué rentre. Personne ne passe, 0-2. Kévin et Jules recollent à 2-2. Léo, à 0 but, vole le ballon à Kévin à la dernière seconde : 3-2. Le corbeau annonce qu'ils devront voter pour éliminer l'un d'eux ; Thomas vise Léo."
+      "pitch": "Léo savoure l'élimination d'Arthur. Le corbeau : vous êtes 11, donc une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés ; celui qui marque le moins rentre aussi. Personne ne passe, 0-2. À la mi-temps ils se réveillent, 2-2, Léo (0 but) vole le ballon à Kévin : 3-2, la fête. Le corbeau : maintenant, celui qui a le moins marqué…"
     },
     {
       "n": 3,
       "format": "trahison ultime",
-      "pitch": "Le vote : chacun doit désigner qui rentre chez lui. Thomas fait campagne contre Léo. Mathis vend des voix contre des points de classement. Résultat inattendu."
+      "pitch": "La règle tombe : parmi ceux qui n'ont pas marqué, un seul rentre. Départage sous tension, Mathis vend des informations pour se sauver. Baptiste refuse toujours de sprinter."
     },
     {
       "n": 4,
@@ -86,9 +86,9 @@
       "texte": "si le Bunker perd son match final, le centre ferme et tous les joueurs sont bannis de l'équipe de France"
     },
     {
-      "id": "vote",
+      "id": "moins_de_buts",
       "statut": "ouvert",
-      "texte": "Après le match, les 11 doivent voter pour éliminer l'un des leurs ; Thomas veut voter contre Léo, qui a volé le ballon à un coéquipier"
+      "texte": "Règle du match des chambres : celui qui a le moins marqué est éliminé, même après la victoire ; le corbeau va l'appliquer"
     }
   ]
 }
