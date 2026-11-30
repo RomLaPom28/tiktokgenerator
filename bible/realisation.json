@@ -94,5 +94,5 @@
     "orage": "lumière grise d'orage, éclairs par la fenêtre",
     "tele": "obscurité seulement éclairée par la lueur bleue d'un écran"
   },
-  "_dynamisme": "Dans timeline[].camera on peut utiliser n'importe quel code de cameras. Un plan de 6 s = 2 à 3 temps forts, un plan de 10 s = 4 à 5 temps forts."
+  "_dynamisme": "Un seul code camera par plan (champ camera du plan), choisi parmi les caméras sûres pour Grok (bible.py CAMERAS_GROK). Pas de caméra dans la timeline. Un plan de 6 s = 2 actions simples max, un plan de 10 s = 3 max. Les ruptures se font au montage."
 }

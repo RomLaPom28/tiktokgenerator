@@ -61,7 +61,7 @@ Classées par force (vues × commentaires) :
 Sources : guides algorithme TikTok 2026 (Sendible, eClincher, OpusClip, Socialync), aide TikTok « contenu généré par IA »,
 guides de prompts Grok Imagine (fal.ai, Replicate, Morphic). Chiffres = consensus de blogs, pas de données officielles TikTok.
 - **Signaux** : complétion (~70 % visé) et REVISIONNAGES (le plus fort en 2026 selon plusieurs guides) → fin qui boucle sur le début.
-- **Rupture toutes les 2-3 s** : un plan Grok = plusieurs temps forts timecodés (action, réaction, coup de caméra, bruitage).
+- **Rupture toutes les 2-3 s par le montage** : plans courts qui alternent réplique et réaction. DANS un clip Grok : 2-3 gestes simples, une seule caméra, aucun élément qui apparaît (retour utilisateur 30/11/2026 : éléments inventés, mauvais personnage qui parle quand le clip est trop chargé).
   Jamais une seule action molle sur 6 s.
 - **Ping-pong** : 2 personnages se répondent dans le même plan (attaque → réplique → réaction du témoin). Répliques de 1 à 12 mots.
 - **Durées variées** : plans de 6 s (punch) et de 10 s (scènes clés : révélation, humiliation, climax) avec image de DÉBUT + image de FIN.

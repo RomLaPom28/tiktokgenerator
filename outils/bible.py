@@ -52,10 +52,32 @@ QUALITE_IMAGE = ("Qualité : image clé de long-métrage d'animation 3D cartoon 
                  "en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, "
                  "contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux.")
 
-REGLES_GROK = ("Règles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), "
-               "mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, "
-               "lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du "
-               "visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique.")
+REGLES_GROK = ("Règles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, "
+               "mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, "
+               "expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées "
+               "en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage "
+               "ni des mains, aucun sous-titre, aucune musique.")
+
+# Caméras que Grok tient sans inventer de décor ni de personnage (les coups de fouet se font au montage).
+CAMERAS_GROK = {"fixe", "travelling_avant", "travelling_lateral", "panoramique", "zoom_dramatique", "crash_zoom",
+                "ralenti", "secousse", "choc", "epaule"}
+
+PLACES = {"gauche": "à gauche de l'image", "droite": "à droite de l'image", "centre": "au centre de l'image",
+          "premier_plan": "au premier plan, de dos, flou", "fond": "à l'arrière-plan", "ecran": "sur l'écran"}
+
+
+def _place(p):
+    pl = p.get("place")
+    return PLACES.get(pl, pl) if pl else ""
+
+
+def _etiquette(b, p):
+    """Comment Grok reconnaît un personnage : son apparence + sa place dans l'image (Grok ne connaît pas les prénoms).
+    Champ `etiquette` de personnages.json (ex. « le renard roux »), sinon l'animal."""
+    x = b.persos[p["id"]]
+    e = x.get("etiquette") or f"le personnage {x['animal']}"
+    pl = _place(p)
+    return f"{e} {pl}" if pl else e
 
 
 def _texte(plan):
@@ -66,7 +88,8 @@ def _texte(plan):
 
 
 def _persos(b, persos):
-    return [f"{b.persos[p['id']]['adn']}, {b.tenue(p['id'], p.get('tenue'))} : {p['jeu']}." for p in persos]
+    return [f"{b.persos[p['id']]['adn']}, {b.tenue(p['id'], p.get('tenue'))}" + (f", {_place(p)}" if p.get("place") else "")
+            + f" : {p['jeu']}." for p in persos]
 
 
 def prompt_image(b, plan, fin=False):
@@ -105,34 +128,54 @@ def _tc(t):
     return f"[{a}-{z}s]" if z else f"[{a}s]"
 
 
+def _sans_prenoms(b, texte):
+    """Remplace les prénoms par l'apparence (« Léo » → « le renard roux ») : Grok ne connaît pas les prénoms."""
+    import re
+    for x in b.persos.values():
+        if x.get("etiquette"):
+            texte = re.sub(rf"\b{re.escape(x['nom'])}\b", x["etiquette"], texte)
+    return texte
+
+
 def prompt_grok(b, plan):
+    """Prompt vidéo : Grok ne voit que l'image et ne connaît pas les prénoms. On décrit donc qui est où, qui parle
+    (par son apparence et sa place), un seul mouvement de caméra, et peu d'actions simples."""
     from commun import dialogues, duree_plan
     r = b.real
     lieu = b.lieux[plan["lieu"]]
     d = duree_plan(plan)
-    lignes = [f"Vidéo verticale 9:16 de {d} secondes à partir de l'image jointe"
-              + (" (l'image de fin jointe est la dernière image à atteindre)" if plan.get("fin") else "")
-              + ". Animation 3D cartoon, rythme très nerveux, aucun temps mort."]
+    visibles = plan.get("persos", [])
+    lignes = [f"Vidéo verticale 9:16 de {d} secondes qui anime l'image jointe"
+              + (", et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard)" if plan.get("fin") else "")
+              + ". Animation 3D cartoon. Un seul plan continu, sans coupe."]
+    if visibles:
+        lignes.append("À l'image, et personne d'autre :")
+        for p in visibles:
+            x = b.persos[p["id"]]
+            lignes.append(f"- {_etiquette(b, p)} ({x['nom']}) — voix : {x['voix']}.")
+    cam = plan.get("camera", "fixe")
+    lignes.append(f"Caméra : {r['cameras'].get(cam, cam)}, un seul mouvement, lent et continu.")
     evts = []
-    tl = plan.get("timeline") or [{"t": f"0-{d}", "action": plan.get("mouvement", "")}]
-    for e in tl:
-        x = _phrase(e["action"]).rstrip(".") + "."
-        if e.get("camera"):
-            x += f" Caméra : {r['cameras'].get(e['camera'], e['camera'])}."
-        if e.get("son"):
-            x += f" Bruitage : {e['son']}."
-        evts.append((_debut(e["t"]), 0, f"{_tc(e['t'])} {x}"))
+    for e in plan.get("timeline") or [{"t": f"0-{d}", "action": plan.get("mouvement", "")}]:
+        if e.get("action"):
+            evts.append((_debut(e["t"]), 0, f"{_tc(e['t'])} {_phrase(_sans_prenoms(b, e['action'])).rstrip('.')}."
+                                            + (f" Bruitage : {e['son']}." if e.get("son") else "")))
+    ids = {p["id"]: p for p in visibles}
     for di in dialogues(plan):
-        p = b.persos[di["parle"]]
-        evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} {p['nom'].upper()}{' (hors champ)' if di.get('hors_champ') else ''} ({p['voix']}, {di.get('emotion') or 'naturel'}) "
-                                         f"dit en français : « {di['texte']} »"))
-    if not plan.get("timeline") and plan.get("camera"):
-        evts.append((0, -1, f"Caméra : {r['cameras'][plan['camera']]}."))
+        x = b.persos[di["parle"]]
+        emo = di.get("emotion") or "naturel"
+        if di["parle"] in ids and not di.get("hors_champ"):
+            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} {_phrase(_etiquette(b, ids[di['parle']]))} ({x['nom']}) parle, {emo} : "
+                                             f"« {di['texte']} » Les autres ont la bouche fermée."))
+        else:
+            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} Voix hors champ de {x['nom']} ({x['voix']}, {emo}) : "
+                                             f"« {di['texte']} » Personne à l'image ne bouge les lèvres."))
+    lignes.append("Déroulé :")
     lignes += [x for _, _, x in sorted(evts)]
     if not dialogues(plan):
         lignes.append("Personne ne parle : seulement des réactions, des souffles et des bruitages.")
     son = lieu["son"] + (f", {plan['son']}" if plan.get("son") else "")
-    lignes.append(f"Ambiance sonore : {son}, bruitages cartoon bien appuyés (whoosh, impacts, chocs).")
+    lignes.append(f"Ambiance sonore : {son}.")
     lignes.append(REGLES_GROK)
     return "\n".join(lignes)
 

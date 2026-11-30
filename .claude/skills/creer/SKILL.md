@@ -47,10 +47,10 @@ Modèle EXACT du nouveau format : `projets/faux-joueur-district/episodes/ep001/e
 **Chaque plan** :
 ```
 {n, role: accroche|developpement|retournement|temoin|climax|cliff, duree: 6|10, lieu, lumiere, cadrage, angle, camera,
- persos:[{id, tenue?, jeu}],            // = IMAGE DE DÉBUT
+ persos:[{id, tenue?, place?, jeu}],    // = IMAGE DE DÉBUT ; 3 persos max ; place obligatoire dès 2 persos (gauche|droite|centre|premier_plan|fond|ecran)
  detail_image?, texte_decor?,           // texte_decor = texte lisible DANS le décor (tableau d'affichage, banderole, chiffre géant)
  fin?: {cadrage?, angle?, persos:[{id, jeu}], detail_image?},   // OBLIGATOIRE si duree 10 = IMAGE DE FIN
- timeline:[{t:"0-2", action, camera?, son?}],                   // un temps fort toutes les 3 s max
+ timeline:[{t:"0-3", action, son?}],                            // 2 actions max (6 s), 3 max (10 s), gestes simples ; PAS de caméra ici
  dialogues:[{t:"0.3-1.8", parle, emotion, texte}],              // timecodes en secondes, 4,2 mots/s max
  son?, texte_ecran?}                                             // texte_ecran = gros mot affiché au montage
 ```
@@ -61,7 +61,12 @@ Chaque dialogue a `fonction` : attaque | riposte | revelation | reaction | menac
 
 Règles d'écriture (HYPER DYNAMIQUE) :
 - **12 à 16 plans**, mélange de 6 s (punch) et 10 s (scènes clés), au moins 2 × 10 s et 4 × 6 s, rush total 68-92 s.
-- **Rupture toutes les 2-3 s** : action → réplique → réaction → coup de caméra (`whip_pan`, `crash_zoom`, `ralenti`, `secousse`…) → bruitage.
+- **Rupture toutes les 2-3 s par le MONTAGE** (plans courts, réplique → réaction), PAS à l'intérieur d'un clip Grok. Grok ne voit que l'image de début et ne connaît pas les prénoms :
+  - tout personnage qui parle ou agit est DANS l'image de début (sinon `hors_champ`, 1 voix max par plan, jamais un perso visible) ; 2 personnes qui parlent max par plan, 3 répliques max (6 s) / 4 (10 s) ;
+  - un seul mouvement de caméra simple par plan (`fixe`, `travelling_avant`, `travelling_lateral`, `panoramique`, `crash_zoom`, `zoom_dramatique`, `ralenti`, `secousse`, `choc`, `epaule`) ; `whip_pan`, `suivi_course`, `plongee_drone`, `orbite`, `travelling_arriere` font inventer du décor : interdits ;
+  - rien n'apparaît en cours de plan (lettre, écran, ballon, personnage) : tout objet utile est déjà dans l'image de début ; physique simple (pas de ricochets, pas de mêlée) ;
+  - image de fin = MÊME plan quelques secondes plus tard (même angle, mêmes personnages ou moins) ;
+  - débit 3,8 mots/s max ; chaque personnage a une `etiquette` (« le renard roux ») dans personnages.json, que pack.py utilise à la place du prénom.
 - **Ping-pong** : 4+ plans où 2 personnages se répondent ; répliques de 1 à 12 mots, parlées, françaises, qui claquent ; un **témoin** qui réagit en 1 mot (« QUOI ?! ») après chaque réplique-choc.
 - **Hook (plan 1)** : 1re réplique à 0-0,5 s, dit le drame/le secret, cadrage serré. `texte_accroche` 7 mots max. `hooks_alternatifs` : 3 autres premières répliques possibles.
 - **Plan 2** : contexte en une phrase. **Retournements** plans 3-6 ET 7-11. **`question_milieu`** {plan 5-8, texte}.

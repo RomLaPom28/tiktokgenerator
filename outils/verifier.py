@@ -58,10 +58,10 @@ def verifier(projet, nom):
                 erreurs.append(f"plan {p['n']} tenue {pe.get('tenue')} de {pe['id']}")
             if not pe.get("jeu"):
                 erreurs.append(f"plan {p['n']} jeu vide pour {pe['id']}")
-        presents = {x["id"] for x in p.get("persos", [])} | {x["id"] for x in p.get("fin", {}).get("persos", [])}
+        presents = {x["id"] for x in p.get("persos", [])}
         for d in dialogues(p):
             if d.get("parle") not in presents and not d.get("hors_champ"):
-                erreurs.append(f"plan {p['n']} : {d.get('parle')} parle mais n'est pas dans l'image")
+                erreurs.append(f"plan {p['n']} : {d.get('parle')} parle mais n'est pas dans l'image de DÉBUT")
         if not p.get("mouvement") and not p.get("timeline"):
             erreurs.append(f"plan {p['n']} mouvement vide")
     ok(not erreurs, "Codes valides (bible, réalisation)", "; ".join(erreurs) or "oui")
@@ -91,13 +91,45 @@ def verifier(projet, nom):
                 continue
             if not 0 <= a <= z <= d:
                 hors.append(f"{p['n']}:{x['t']}")
-            if x.get("texte") and z > a and len(x["texte"].split()) / (z - a) > 4.2 + 1e-9:
+            if x.get("texte") and z > a and len(x["texte"].split()) / (z - a) > 3.8 + 1e-9:
                 debit.append(f"{p['n']}:« {x['texte'][:25]}… » {len(x['texte'].split()) / (z - a):.1f} mots/s")
-        if len(p.get("timeline") or []) < -(-d // 3):
-            lents.append(f"{p['n']}:{len(p.get('timeline') or [])}/{-(-d // 3)}")
+        if len(p.get("timeline") or []) > (3 if d >= 10 else 2):
+            lents.append(f"{p['n']}:{len(p.get('timeline') or [])} actions")
+    # ---------- lisibilité pour Grok (il ne voit que l'image et ne connaît pas les prénoms) ----------
+    from bible import CAMERAS_GROK
+    g = []
+    for p in bruts:
+        n, d = p["n"], duree_plan(p)
+        ps = p.get("persos", [])
+        ids = [x["id"] for x in ps]
+        if len(ps) > 3:
+            g.append(f"{n}: {len(ps)} personnages à l'image (3 max)")
+        if len(ps) >= 2:
+            places = [x.get("place") for x in ps]
+            if not all(places) or len(set(places)) != len(places):
+                g.append(f"{n}: chaque personnage doit avoir une place différente (gauche, droite, centre, premier_plan, fond, ecran)")
+        if p.get("camera", "fixe") not in CAMERAS_GROK:
+            g.append(f"{n}: caméra {p.get('camera')} trop complexe pour Grok (garder pour le montage)")
+        if any(e.get("camera") for e in p.get("timeline") or []):
+            g.append(f"{n}: un seul mouvement de caméra par plan (pas de caméra dans la timeline)")
+        ds = dialogues(p)
+        if len(ds) > (4 if d >= 10 else 3):
+            g.append(f"{n}: {len(ds)} répliques (3 max en 6 s, 4 en 10 s)")
+        if len({x['parle'] for x in ds}) > 2:
+            g.append(f"{n}: plus de 2 personnages parlent")
+        hc = [x for x in ds if x.get("hors_champ")]
+        if len(hc) > 1 or any(x["parle"] in ids for x in hc):
+            g.append(f"{n}: voix hors champ : 1 max, et jamais d'un personnage visible")
+        f_ = p.get("fin")
+        if f_:
+            if f_.get("angle", p.get("angle")) != p.get("angle"):
+                g.append(f"{n}: l'image de fin doit garder l'angle du début (même plan, quelques secondes plus tard)")
+            if not {x["id"] for x in f_.get("persos", [])} <= set(ids):
+                g.append(f"{n}: un personnage de l'image de fin n'est pas dans l'image de début")
+    ok(not g, "Plans lisibles par Grok (3 persos max placés, 1 caméra simple, fin = même plan, voix identifiées)", "; ".join(g) or "oui")
     ok(not hors, "Timecodes valides et dans la durée du plan", ", ".join(hors) or "oui")
-    ok(not debit, "Débit parlé tenable (4,2 mots/s max, rythme des vidéos virales analysées)", "; ".join(debit) or "oui")
-    ok(not lents, "Un nouveau temps fort toutes les 3 s max (timeline)", ", ".join(lents) or "oui")
+    ok(not debit, "Débit parlé tenable (3,8 mots/s max, sinon la synchro des lèvres décroche)", "; ".join(debit) or "oui")
+    ok(not lents, "Actions simples : 2 max par plan de 6 s, 3 max par plan de 10 s (Grok invente au-delà)", ", ".join(lents) or "oui")
     pingpong = sum(1 for p in plans if len({d["parle"] for d in dialogues(p)}) >= 2)
     ok(pingpong >= 4, "4+ plans en ping-pong (2 personnages se répondent)", pingpong)
     d1 = dialogues(bruts[0])
