@@ -21,6 +21,11 @@ La page est la source de vérité de ce projet :
 - `projets/<projet>/episodes/historique.json` : l'épisode reprend EXACTEMENT la fin du précédent.
 - Idée donnée ou vote gagnant : l'intégrer, quitte à adapter le pitch de saison.
 
+## 1 bis. Faire valider l'histoire AVANT d'écrire (obligatoire, demande utilisateur 30/11/2026)
+Proposer 2 à 3 histoires racontées en langage simple, comme à quelqu'un qui n'a jamais vu la série (test « ma mère comprend ») :
+la phrase d'accroche exacte, la règle de l'épreuve en une phrase, 5 à 7 scènes en une ligne chacune, la fin, la question posée au public.
+Une seule émotion forte et un seul dilemme par épisode. Recommander une option, `AskUserQuestion`, puis seulement écrire les plans.
+
 ## 2. Écrire
 Mêmes règles que `/creer` étape 4 (lire `.claude/skills/creer/SKILL.md` étape 4 : format timeline + dialogues timecodés, plans de 6 et 10 s avec image de fin, ping-pong, rupture toutes les 2-3 s, hooks de rechange, texte dans le décor, style cartoon), plus :
 - `reprend` : comment le plan 1 enchaîne sur la fin précédente. Plan 2 : contexte en une phrase pour les nouveaux.

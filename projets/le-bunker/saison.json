@@ -10,13 +10,13 @@
     },
     {
       "n": 2,
-      "format": "confrontation en huis clos",
-      "pitch": "Léo atterrit dans l'équipe Z, les 11 derniers du classement : Jules, Thomas (taureau), Baptiste (guépard), Kévin (sanglier), Clément (grenouille), Benoît (hérisson), Mathis (fouine). Tout le Bunker se moque d'eux. Au vestiaire, clash : personne ne veut passer, tout le monde veut tirer. Première défaite humiliante."
+      "format": "test / mise à l'épreuve",
+      "pitch": "Les 11 de la chambre forment une équipe contre les 11 meilleurs. Règle : pas de victoire = celui qui a le moins marqué rentre. Personne ne passe, 0-2. Kévin et Jules recollent à 2-2. Léo, à 0 but, vole le ballon à Kévin à la dernière seconde : 3-2. Le corbeau annonce qu'ils devront voter pour éliminer l'un d'eux ; Thomas vise Léo."
     },
     {
       "n": 3,
       "format": "trahison ultime",
-      "pitch": "Mathis la fouine vend les tactiques de l'équipe Z contre des points de classement. Léo le démasque grâce à sa lecture du jeu. Baptiste refuse toujours de sprinter."
+      "pitch": "Le vote : chacun doit désigner qui rentre chez lui. Thomas fait campagne contre Léo. Mathis vend des voix contre des points de classement. Résultat inattendu."
     },
     {
       "n": 4,
@@ -30,7 +30,7 @@
     },
     {
       "n": 6,
-      "format": "test / mise à l'épreuve",
+      "format": "piège",
       "pitch": "Équipes de trois : le gagnant vole un joueur au perdant, celui qui reste seul est éliminé. Rayan, le n°1 glacial, bat Léo et lui prend Jules."
     },
     {
@@ -86,14 +86,9 @@
       "texte": "si le Bunker perd son match final, le centre ferme et tous les joueurs sont bannis de l'équipe de France"
     },
     {
-      "id": "equipe_z",
+      "id": "vote",
       "statut": "ouvert",
-      "texte": "L'équipe Z (les 11 derniers) est éliminée en entier à 3 défaites ; compteur : 1 / 3 après l'épisode 2"
-    },
-    {
-      "id": "mathis_paye",
-      "statut": "ouvert",
-      "texte": "Le rang de Mathis a monté de 20 places après la défaite : quelqu'un le paie"
+      "texte": "Après le match, les 11 doivent voter pour éliminer l'un des leurs ; Thomas veut voter contre Léo, qui a volé le ballon à un coéquipier"
     }
   ]
 }

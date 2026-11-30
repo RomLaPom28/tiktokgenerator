@@ -1,275 +1,357 @@
 {
   "numero": 2,
-  "titre": "L'équipe Z",
-  "format": "confrontation en huis clos",
-  "accroche_type": "aveu",
-  "cliff_type": "révélation coupée",
+  "titre": "Onze contre onze",
+  "format": "test / mise à l'épreuve",
+  "accroche_type": "flash-forward",
+  "cliff_type": "choix impossible",
   "centre": "kevin",
-  "texte_accroche": "Une star éliminée. Puis disparue.",
+  "texte_accroche": "10 secondes pour sauver sa carrière.",
   "question_milieu": {
     "plan": 8,
-    "texte": "Voler le ballon à son coéquipier : t'as le droit ? 🤔"
+    "texte": "Toi, tu lui passerais le ballon ? 🤔"
   },
   "vote_question": "Léo avait le droit de voler le ballon à Kévin ?",
   "fils_avances": [
-    "arthur",
-    "rang",
     "passe",
-    "equipe_z",
-    "mathis_paye"
+    "rang",
+    "vote"
   ],
   "revele": [],
-  "reprend": "Fin de l'épisode 1 : les néons s'éteignent pendant qu'Arthur chuchote. Plan 1 : les néons se sont rallumés, c'est le matin, le lit d'Arthur est vide et sa chaîne dorée est restée sur l'oreiller.",
+  "reprend": "Épisode 1 : Léo a éliminé Arthur, l'un des 12 de sa chambre. Plan 3 : « on était douze, il en reste onze, une équipe ». Le plan 1 est un flash-forward de la fin du match.",
   "moteur": {
-    "desir": "Léo veut prouver que le rang 300 a sa place et gagner le premier match de l'équipe Z, sinon les 11 sont en danger",
-    "injustice": "tout le Bunker se moque des 11 derniers ; Kévin, son propre coéquipier, refuse de lui passer le ballon alors qu'il est seul et l'accuse de faire couler l'équipe",
-    "antagoniste": "Damien, crocodile capitaine de l'équipe W, qui humilie l'équipe Z devant les tribunes ; à l'intérieur, Kévin le rageux ; au-dessus, Bertrand qui récompense l'égoïsme",
-    "enjeu_chiffre": "3 défaites = les 11 éliminés ; score 0-4 puis 1-4 ; rang 300 contre 44 ; Mathis 297 → 277",
-    "force_cachee": "Léo lit le jeu : il voit que Kévin va rater et lui prend le ballon au moment exact",
-    "payoff": "Léo vole le ballon à Kévin, marque contre l'équipe W et renvoie à Damien sa phrase « ça touche pas le ballon »",
+    "desir": "Léo veut rester au Bunker : il doit marquer au moins un but pour ne pas être éliminé",
+    "injustice": "son propre coéquipier Kévin refuse de lui passer le ballon pour que ce soit lui qui saute, et le capitaine adverse l'humilie devant tout le Bunker",
+    "antagoniste": "Kévin à l'intérieur de l'équipe ; Damien, crocodile capitaine des 11 meilleurs ; Bertrand qui invente les règles",
+    "enjeu_chiffre": "pas de victoire = celui qui a le moins marqué rentre ; 0-2, 1-2, 2-2 ; Léo 0 but ; 10 secondes",
+    "force_cachee": "Léo lit le jeu : il voit que le gardien va arrêter Kévin avant même le tir",
+    "payoff": "Léo vole le ballon à Kévin, marque à la dernière seconde (3-2) et renvoie à Damien sa phrase",
     "callback": "ça touche pas le ballon",
-    "kicker": "l'équipe a perdu mais Mathis a gagné 20 places : quelqu'un le paie, et il propose à Léo de lui dire qui"
+    "kicker": "demain les 11 voteront pour éliminer l'un d'eux, et Thomas annonce qu'il votera contre Léo"
   },
   "hooks_alternatifs": [
-    "Les onze pires joueurs du Bunker. Et moi, je suis le pire.",
-    "Mon coéquipier refuse de me passer le ballon. Alors je le lui vole.",
-    "On a perdu. Et pourtant, lui, il a gagné vingt places."
+    "Mon coéquipier préfère perdre plutôt que de me passer le ballon.",
+    "Ce soir, celui qui ne marque pas rentre chez lui. Moi, j'ai zéro but.",
+    "Les onze pires du Bunker contre les onze meilleurs. Et personne veut passer."
   ],
   "recettes_utilisees": [
     "Moteur d'histoire : payoff par la phrase du méchant (callback)",
     "Sous-estimé à force cachée",
     "Témoin choqué après chaque réplique-choc",
     "Gros chiffre lisible à l'écran",
-    "Partie N+1 = reprise de la fin de N",
-    "Lisibilité : carte d'identité à l'écran pour chaque nouveau personnage"
+    "Lisibilité : règle en une phrase + carte d'identité à l'écran"
   ],
   "plans": [
     {
       "n": 1,
       "role": "accroche",
       "duree": 6,
-      "lieu": "dortoir_bunker",
+      "lieu": "terrain_bunker",
       "lumiere": "neon",
       "cadrage": "PR",
       "angle": "face",
-      "camera": "travelling_avant",
-      "comprendre": "Le lendemain de l'épisode 1 : Arthur, éliminé, a disparu du dortoir en laissant sa chaîne.",
+      "camera": "crash_zoom",
+      "comprendre": "Un joueur doit marquer dans les 10 dernières secondes ou sa carrière s'arrête, et son propre coéquipier refuse de lui donner le ballon.",
       "persos": [
         {
-          "id": "jules",
+          "id": "kevin",
           "place": "gauche",
-          "jeu": "suspendu la tête en bas au lit superposé, yeux écarquillés, queue tortillée en point d'interrogation"
+          "jeu": "ballon noir et orange au pied, dents serrées, regard furieux vers le renard"
         },
         {
           "id": "leo",
           "place": "droite",
-          "jeu": "debout, oreilles plaquées, fixe le lit du haut vide"
+          "jeu": "visage en sueur, yeux plissés devenus orange vif, penché vers le ballon"
         }
       ],
-      "detail_image": "entre eux, au fond, un lit superposé du haut vide aux draps défaits, avec une petite chaîne dorée posée sur l'oreiller",
       "timeline": [
         {
           "t": "0-3",
-          "action": "le renard roux fixe le lit vide, la mâchoire serrée",
-          "son": "néons qui grésillent"
+          "action": "le renard fixe le ballon aux pieds du sanglier, haletant",
+          "son": "battement de cœur, foule étouffée"
         },
         {
           "t": "3-6",
-          "action": "le petit singe capucin, toujours la tête en bas, tourne les yeux vers le renard"
+          "action": "le sanglier recule le ballon et montre les défenses",
+          "son": "grognement"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-3.0",
+          "parle": "leo",
+          "fonction": "aveu",
+          "emotion": "haletant, rage contenue",
+          "texte": "Dix secondes. Si je marque pas, je rentre chez moi."
+        },
+        {
+          "t": "3.3-5.0",
+          "parle": "kevin",
+          "fonction": "menace",
+          "emotion": "hurle",
+          "texte": "Touche pas à MON ballon !"
+        }
+      ],
+      "texte_ecran": "90e MINUTE · 2-2"
+    },
+    {
+      "n": 2,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "hall_bunker",
+      "lumiere": "neon",
+      "cadrage": "GP",
+      "angle": "face",
+      "camera": "zoom_dramatique",
+      "comprendre": "Pourquoi le Bunker existe : la France n'a plus de buteur, on enferme 300 jeunes attaquants pour en garder un seul.",
+      "persos": [
+        {
+          "id": "bertrand",
+          "place": "ecran",
+          "jeu": "en gros plan sur l'écran géant du hall, bol de nouilles à la main, regard vide derrière ses lunettes rondes"
+        }
+      ],
+      "texte_decor": "en bas de l'écran géant, en lettres orange : « 300 ATTAQUANTS · 1 SEUL BUTEUR POUR LES BLEUS »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le corbeau remonte ses lunettes d'une plume"
+        },
+        {
+          "t": "3-6",
+          "action": "il aspire une nouille sans quitter la caméra des yeux",
+          "son": "aspiration de nouille amplifiée"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "parle": "bertrand",
+          "fonction": "revelation",
+          "emotion": "monocorde, glacial",
+          "texte": "La France ne marque plus de buts."
+        },
+        {
+          "t": "2.6-5.4",
+          "parle": "bertrand",
+          "fonction": "promesse",
+          "emotion": "murmure lent",
+          "texte": "Trois cents attaquants enfermés ici. Un seul sera son buteur."
+        }
+      ],
+      "texte_ecran": "LA VEILLE · LE BUNKER"
+    },
+    {
+      "n": 3,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "profil",
+      "camera": "fixe",
+      "comprendre": "Ils étaient 12 dans la chambre, Léo en a éliminé un à l'épisode 1 : il reste 11, une équipe de foot.",
+      "persos": [
+        {
+          "id": "jules",
+          "place": "gauche",
+          "jeu": "suspendu la tête en bas au lit superposé, grand sourire plein de dents"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "assis sur son lit, compte sur ses doigts"
+        }
+      ],
+      "detail_image": "derrière eux, les lits superposés de la chambre et un lit vide aux draps défaits",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard lève dix doigts puis un de plus"
+        },
+        {
+          "t": "3-6",
+          "action": "le petit singe applaudit avec les pieds, toujours la tête en bas",
+          "son": "applaudissements"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.9",
+          "parle": "leo",
+          "fonction": "revelation",
+          "emotion": "pensif",
+          "texte": "Dans ma chambre, on était douze."
+        },
+        {
+          "t": "2.1-4.3",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu, ravi",
+          "texte": "Et toi, t'en as sorti un hier !"
+        },
+        {
+          "t": "4.6-5.8",
+          "parle": "leo",
+          "fonction": "promesse",
+          "emotion": "sérieux",
+          "texte": "Onze. Une équipe."
+        }
+      ],
+      "texte_ecran": "JULES · LE DRIBBLEUR FOU"
+    },
+    {
+      "n": 4,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "contre_plongee",
+      "camera": "panoramique",
+      "comprendre": "La règle du match : si l'équipe ne gagne pas, celui qui a le moins marqué est éliminé. Donc chacun veut marquer lui-même, et Kévin veut que ce soit Léo qui saute.",
+      "persos": [
+        {
+          "id": "bertrand",
+          "place": "ecran",
+          "jeu": "sur l'écran mural du dortoir, penche la tête à 90 degrés"
+        },
+        {
+          "id": "kevin",
+          "place": "gauche",
+          "jeu": "bras croisés, regard mauvais vers le renard"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "debout, oreilles qui se plaquent"
+        }
+      ],
+      "texte_decor": "sur l'écran mural, en lettres orange : « CE SOIR : LES 11 DERNIERS CONTRE LES 11 MEILLEURS »",
+      "fin": {
+        "persos": [
+          {
+            "id": "bertrand",
+            "jeu": "nouille qui pend du bec"
+          },
+          {
+            "id": "kevin",
+            "jeu": "doigt pointé vers le renard, sourire mauvais"
+          },
+          {
+            "id": "leo",
+            "jeu": "mâchoire serrée, regard qui devient dur"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-4",
+          "action": "le corbeau parle depuis l'écran, les joueurs lèvent la tête",
+          "son": "bourdonnement des néons"
+        },
+        {
+          "t": "4-7",
+          "action": "le sanglier se tourne lentement vers le renard"
+        },
+        {
+          "t": "7-10",
+          "action": "le sanglier pointe le renard du doigt avec un sourire mauvais",
+          "son": "grognement"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "bertrand",
+          "fonction": "revelation",
+          "emotion": "monocorde",
+          "texte": "Ce soir, vous jouez contre les onze meilleurs."
+        },
+        {
+          "t": "2.8-6.0",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "murmure glacial",
+          "texte": "Pas gagné ? Celui qui a le moins marqué rentre chez lui."
+        },
+        {
+          "t": "6.3-8.8",
+          "parle": "kevin",
+          "fonction": "attaque",
+          "emotion": "ricane, débit mitraillette",
+          "texte": "Si on perd, c'est toi qui sautes. Parfait."
+        }
+      ],
+      "texte_ecran": "PAS GAGNÉ = LE PIRE BUTEUR RENTRE CHEZ LUI"
+    },
+    {
+      "n": 5,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "vestiaire_z",
+      "lumiere": "nuit_lampe",
+      "cadrage": "PT",
+      "angle": "face",
+      "camera": "epaule",
+      "comprendre": "Avant le match, Kévin refuse de jouer avec Léo : il compte gagner seul.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "debout devant son casier, poings serrés"
+        },
+        {
+          "id": "kevin",
+          "place": "droite",
+          "jeu": "noue son bandeau rouge, ne le regarde même pas"
+        }
+      ],
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard s'avance vers le sanglier"
+        },
+        {
+          "t": "3-6",
+          "action": "le sanglier serre son bandeau et passe devant lui",
+          "son": "porte de casier qui claque"
         }
       ],
       "dialogues": [
         {
           "t": "0.2-2.4",
           "parle": "leo",
-          "fonction": "aveu",
-          "emotion": "à voix basse, encore sous le choc",
-          "texte": "Hier soir, j'ai éliminé une star."
-        },
-        {
-          "t": "2.6-4.3",
-          "parle": "jules",
-          "fonction": "reaction",
-          "emotion": "aigu, affolé",
-          "texte": "Ce matin, il a disparu !"
-        },
-        {
-          "t": "4.6-5.9",
-          "parle": "leo",
-          "fonction": "reaction",
-          "emotion": "grave",
-          "texte": "Son lit est vide."
-        }
-      ],
-      "texte_ecran": "LE LENDEMAIN MATIN"
-    },
-    {
-      "n": 2,
-      "role": "developpement",
-      "duree": 6,
-      "lieu": "dortoir_bunker",
-      "lumiere": "neon",
-      "cadrage": "GP",
-      "angle": "face",
-      "camera": "zoom_dramatique",
-      "comprendre": "Contexte pour les nouveaux : 300 joueurs, 1 place, et les 11 derniers forment l'équipe Z qui saute à 3 défaites.",
-      "persos": [
-        {
-          "id": "bertrand",
-          "place": "ecran",
-          "jeu": "en gros plan sur l'écran mural du dortoir, bol de nouilles à la main, regard vide derrière ses lunettes rondes"
-        }
-      ],
-      "texte_decor": "en bas de l'écran mural, en lettres orange : « ÉQUIPE Z · LES 11 DERNIERS · 3 DÉFAITES = DEHORS »",
-      "timeline": [
-        {
-          "t": "0-3",
-          "action": "le corbeau aspire une nouille sans quitter la caméra des yeux",
-          "son": "aspiration de nouille amplifiée"
-        },
-        {
-          "t": "3-6",
-          "action": "il penche la tête à 90 degrés comme un oiseau"
-        }
-      ],
-      "dialogues": [
-        {
-          "t": "0.1-2.9",
-          "parle": "bertrand",
-          "fonction": "revelation",
-          "emotion": "monocorde, glacial",
-          "texte": "Trois cents attaquants. Une seule place en équipe de France."
-        },
-        {
-          "t": "3.2-5.8",
-          "parle": "bertrand",
-          "fonction": "menace",
-          "emotion": "murmure lent",
-          "texte": "Vous, les onze derniers : trois défaites, et dehors."
-        }
-      ],
-      "texte_ecran": "300 JOUEURS · 1 SEULE PLACE"
-    },
-    {
-      "n": 3,
-      "role": "retournement",
-      "duree": 6,
-      "lieu": "dortoir_bunker",
-      "lumiere": "neon",
-      "cadrage": "PT",
-      "angle": "profil",
-      "camera": "epaule",
-      "comprendre": "La règle est collective : l'équipe Z accuse déjà Léo, le dernier, de la faire couler.",
-      "persos": [
-        {
-          "id": "kevin",
-          "place": "gauche",
-          "jeu": "se retourne d'un bloc vers le renard, veines gonflées sur les tempes, doigt pointé"
-        },
-        {
-          "id": "leo",
-          "place": "droite",
-          "jeu": "face à lui, ne recule pas, oreilles plaquées"
-        }
-      ],
-      "timeline": [
-        {
-          "t": "0-3",
-          "action": "le sanglier avance d'un pas en pointant le renard du doigt",
-          "son": "grognement"
-        },
-        {
-          "t": "3-6",
-          "action": "le renard soutient son regard, le menton levé"
-        }
-      ],
-      "dialogues": [
-        {
-          "t": "0.2-2.8",
-          "parle": "kevin",
           "fonction": "attaque",
-          "emotion": "hurle, débit mitraillette",
-          "texte": "On sort tous ? À cause du 300 ?!"
+          "emotion": "tendu, voix qui monte",
+          "texte": "Tu veux perdre juste pour me virer ?"
         },
         {
-          "t": "3.0-5.0",
+          "t": "2.7-4.2",
+          "parle": "kevin",
+          "fonction": "riposte",
+          "emotion": "sec",
+          "texte": "Je veux gagner. Tout seul."
+        },
+        {
+          "t": "4.5-5.9",
           "parle": "leo",
-          "fonction": "riposte",
-          "emotion": "sec, froid",
-          "texte": "Toi, t'es à peine au-dessus. Respire."
-        }
-      ],
-      "texte_ecran": "KÉVIN · 291e · LE RAGEUX"
-    },
-    {
-      "n": 4,
-      "role": "developpement",
-      "duree": 6,
-      "lieu": "dortoir_bunker",
-      "lumiere": "neon",
-      "cadrage": "PA",
-      "angle": "face",
-      "camera": "fixe",
-      "comprendre": "Mathis sait des choses qu'il ne devrait pas savoir : Arthur a été viré de nuit.",
-      "persos": [
-        {
-          "id": "mathis",
-          "place": "gauche",
-          "jeu": "assis sur un lit, se frotte les pattes, sourire en coin, chuchote"
-        },
-        {
-          "id": "jules",
-          "place": "droite",
-          "jeu": "assis en tailleur sur le lit d'en face, penché en avant, bouche ouverte"
-        }
-      ],
-      "detail_image": "derrière eux, le lit du haut vide avec la chaîne dorée sur l'oreiller",
-      "timeline": [
-        {
-          "t": "0-3",
-          "action": "la fouine se penche et chuchote en se frottant les pattes"
-        },
-        {
-          "t": "3-6",
-          "action": "le petit singe sursaute, la fouine sourit trop vite",
-          "son": "grincement de lit"
-        }
-      ],
-      "dialogues": [
-        {
-          "t": "0.2-2.8",
-          "parle": "mathis",
-          "fonction": "revelation",
-          "emotion": "chuchoté, mielleux",
-          "texte": "Le lion ? Viré cette nuit. Sans sa chaîne."
-        },
-        {
-          "t": "3.0-4.7",
-          "parle": "jules",
           "fonction": "reaction",
-          "emotion": "aigu, soupçonneux",
-          "texte": "Comment tu sais ça, toi ?!"
-        },
-        {
-          "t": "4.9-6.0",
-          "parle": "mathis",
-          "fonction": "riposte",
-          "emotion": "sourire trop rapide",
-          "texte": "Je sais tout, frérot."
+          "emotion": "incrédule",
+          "texte": "Contre les onze meilleurs ?"
         }
       ],
-      "texte_ecran": "MATHIS · 297e · IL SAIT TOUT"
+      "texte_ecran": "KÉVIN · LE RAGEUX"
     },
     {
-      "n": 5,
-      "role": "retournement",
+      "n": 6,
+      "role": "developpement",
       "duree": 10,
       "lieu": "terrain_bunker",
       "lumiere": "neon",
       "cadrage": "PE",
-      "angle": "contre_plongee",
-      "camera": "panoramique",
-      "comprendre": "Premier match : équipe Z contre l'équipe W de Damien, devant tout le Bunker qui se moque d'eux.",
+      "angle": "face",
+      "camera": "travelling_avant",
+      "comprendre": "Chacun joue pour lui, ils perdent 0-2, et le capitaine adverse les humilie devant tout le Bunker.",
       "persos": [
         {
           "id": "damien",
@@ -279,16 +361,16 @@
         {
           "id": "kevin",
           "place": "centre",
-          "jeu": "gratte le sol du pied, veines gonflées"
+          "jeu": "essoufflé, gratte le sol du pied, veines gonflées"
         },
         {
           "id": "leo",
           "place": "droite",
-          "jeu": "un peu en retrait, oreilles plaquées, regarde les tribunes"
+          "jeu": "en retrait, mains sur les genoux"
         }
       ],
-      "detail_image": "derrière eux, les tribunes de béton pleines de jeunes attaquants animaux qui rient et les pointent du doigt",
-      "texte_decor": "au fond, le tableau d'affichage géant orange : « MATCH 1 · ÉQUIPE Z 0 – 0 ÉQUIPE W »",
+      "detail_image": "derrière eux, les tribunes de béton pleines de jeunes attaquants animaux qui rient et pointent du doigt",
+      "texte_decor": "au fond, le tableau d'affichage géant orange : « LES 11 DERNIERS 0 – 2 LES 11 MEILLEURS · 45' »",
       "fin": {
         "persos": [
           {
@@ -297,11 +379,11 @@
           },
           {
             "id": "kevin",
-            "jeu": "naseaux qui fument, poings serrés"
+            "jeu": "naseaux qui fument"
           },
           {
             "id": "leo",
-            "jeu": "oreilles plaquées, mâchoire serrée, regard qui devient dur"
+            "jeu": "se redresse, regard dur"
           }
         ]
       },
@@ -318,43 +400,43 @@
         {
           "t": "7-10",
           "action": "le crocodile pointe le renard du doigt",
-          "son": "sifflet lointain"
+          "son": "sifflet"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-2.6",
+          "t": "0.2-2.8",
           "parle": "damien",
           "fonction": "attaque",
           "emotion": "rire gras, à pleine voix",
-          "texte": "Regardez-moi ça ! Les onze derniers du Bunker !"
+          "texte": "Onze joueurs, zéro passe. Vous êtes des touristes !"
         },
         {
-          "t": "2.9-4.9",
+          "t": "3.1-5.3",
           "parle": "kevin",
           "fonction": "riposte",
-          "emotion": "grogne, rageur",
-          "texte": "Rigole, le lézard. Ce soir, tu pleures."
+          "emotion": "rageur",
+          "texte": "Le match fait que commencer, le lézard !"
         },
         {
-          "t": "5.2-7.4",
+          "t": "5.6-7.6",
           "parle": "damien",
           "fonction": "attaque",
-          "emotion": "méprisant, traînant",
+          "emotion": "méprisant, pointe le renard",
           "texte": "Les derniers, ça touche pas le ballon."
         },
         {
-          "t": "7.7-9.6",
-          "parle": "damien",
-          "fonction": "menace",
-          "emotion": "pointe du doigt, ravi",
-          "texte": "Et surtout pas toi, le trois cents."
+          "t": "7.9-9.7",
+          "parle": "kevin",
+          "fonction": "riposte",
+          "emotion": "grogne",
+          "texte": "Grr… Moi, je lâche RIEN !"
         }
       ],
-      "texte_ecran": "DAMIEN · 44e · CAPITAINE ÉQUIPE W"
+      "texte_ecran": "DAMIEN · CAPITAINE DES 11 MEILLEURS"
     },
     {
-      "n": 6,
+      "n": 7,
       "role": "developpement",
       "duree": 6,
       "lieu": "terrain_bunker",
@@ -362,79 +444,127 @@
       "cadrage": "PA",
       "angle": "profil",
       "camera": "travelling_lateral",
-      "comprendre": "Léo est seul face au but, mais Kévin refuse de passer au dernier du classement et rate.",
+      "comprendre": "Kévin marque seul en force : 1-2. Il a du talent, mais Léo n'a toujours aucun but.",
       "persos": [
         {
           "id": "leo",
           "place": "gauche",
-          "jeu": "démarqué à gauche, bras levé, crie vers le sanglier"
+          "jeu": "démarqué, bras levé"
         },
         {
           "id": "kevin",
           "place": "droite",
-          "jeu": "ballon noir et orange au pied, tête baissée, ignore le renard"
+          "jeu": "ballon au pied, tête baissée, fonce vers le but"
         }
       ],
       "timeline": [
         {
           "t": "0-3",
-          "action": "le renard lève le bras, seul, pendant que le sanglier garde le ballon",
+          "action": "le sanglier fonce balle au pied en ignorant le renard",
           "son": "crampons sur le synthétique"
         },
         {
           "t": "3-6",
-          "action": "le sanglier tire de toutes ses forces, le ballon s'envole très haut",
-          "son": "grosse frappe puis huées"
+          "action": "le sanglier tire de toutes ses forces, puis lève les bras",
+          "son": "filet qui tremble, clameur"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-1.8",
+          "t": "0.2-1.6",
           "parle": "leo",
           "fonction": "promesse",
-          "emotion": "crie, essoufflé",
+          "emotion": "crie",
           "texte": "Kévin, je suis seul !"
         },
         {
-          "t": "2.0-4.2",
+          "t": "1.9-3.1",
           "parle": "kevin",
-          "fonction": "attaque",
-          "emotion": "hurle sans le regarder",
-          "texte": "Jamais ! Celui-là, il est à moi !"
+          "fonction": "riposte",
+          "emotion": "hurle",
+          "texte": "Moi aussi. Regarde bien."
         },
         {
-          "t": "4.5-5.8",
-          "parle": "leo",
+          "t": "4.3-5.8",
+          "parle": "kevin",
           "fonction": "reaction",
-          "emotion": "dépité",
-          "texte": "Non… au-dessus."
+          "emotion": "explose de joie",
+          "texte": "BUT ! Tout seul !"
         }
       ],
-      "texte_ecran": "80e MINUTE · 0-4"
+      "texte_ecran": "1-2 · KÉVIN"
     },
     {
-      "n": 7,
+      "n": 8,
+      "role": "temoin",
+      "duree": 6,
+      "lieu": "terrain_bunker",
+      "lumiere": "neon",
+      "cadrage": "GP",
+      "angle": "contre_plongee",
+      "camera": "secousse",
+      "comprendre": "Jules égalise sur un dribble fou, 2-2. Léo est maintenant le seul à 0 but : c'est lui qui sautera si ça finit comme ça.",
+      "persos": [
+        {
+          "id": "jules",
+          "place": "centre",
+          "jeu": "la tête en bas, en appui sur les mains, immense sourire, queue en l'air"
+        }
+      ],
+      "texte_decor": "au fond, le tableau d'affichage géant orange : « LES 11 DERNIERS 2 – 2 LES 11 MEILLEURS · 89' »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le petit singe tourne sur ses mains, la tête en bas, en riant",
+          "son": "rire de hyène, clameur"
+        },
+        {
+          "t": "3-6",
+          "action": "il retombe sur ses pieds et applaudit avec les pieds"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.1-2.1",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "rire de hyène",
+          "texte": "Ça, c'est fou ! Deux partout !"
+        },
+        {
+          "t": "2.4-4.6",
+          "parle": "leo",
+          "fonction": "aveu",
+          "emotion": "à voix basse, angoissé",
+          "texte": "Et moi… toujours zéro but.",
+          "hors_champ": true
+        }
+      ],
+      "texte_ecran": "2-2 · LÉO : 0 BUT"
+    },
+    {
+      "n": 9,
       "role": "retournement",
       "duree": 10,
       "lieu": "terrain_bunker",
       "lumiere": "neon",
       "cadrage": "PE",
-      "angle": "face",
+      "angle": "dos",
       "camera": "ralenti",
-      "comprendre": "Léo applique la loi du Bunker : il prend le ballon à son propre coéquipier et tire.",
+      "comprendre": "Léo voit que le gardien va arrêter Kévin : il lui prend le ballon et tire à la dernière seconde.",
       "persos": [
         {
           "id": "kevin",
           "place": "gauche",
-          "jeu": "ballon au pied devant le but adverse, jambe qui s'arme"
+          "jeu": "ballon au pied face au but adverse, jambe qui s'arme"
         },
         {
           "id": "leo",
           "place": "droite",
-          "jeu": "arrive en glissade, yeux plissés devenus orange vif"
+          "jeu": "arrive en glissade, yeux orange vif"
         }
       ],
-      "detail_image": "au fond, le but adverse aux filets noirs et un gardien de l'équipe W en combinaison noire",
+      "detail_image": "devant eux, le but adverse aux filets noirs et un gardien de l'équipe des 11 meilleurs déjà penché du bon côté",
       "fin": {
         "persos": [
           {
@@ -443,7 +573,7 @@
           },
           {
             "id": "leo",
-            "jeu": "jambe encore tendue après la frappe, queue au bout blanc qui frémit"
+            "jeu": "jambe encore tendue après le tir, queue au bout blanc qui frémit"
           }
         ]
       },
@@ -460,44 +590,44 @@
         },
         {
           "t": "6-10",
-          "action": "le renard frappe de toutes ses forces vers le but",
+          "action": "le renard tire de toutes ses forces vers le but",
           "son": "frappe puis filet qui tremble"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-1.9",
+          "t": "0.1-2.3",
           "parle": "kevin",
           "fonction": "promesse",
           "emotion": "rugit",
-          "texte": "Celui-là, je le mets !"
+          "texte": "Le dernier but, il est pour moi !"
         },
         {
-          "t": "2.2-3.8",
+          "t": "2.5-4.3",
           "parle": "leo",
-          "fonction": "riposte",
+          "fonction": "revelation",
           "emotion": "glacial",
-          "texte": "Non. Il est à moi."
+          "texte": "Le gardien t'attend. Tu vas rater."
         },
         {
-          "t": "4.2-6.0",
+          "t": "4.6-6.3",
           "parle": "kevin",
-          "fonction": "reaction",
-          "emotion": "outré, aigu",
-          "texte": "Tu me VOLES le ballon ?!"
+          "fonction": "attaque",
+          "emotion": "hurle",
+          "texte": "Touche pas à MON ballon !"
         },
         {
-          "t": "6.4-8.6",
+          "t": "6.8-7.6",
           "parle": "leo",
           "fonction": "riposte",
-          "emotion": "froid, déterminé",
-          "texte": "Tu voulais pas passer ? Moi non plus."
+          "emotion": "froid",
+          "texte": "Trop tard."
         }
       ],
-      "texte_ecran": "IL VOLE LE BALLON À SON COÉQUIPIER 😳"
+      "texte_ecran": "90e · 10 SECONDES"
     },
     {
-      "n": 8,
+      "n": 10,
       "role": "climax",
       "duree": 6,
       "lieu": "terrain_bunker",
@@ -505,7 +635,7 @@
       "cadrage": "PR",
       "angle": "contre_plongee",
       "camera": "crash_zoom",
-      "comprendre": "Le dernier du Bunker marque contre l'équipe W et renvoie à Damien sa propre phrase.",
+      "comprendre": "But de Léo à la dernière seconde : 3-2, les 11 derniers battent les 11 meilleurs et Léo est sauvé.",
       "persos": [
         {
           "id": "damien",
@@ -518,12 +648,12 @@
           "jeu": "passe devant lui sans le regarder, regard froid"
         }
       ],
-      "texte_decor": "derrière eux, le tableau d'affichage géant : « ÉQUIPE Z 1 – 4 ÉQUIPE W »",
+      "texte_decor": "au fond, le tableau d'affichage géant orange : « LES 11 DERNIERS 3 – 2 LES 11 MEILLEURS · 90' »",
       "timeline": [
         {
           "t": "0-3",
           "action": "le renard passe devant le crocodile sans s'arrêter",
-          "son": "clameur qui monte"
+          "son": "clameur qui explose"
         },
         {
           "t": "3-6",
@@ -539,151 +669,14 @@
           "texte": "Ça touche pas le ballon, les derniers ? Raté."
         },
         {
-          "t": "2.9-5.4",
+          "t": "2.9-5.2",
           "parle": "damien",
           "fonction": "reaction",
           "emotion": "incrédule, voix qui casse",
-          "texte": "Le trois cents… a marqué ?! Contre nous ?!"
+          "texte": "Trois-deux… par le dernier ?!"
         }
       ],
-      "texte_ecran": "BUT DU RANG 300 🔥"
-    },
-    {
-      "n": 9,
-      "role": "developpement",
-      "duree": 6,
-      "lieu": "vestiaire_z",
-      "lumiere": "nuit_lampe",
-      "cadrage": "GP",
-      "angle": "face",
-      "camera": "fixe",
-      "comprendre": "Match perdu 1-4 : l'équipe Z a 1 défaite sur 3, et le corbeau félicite Léo d'avoir volé le ballon.",
-      "persos": [
-        {
-          "id": "bertrand",
-          "place": "ecran",
-          "jeu": "en gros plan sur l'écran mural fissuré du vestiaire, nouille qui pend du bec, lunettes qui brillent"
-        }
-      ],
-      "texte_decor": "en bas de l'écran : « ÉQUIPE Z 1 – 4 ÉQUIPE W · DÉFAITES : 1 / 3 »",
-      "timeline": [
-        {
-          "t": "0-3",
-          "action": "le corbeau remonte ses lunettes d'une plume"
-        },
-        {
-          "t": "3-6",
-          "action": "il aspire lentement une nouille",
-          "son": "aspiration de nouille amplifiée"
-        }
-      ],
-      "dialogues": [
-        {
-          "t": "0.2-1.8",
-          "parle": "bertrand",
-          "fonction": "menace",
-          "emotion": "monocorde",
-          "texte": "Défaite. Une sur trois."
-        },
-        {
-          "t": "2.2-5.0",
-          "parle": "bertrand",
-          "fonction": "revelation",
-          "emotion": "murmure, presque satisfait",
-          "texte": "Un ballon volé à son coéquipier. Enfin, de l'égoïsme."
-        }
-      ],
-      "texte_ecran": "DÉFAITES : 1 / 3"
-    },
-    {
-      "n": 10,
-      "role": "climax",
-      "duree": 10,
-      "lieu": "vestiaire_z",
-      "lumiere": "nuit_lampe",
-      "cadrage": "PE",
-      "angle": "plongee",
-      "camera": "epaule",
-      "comprendre": "Le vrai problème de l'équipe Z : personne ne passe, tout le monde veut tirer.",
-      "persos": [
-        {
-          "id": "kevin",
-          "place": "gauche",
-          "jeu": "avance vers le renard en le pointant du doigt, défenses en avant"
-        },
-        {
-          "id": "jules",
-          "place": "centre",
-          "jeu": "entre les deux, au fond, bras à moitié levés, queue en point d'interrogation"
-        },
-        {
-          "id": "leo",
-          "place": "droite",
-          "jeu": "debout devant son casier, ne recule pas"
-        }
-      ],
-      "fin": {
-        "persos": [
-          {
-            "id": "kevin",
-            "jeu": "front contre front avec le renard, naseaux qui fument"
-          },
-          {
-            "id": "jules",
-            "jeu": "au fond, les deux mains sur la tête"
-          },
-          {
-            "id": "leo",
-            "jeu": "front contre front avec le sanglier, yeux orange vif"
-          }
-        ]
-      },
-      "timeline": [
-        {
-          "t": "0-3",
-          "action": "le sanglier avance en pointant le renard du doigt",
-          "son": "grognement"
-        },
-        {
-          "t": "3-7",
-          "action": "le renard ne recule pas, les yeux plissés"
-        },
-        {
-          "t": "7-10",
-          "action": "le sanglier et le renard se retrouvent front contre front",
-          "son": "ampoule qui grésille"
-        }
-      ],
-      "dialogues": [
-        {
-          "t": "0.2-2.6",
-          "parle": "kevin",
-          "fonction": "attaque",
-          "emotion": "hurle",
-          "texte": "T'as volé le ballon à ton propre coéquipier !"
-        },
-        {
-          "t": "2.9-5.7",
-          "parle": "leo",
-          "fonction": "riposte",
-          "emotion": "calme, tranchant",
-          "texte": "Et toi, t'as raté onze tirs. Je les ai comptés."
-        },
-        {
-          "t": "6.0-8.0",
-          "parle": "kevin",
-          "fonction": "menace",
-          "emotion": "grogne, à deux centimètres",
-          "texte": "Refais ça, et je te sors moi-même."
-        },
-        {
-          "t": "8.2-9.9",
-          "parle": "leo",
-          "fonction": "riposte",
-          "emotion": "froid",
-          "texte": "Alors passe quand je suis seul."
-        }
-      ]
+      "texte_ecran": "3-2 🔥 VICTOIRE"
     },
     {
       "n": 11,
@@ -691,116 +684,117 @@
       "duree": 6,
       "lieu": "vestiaire_z",
       "lumiere": "nuit_lampe",
-      "cadrage": "PR",
-      "angle": "face",
-      "camera": "travelling_avant",
-      "comprendre": "Kévin crie parce qu'il a peur : le Bunker est sa dernière chance. Léo lui tend la main.",
+      "cadrage": "PA",
+      "angle": "plongee",
+      "camera": "epaule",
+      "comprendre": "Kévin est furieux, mais il finit par admettre qu'il aurait raté : lui qui refusait les passes en réclame une.",
       "persos": [
         {
           "id": "kevin",
           "place": "gauche",
-          "jeu": "assis sur le banc, bandeau rouge à la main, tête basse, voix qui se casse"
+          "jeu": "avance vers le renard en le pointant du doigt, défenses en avant"
+        },
+        {
+          "id": "thomas",
+          "place": "fond",
+          "jeu": "au fond, bras croisés, sourcils froncés, regarde la scène"
         },
         {
           "id": "leo",
           "place": "droite",
-          "jeu": "assis à côté de lui, le regarde"
+          "jeu": "adossé à son casier, calme"
         }
       ],
       "timeline": [
         {
           "t": "0-3",
-          "action": "le sanglier fixe son bandeau rouge dans ses mains"
+          "action": "le sanglier pointe le renard du doigt"
         },
         {
           "t": "3-6",
-          "action": "le renard pose une patte sur son épaule",
-          "son": "goutte d'eau"
+          "action": "le sanglier baisse le bras et détourne les yeux, vexé",
+          "son": "ampoule qui grésille"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-2.0",
+          "t": "0.2-1.9",
           "parle": "kevin",
-          "fonction": "aveu",
-          "emotion": "bas, la voix qui tremble",
-          "texte": "J'ai été viré de quatre clubs."
+          "fonction": "attaque",
+          "emotion": "hurle",
+          "texte": "Tu m'as volé mon but !"
         },
         {
-          "t": "2.3-4.4",
-          "parle": "kevin",
-          "fonction": "aveu",
-          "emotion": "presque un murmure",
-          "texte": "Si je sors d'ici, j'ai plus rien."
-        },
-        {
-          "t": "4.6-5.9",
+          "t": "2.2-3.8",
           "parle": "leo",
-          "fonction": "promesse",
-          "emotion": "doux mais ferme",
-          "texte": "On gagne le prochain."
+          "fonction": "riposte",
+          "emotion": "calme",
+          "texte": "J'ai sauvé l'équipe. Toi compris."
+        },
+        {
+          "t": "4.3-5.9",
+          "parle": "kevin",
+          "fonction": "aveu",
+          "emotion": "grommelle, vexé",
+          "texte": "Prochaine fois, tu me la passes."
         }
-      ]
+      ],
+      "texte_ecran": "THOMAS · LE HÉROS"
     },
     {
       "n": 12,
-      "role": "retournement",
+      "role": "developpement",
       "duree": 6,
       "lieu": "vestiaire_z",
       "lumiere": "nuit_lampe",
-      "cadrage": "PA",
-      "angle": "debullee",
+      "cadrage": "GP",
+      "angle": "face",
       "camera": "fixe",
-      "comprendre": "L'équipe a perdu, mais Mathis est passé de 297e à 277e : impossible sans aide.",
+      "comprendre": "Nouvelle épreuve annoncée : demain, les 11 devront voter pour éliminer l'un d'entre eux.",
       "persos": [
         {
-          "id": "mathis",
-          "tenue": "monte",
-          "place": "gauche",
-          "jeu": "se faufile vers la porte, regarde par-dessus son épaule, sourire trop rapide"
-        },
-        {
-          "id": "leo",
-          "place": "droite",
-          "jeu": "se lève du banc, fixe la poitrine de la fouine"
+          "id": "bertrand",
+          "place": "ecran",
+          "jeu": "en gros plan sur l'écran mural fissuré du vestiaire, nouille qui pend du bec, lunettes qui brillent"
         }
       ],
-      "texte_decor": "sur la poitrine de la fouine, l'écran LED affiche « 277 » ; sur celle du renard, « 300 »",
+      "texte_decor": "en bas de l'écran : « DEMAIN : LE VOTE · 1 D'ENTRE VOUS RENTRE »",
       "timeline": [
         {
           "t": "0-3",
-          "action": "le renard se lève et fixe l'écran LED sur la poitrine de la fouine"
+          "action": "le corbeau aspire lentement une nouille",
+          "son": "aspiration de nouille amplifiée"
         },
         {
           "t": "3-6",
-          "action": "la fouine s'arrête net et se frotte les pattes",
-          "son": "porte qui grince"
+          "action": "il penche la tête à 90 degrés"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-1.8",
-          "parle": "leo",
+          "t": "0.2-1.4",
+          "parle": "bertrand",
           "fonction": "reaction",
-          "emotion": "soupçonneux",
-          "texte": "Attends. Ton rang… il a changé."
+          "emotion": "monocorde",
+          "texte": "Victoire. Bravo."
         },
         {
-          "t": "2.0-3.1",
-          "parle": "mathis",
-          "fonction": "riposte",
-          "emotion": "trop vite",
-          "texte": "Et alors, frérot ?"
+          "t": "1.8-4.6",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "murmure glacial",
+          "texte": "Demain, c'est vous qui choisirez qui rentre chez lui."
         },
         {
-          "t": "3.4-5.9",
-          "parle": "leo",
-          "fonction": "attaque",
-          "emotion": "monte le ton",
-          "texte": "On perd, et toi, tu gagnes vingt places ?!"
+          "t": "5.0-5.8",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu",
+          "texte": "QUOI ?!",
+          "hors_champ": true
         }
       ],
-      "texte_ecran": "297 → 277 ?!"
+      "texte_ecran": "DEMAIN : LE VOTE"
     },
     {
       "n": 13,
@@ -808,60 +802,64 @@
       "duree": 6,
       "lieu": "vestiaire_z",
       "lumiere": "nuit_lampe",
-      "cadrage": "TGP",
+      "cadrage": "PA",
       "angle": "face",
       "camera": "travelling_avant",
-      "comprendre": "Quelqu'un paie Mathis pour faire perdre l'équipe Z : on coupe avant le nom.",
+      "comprendre": "Thomas, qui croit à l'esprit d'équipe, va voter pour éliminer Léo parce qu'il a volé le ballon à un coéquipier.",
       "persos": [
         {
-          "id": "mathis",
-          "tenue": "monte",
-          "place": "centre",
-          "jeu": "visage dans l'ombre de l'ampoule, petits yeux noirs rusés, sourire en coin"
+          "id": "thomas",
+          "place": "gauche",
+          "jeu": "s'avance vers le renard, souffle par les naseaux, regard droit"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "se retourne vers lui, oreilles qui se plaquent"
         }
       ],
       "timeline": [
         {
           "t": "0-3",
-          "action": "la fouine regarde par-dessus son épaule puis fixe la caméra"
+          "action": "le taureau s'avance et se plante devant le renard",
+          "son": "sabots sur le béton"
         },
         {
           "t": "3-6",
-          "action": "son sourire s'élargit lentement",
-          "son": "ampoule qui grésille puis note grave"
+          "action": "ils se fixent sans bouger",
+          "son": "note grave"
         }
       ],
       "dialogues": [
         {
-          "t": "0.2-1.4",
-          "parle": "mathis",
-          "fonction": "riposte",
-          "emotion": "mielleux",
-          "texte": "Moi ? Jamais, frérot."
+          "t": "0.1-2.3",
+          "parle": "thomas",
+          "fonction": "menace",
+          "emotion": "grave, franc",
+          "texte": "Voler un coéquipier ? Je vote contre toi."
         },
         {
-          "t": "1.7-3.9",
-          "parle": "mathis",
-          "fonction": "revelation",
-          "emotion": "chuchoté, sourire",
-          "texte": "Tu veux vraiment savoir qui me paie ?"
-        },
-        {
-          "t": "4.3-5.3",
+          "t": "2.5-3.9",
           "parle": "leo",
-          "fonction": "reaction",
-          "emotion": "choqué",
-          "texte": "Qui ?!",
-          "hors_champ": true
+          "fonction": "riposte",
+          "emotion": "piqué",
+          "texte": "Sans moi, on perdait !"
+        },
+        {
+          "t": "4.2-5.8",
+          "parle": "thomas",
+          "fonction": "attaque",
+          "emotion": "calme, définitif",
+          "texte": "Sans toi, on sera une équipe."
         }
       ],
       "texte_ecran": "PARTIE 3 ?"
     }
   ],
-  "resume": "Le matin, Arthur a disparu en laissant sa chaîne. Le corbeau annonce que les 11 derniers forment l'équipe Z, éliminée en entier à 3 défaites. Premier match contre l'équipe W de Damien qui les humilie ; Kévin refuse de passer à Léo et rate. Léo lui vole le ballon et marque, mais l'équipe perd 1-4. Au vestiaire, clash puis aveu de Kévin. Léo remarque que Mathis a gagné 20 places malgré la défaite : quelqu'un le paie.",
-  "fin": "Mathis, rang 277, sourit : « Tu veux vraiment savoir qui me paie ? » Léo : « Qui ?! » Coupé.",
-  "titre_couverture": "Il vole le ballon à son pote",
-  "legende": "Partie 2 · Les 11 derniers du Bunker forment l'équipe Z : 3 défaites et ils rentrent tous chez eux. Personne ne veut lui passer le ballon… alors Léo le vole 😳",
+  "resume": "La France n'a plus de buteur : 300 jeunes attaquants sont enfermés au Bunker, un seul s'en sortira. Les 11 de la chambre de Léo affrontent les 11 meilleurs ; s'ils ne gagnent pas, celui qui a le moins marqué rentre. Personne ne passe, Kévin veut que Léo saute. 0-2, puis Kévin et Jules égalisent. À la dernière seconde, Léo, toujours à 0 but, vole le ballon à Kévin et marque : 3-2. Le corbeau annonce que demain ils voteront pour éliminer l'un d'eux, et Thomas promet de voter contre Léo.",
+  "fin": "Thomas : « Sans toi, on sera une équipe. » Demain, le vote.",
+  "titre_couverture": "10 secondes pour ne pas rentrer",
+  "legende": "Partie 2 · Les 11 pires du Bunker contre les 11 meilleurs. S'ils ne gagnent pas, celui qui a le moins marqué rentre chez lui. Léo a zéro but… et son coéquipier refuse de lui passer le ballon 😳",
   "hashtags": [
     "#foot",
     "#animation",
@@ -870,6 +868,6 @@
     "#ia",
     "#partie2"
   ],
-  "commentaire_epingle": "Léo avait le droit de voler le ballon à Kévin ? ✅ Oui, c'est le Bunker / ❌ Non, c'est son coéquipier",
+  "commentaire_epingle": "Léo avait le droit de voler le ballon à Kévin ? ✅ Oui, il a gagné le match / ❌ Non, c'est son coéquipier",
   "texte_ecran_final": "PARTIE 3 ?"
 }
