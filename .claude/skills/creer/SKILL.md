@@ -100,6 +100,7 @@ L'histoire validée est la référence : on ne change pas la fin, les retourneme
 
 **Écriture : des outils, pas des quotas.**
 - Toujours : dialogues naturels, parlés, expressifs, qui portent le conflit ; chaque réplique a une `fonction` (attaque, riposte, revelation, reaction, menace, promesse, aveu) ; débit 4,2 mots/s max ; actions simples pour Grok (`capacites_generation`) ; plans de 6 et 10 s ; variété de cadrages, caméras, angles, lumières ; style cartoon exagéré.
+- **Image de début = l'instant AVANT** (retour utilisateur : les images de début spoilaient la scène) : jamais le résultat (chiffre du radar, objet cassé, personnage qui pleure, gagnant) dans `persos[].jeu`, `detail_image` ou `texte_decor` du début. Le résultat va dans `fin` (avec `fin.texte_decor` pour un chiffre) ou dans `texte_ecran` au montage. Un plan de révélation = plutôt 10 s avec image de fin.
 - Quand ça sert l'histoire, pas par défaut : témoin qui réagit, clash attaque → riposte en rafale, callback de la phrase du méchant, gros chiffre dans le décor, boucle de fin, retournement à position fixe, coupure au pire moment.
 - Le dialogue reste la base. Un plan muet est permis s'il porte une tension ou une émotion précise (face-à-face, menace physique, découverte) : champ `muet` = ce qu'il porte. Pas de plan muet par paresse.
 - Vidéo unique : dernier plan `role` = `fin`, `climax` ou `cliff` (payoff, chute, fin ouverte). Série : `cliff` + `#partieN`.

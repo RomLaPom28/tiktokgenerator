@@ -48,7 +48,7 @@
         "Règle qui demande plus de 2 phrases d'explication."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 0/3 dans 0/2 comptes"
@@ -224,7 +224,7 @@
         "Révéler le secret aux autres personnages avant le dernier tiers."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 2/3 dans 2/2 comptes"
@@ -539,7 +539,7 @@
         "Ne pas dire la raison : le héros paraît faible ou idiot."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "1 compte(s) de plus",
@@ -660,7 +660,7 @@
         "Reprendre les insultes des sources."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 2/3 dans 2/2 comptes"
@@ -924,7 +924,7 @@
         "Payoff expédié en une réplique."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 2/3 dans 1/2 comptes"
@@ -1199,7 +1199,7 @@
         "Montrer la violence sur un enfant : couper avant (conformite.json)."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 0/3 dans 0/2 comptes"
@@ -1344,7 +1344,7 @@
         "Verdict sans prix à payer."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 2/3 dans 2/2 comptes"
@@ -1562,7 +1562,7 @@
         "Twist sans indice planté : sentiment de triche."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "a_tester",
         "manque": [
           "1 histoire indépendante de plus"
@@ -1662,7 +1662,7 @@
         "Reprendre la réplique de fin d'une source."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 2/3 dans 2/2 comptes"
@@ -1920,7 +1920,7 @@
         "« Republie », « abonne-toi », « like si… » : appât interdit (conformite.json, appats_interdits) même si un compte du corpus le fait."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 0/3 dans 0/2 comptes"
@@ -2078,7 +2078,7 @@
         "Plusieurs chiffres concurrents dans le même plan."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 1/3 dans 1/2 comptes"
@@ -2251,7 +2251,7 @@
         "Copier cadrages et musique d'un compte précis."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "2 compte(s) de plus",
@@ -2372,7 +2372,7 @@
         "Témoin qui explique au lieu de réagir."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "a_tester",
         "manque": [
           "1 compte de plus",
@@ -2438,7 +2438,7 @@
         "Résumé lent de la partie précédente."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "recurrente",
         "manque": [
           "fiches v2 vérifiées 2/3 dans 1/2 comptes",
@@ -2649,7 +2649,7 @@
         "Publier un film long inédit en pensant obtenir le même effet."
       ],
       "preuves": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "niveau": "a_tester",
         "manque": [
           "1 compte de plus",
@@ -2725,7 +2725,7 @@
       "limites": "mots/s inclut les silences ; intensité émotionnelle et qualité visuelle pas encore codées (champs contexte « intensite » et « qualite_visuelle » des fiches v2).",
       "decision": "Pas de style par défaut : silence pour la menace physique, parole continue pour les conflits sociaux ; « 55 % de parole par plan » est une préférence de réalisation (bible/controles.json), jamais un quota : un silence qui porte la tension est un choix assumé.",
       "mesures": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "peu_de_paroles": {
           "videos": 19,
           "comptes": 9,
@@ -2795,7 +2795,7 @@
       "limites": "6 comptes de contraste ; codage rétro des fiches v1.",
       "decision": "Garder l'épreuve comme moteur mais l'adosser à une identité révélée ou une force cachée ; jamais seule.",
       "mesures": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "avec_epreuve": {
           "videos": 17,
           "comptes": 10,
@@ -2867,7 +2867,7 @@
       "limites": "Impossible de savoir, sur des vidéos déjà publiées, si « Partie 1 » était dans le titre dès la publication.",
       "decision": "Non démontré : ne pas numéroter pour faire des vues ; numéroter seulement quand une suite est prévue.",
       "mesures": {
-        "maj": "2026-11-24",
+        "maj": "2026-12-03",
         "partie_1": {
           "videos": 18,
           "comptes": 11,

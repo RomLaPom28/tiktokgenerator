@@ -1,8 +1,8 @@
-# Bibliothèque des mécaniques : rapport détaillé (24/11/2026)
+# Bibliothèque des mécaniques : rapport détaillé (03/12/2026)
 
 > GÉNÉRÉ par `python3 outils/mecaniques.py` : ne pas éditer. Résumé lisible : section « Bibliothèque des mécaniques » de `bible/recettes.md`.
 
-**Corpus** : 72 vidéos codées sur 72, 15 comptes, 4 codages vérifiés (fiche v2 ou dissection). Médiane de compte réelle connue pour 0 compte(s).
+**Corpus** : 72 vidéos codées sur 75, 15 comptes, 4 codages vérifiés (fiche v2 ou dissection). Médiane de compte réelle connue pour 0 compte(s).
 
 **Biais** : vidéos choisies parmi les plus vues de chaque compte ; un seul genre (fruit drama FR, 3D, nov. 2026) ; les suites perdent des vues par construction (exclues des comparaisons). Tout est corrélation.
 
@@ -134,3 +134,7 @@ Décision : Non démontré : ne pas numéroter pour faire des vues ; numéroter 
 | domaine : prison | 2 | 2 | effet sur les vues non mesurable (moins de 2 comptes où comparer) |
 | domaine : belle-famille | 2 | 1 | effet sur les vues non mesurable (moins de 2 comptes où comparer) |
 | domaine : quartier | 1 | 1 | effet sur les vues non mesurable (moins de 2 comptes où comparer) |
+
+## Vidéos non codées
+
+7689765310181821728, 7690099270732516641, 7690309136998780193

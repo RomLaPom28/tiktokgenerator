@@ -293,6 +293,19 @@ def verifier(projet, nom):
     ok("silence_max", not trous, ", ".join(trous) or "oui")
     ok("trois_parleurs", len(set(parleurs)) >= P("trois_parleurs", "min"), len(set(parleurs)))
     ok("texte_decor", any(p.get("texte_decor") for p in plans), sum(1 for p in plans if p.get("texte_decor")))
+    # anti-spoil : un chiffre annoncé APRÈS 1,5 s dans le plan ne doit pas déjà être écrit dans l'image de début
+    spoils = []
+    for p in bruts:
+        deco = str(p.get("texte_decor", "")) + " " + str(p.get("detail_image", ""))
+        nombres = set(re.findall(r"\d{2,}", deco))
+        for di in dialogues(p):
+            try:
+                debut = float(str(di["t"]).split("-")[0])
+            except ValueError:
+                continue
+            if debut > 1.5:
+                spoils += [f"plan {p['n']} : « {n} » déjà visible au début" for n in re.findall(r"\d{2,}", di["texte"]) if n in nombres]
+    ok("debut_sans_spoil", not spoils, "; ".join(spoils) or "oui")
     qm = ep.get("question_milieu") or {}
     ok("question_milieu", bool(qm.get("texte")) and 5 <= int(qm.get("plan", 0) or 0) <= 8,
        f"plan {qm.get('plan')} : {qm.get('texte', '—')}")
