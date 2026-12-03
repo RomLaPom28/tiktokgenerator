@@ -21,6 +21,9 @@
     "image_fin_10s": {"nature": "technique", "nom": "Chaque plan de 10 s a une image de fin (fin)"},
     "timecodes": {"nature": "technique", "nom": "Timecodes lisibles et dans la durée du plan"},
     "debit_parle": {"nature": "technique", "nom": "Débit parlé tenable par Grok", "max_mots_s": 4.2},
+    "debit_synchro": {"nature": "editorial", "nom": "Débit de 3,8 mots/s max (au-delà, la synchro des lèvres décroche)", "max_mots_s": 3.8},
+    "lisible_grok": {"nature": "editorial", "nom": "Plans lisibles par Grok (qui parle = visible au début, 3 persos max placés, 1 caméra simple, fin = même plan, voix identifiées)"},
+    "comprendre": {"nature": "preference", "nom": "Chaque plan dit ce que le spectateur doit comprendre (champ comprendre)"},
     "compat_pack": {"nature": "technique", "nom": "pack.py assemble tous les prompts (portraits, ouverture, images, vidéos) sans erreur et sans prompt vide"},
     "histoire_validee": {"nature": "technique", "nom": "Étape B : histoire validée par l'utilisateur (histoire.json, champ choix)", "pourquoi": "workflow /creer v3 validé par l'utilisateur"},
     "moteur_socle": {"nature": "technique", "nom": "Moteur d'histoire : désir, conflit, antagoniste ou obstacle, enjeu, payoff", "pourquoi": "règle permanente de CLAUDE.md ; sert aussi de base à la grille narrative"},
@@ -67,7 +70,7 @@
 
     "parole_part": {"nature": "preference", "nom": "Parole sur une bonne part de chaque plan parlé", "min": 0.55, "pourquoi": "rythme des fictions virales analysées ; un silence tendu voulu est un bon choix"},
     "silence_max": {"nature": "preference", "nom": "Pas de long silence dans un plan parlé", "max_s": 1.5, "pourquoi": "idem ; ne jamais combler un silence par une réplique de remplissage"},
-    "temps_forts": {"nature": "preference", "nom": "Un temps fort (action, caméra, son) toutes les 3 s environ", "toutes_s": 3},
+    "temps_forts": {"nature": "preference", "nom": "Actions simples : 2 max par plan de 6 s, 3 max par plan de 10 s (Grok invente au-delà ; le rythme vient du montage)", "max_6s": 2, "max_10s": 3},
     "pingpong": {"nature": "preference", "nom": "Plans où 2 personnages se répondent", "min": 4},
     "clashs": {"nature": "preference", "nom": "Clashs attaque → riposte", "min": 4},
     "callback": {"nature": "preference", "nom": "La phrase-signature déclarée revient au payoff", "min": 2},

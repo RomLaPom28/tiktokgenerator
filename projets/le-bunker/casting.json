@@ -1,0 +1,169 @@
+{
+  "projet": "le-bunker",
+  "titre": "Le Bunker",
+  "ouverture": "On va créer le casting complet d'une série d'animation. Je vais t'envoyer une fiche par personnage : pour chaque message, génère UNE seule image (portrait de référence en pied, format vertical 9:16, fond uni), sans commentaire.\n\nSTYLE commun à tous : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor.\n\nLes 18 personnages : Léo (renard), Jules (singe capucin), Thomas (taureau), Baptiste (guépard), Kévin (sanglier), Clément (grenouille), Benoît (hérisson), Mathis (fouine), Damien (crocodile), Romain (paresseux), Victor (lévrier afghan), Rayan (loup gris), Gaspard (rhinocéros), Jordan (hyène), Antoine (loup argenté), Arthur (lion blanc), Maxime (ours brun), Bertrand (corbeau).\n\nRègles : chaque personnage doit être immédiatement reconnaissable et TRÈS différent des autres (silhouette, couleurs, accessoire signature). Respecte chaque détail de la fiche à la lettre (couleurs, accessoires, chiffre affiché sur la poitrine). Ces portraits sont la référence officielle : plus tard dans cette conversation, quand je citerai un prénom, reprends exactement ce visage et ces couleurs. Réponds juste OK à ce message.",
+  "portraits": [
+    {
+      "id": "leo",
+      "nom": "Léo",
+      "animal": "renard",
+      "arme": "la lecture du jeu : il voit où le ballon va arriver une seconde avant tout le monde",
+      "arrive": 1,
+      "ref": "refs/leo.png",
+      "prompt": "Fiche de référence personnage : Léo, jeune renard roux de 18 ans, fin et nerveux, pelage roux vif avec le bout de la queue blanc, grands yeux ambrés très attentifs, une petite cicatrice claire sur le museau, mèche rousse en bataille sur le front, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (lit le jeu avant tout le monde, gentil, trop collectif, doute de lui, explose quand on le pousse à bout), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "jules",
+      "nom": "Jules",
+      "animal": "singe capucin",
+      "arme": "le dribble fou : feintes acrobatiques imprévisibles, même pour lui",
+      "arrive": 1,
+      "ref": "refs/jules.png",
+      "prompt": "Fiche de référence personnage : Jules, jeune singe capucin de 18 ans, petit et ultra souple, pelage brun clair avec une calotte noire sur le crâne, immense sourire plein de dents, longue queue toujours en mouvement, bracelet de perles orange au poignet, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 293 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (dribbleur fou, imprévisible, rigole de tout, premier allié de Léo), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "thomas",
+      "nom": "Thomas",
+      "animal": "taureau",
+      "arme": "la frappe du gauche surpuissante, qui déchire les filets",
+      "arrive": 2,
+      "ref": "refs/thomas.png",
+      "prompt": "Fiche de référence personnage : Thomas, jeune taureau de 18 ans, très musclé, pelage roux foncé, cornes courtes et épaisses, anneau doré dans le nez, sourcils épais toujours froncés, regard droit et honnête, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 292 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (héros droit et loyal, veut devenir un héros national, fonce sans réfléchir), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "baptiste",
+      "nom": "Baptiste",
+      "animal": "guépard",
+      "arme": "la vitesse pure : personne ne le rattrape sur 30 mètres",
+      "arrive": 2,
+      "ref": "refs/baptiste.png",
+      "prompt": "Fiche de référence personnage : Baptiste, jeune guépard de 18 ans, longiligne, pelage doré tacheté de noir, longues larmes noires sous les yeux, cheveux longs blond doré attachés en queue de cheval, genouillère grise au genou droit, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 296 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (le plus rapide du Bunker, élégant, mais traumatisé par sa blessure, refuse de sprinter), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "kevin",
+      "nom": "Kévin",
+      "animal": "sanglier",
+      "arme": "le pressing enragé : il récupère tous les ballons",
+      "arrive": 2,
+      "ref": "refs/kevin.png",
+      "prompt": "Fiche de référence personnage : Kévin, jeune sanglier de 18 ans, trapu et râblé, pelage brun-noir hérissé, deux petites défenses blanches, crête de poils dressée sur la tête, bandeau rouge sur le front, veines qui ressortent sur les tempes, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 291 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (râleur enragé, provoque tout le monde, ne lâche jamais rien), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "clement",
+      "nom": "Clément",
+      "animal": "grenouille",
+      "arme": "la détente et la souplesse : il marque dans des positions impossibles",
+      "arrive": 2,
+      "ref": "refs/clement.png",
+      "prompt": "Fiche de référence personnage : Clément, jeune grenouille de 18 ans, longs membres très fins, peau vert pomme avec des taches jaunes, énormes yeux ronds globuleux, bouche immense, toujours accroupi, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 294 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (mystérieux, silencieux, mange tout ce qu'il trouve, imprévisible), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "benoit",
+      "nom": "Benoît",
+      "animal": "hérisson",
+      "arme": "la chance : ses frappes ratées finissent au fond",
+      "arrive": 2,
+      "ref": "refs/benoit.png",
+      "prompt": "Fiche de référence personnage : Benoît, jeune hérisson de 18 ans, petit et rond, piquants marron en brosse sur la tête, nez noir brillant, joues roses, sourire niais, une dent de devant en moins, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 299 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (le comique de l'équipe, optimiste, gaffeur, attachant), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "mathis",
+      "nom": "Mathis",
+      "animal": "fouine",
+      "arme": "le jeu de tête sur corner, toujours placé au bon endroit",
+      "arrive": 2,
+      "ref": "refs/mathis.png",
+      "prompt": "Fiche de référence personnage : Mathis, jeune fouine de 18 ans, très fin, pelage brun chocolat avec la gorge crème, museau pointu, petits yeux noirs rusés, sourire en coin, mèche lissée sur le côté, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 297 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (sympa en façade, calculateur, toujours du côté du plus fort), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "damien",
+      "nom": "Damien",
+      "animal": "crocodile",
+      "arme": "le tir en force du pied droit, en pleine lucarne",
+      "arrive": 2,
+      "ref": "refs/damien.png",
+      "prompt": "Fiche de référence personnage : Damien, jeune crocodile de 18 ans, grand et large d'épaules, écailles vert olive foncé et ventre jaune pâle, long museau plein de dents pointues avec une dent en or sur le devant, petits yeux jaunes aux pupilles fendues, brassard de capitaine orange au bras, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 44 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (capitaine de l'équipe W, chef de meute moqueur, écrase les faibles pour faire rire les tribunes), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "romain",
+      "nom": "Romain",
+      "animal": "paresseux",
+      "arme": "le contrôle parfait : il amortit n'importe quel ballon comme un coussin",
+      "arrive": 4,
+      "ref": "refs/romain.png",
+      "prompt": "Fiche de référence personnage : Romain, jeune paresseux de 18 ans, très grand et mou, pelage blanc cassé ébouriffé, masque gris clair autour des yeux mi-clos, longues griffes, toujours une console de jeu à la main, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 45 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (génie qui a commencé le foot il y a six mois, n'a jamais perdu un match ni transpiré, trouve tout « relou », joue à moitié allongé), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "victor",
+      "nom": "Victor",
+      "animal": "lévrier afghan",
+      "arme": "excellent partout : il fait tout à 90 %, et plus tard il copiera le style de n'importe quel joueur",
+      "arrive": 4,
+      "ref": "refs/victor.png",
+      "prompt": "Fiche de référence personnage : Victor, jeune lévrier afghan de 18 ans, élancé, long pelage soyeux violet pâle qui tombe comme une chevelure, museau fin, montre dorée au poignet, sourire de fils riche, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 38 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (fils de milliardaire, a tout réussi sans effort et s'ennuyait, jusqu'au jour où il a trouvé Romain ; snob avec les autres), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "rayan",
+      "nom": "Rayan",
+      "animal": "loup gris",
+      "arme": "la frappe chirurgicale : il place le ballon au centimètre",
+      "arrive": 6,
+      "ref": "refs/rayan.png",
+      "prompt": "Fiche de référence personnage : Rayan, jeune loup gris de 18 ans, pelage gris acier, yeux turquoise perçants aux pupilles fines, cils longs, frange qui tombe sur un œil, expression glaciale permanente, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 1 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (le n°1 du Bunker, perfectionniste glacial, méprise tout le monde), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "gaspard",
+      "nom": "Gaspard",
+      "animal": "rhinocéros",
+      "arme": "la charge : il traverse les défenses et frappe en force",
+      "arrive": 8,
+      "ref": "refs/gaspard.png",
+      "prompt": "Fiche de référence personnage : Gaspard, jeune rhinocéros de 18 ans, colossal, peau gris ardoise, grande corne avec une couronne dorée gravée, petits yeux noirs méprisants, cicatrice sur la joue, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 8 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (se proclame roi du terrain, ne passe JAMAIS le ballon), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "jordan",
+      "nom": "Jordan",
+      "animal": "hyène",
+      "arme": "les frappes impossibles : retournés, talonnades, acrobaties",
+      "arrive": 8,
+      "ref": "refs/jordan.png",
+      "prompt": "Fiche de référence personnage : Jordan, jeune hyène de 18 ans, maigre et nerveux, pelage jaune tacheté de brun, crête de poils roses décolorés, yeux rouges écarquillés, langue toujours tirée, sourire beaucoup trop large, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 3 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (fou furieux, ingérable, adore le chaos), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "antoine",
+      "nom": "Antoine",
+      "animal": "loup argenté",
+      "arme": "la passe parfaite : il voit tout le terrain",
+      "arrive": 8,
+      "ref": "refs/antoine.png",
+      "prompt": "Fiche de référence personnage : Antoine, loup argenté de 20 ans, pelage argent presque blanc, yeux turquoise identiques à ceux de Rayan, cheveux courts plaqués, petit pansement sur l'arcade, air las et supérieur, maillot bleu marine uni de l'équipe de France U20 numéro 10, sans logo, brassard de capitaine blanc, short blanc. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (prodige revenu d'Espagne, capitaine de la France U20, méprise son petit frère), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "arthur",
+      "nom": "Arthur",
+      "animal": "lion blanc",
+      "arme": "la frappe enroulée de loin, propre et arrogante",
+      "arrive": 1,
+      "ref": "refs/arthur.png",
+      "prompt": "Fiche de référence personnage : Arthur, jeune lion blanc de 18 ans, carrure d'athlète, crinière blanche coiffée vers l'arrière comme une star, yeux bleu glacier, petite chaîne dorée au cou, sourire supérieur permanent, combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 12 ». Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (star régionale arrogante, humilie les faibles en public, se croit déjà pro), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "maxime",
+      "nom": "Maxime",
+      "animal": "ours brun",
+      "arme": "le cœur et le jeu de tête, mais trop lent pour le haut niveau",
+      "arrive": 1,
+      "ref": "refs/maxime.png",
+      "prompt": "Fiche de référence personnage : Maxime, jeune ours brun de 18 ans, massif et doux, pelage brun chocolat, grosses joues rondes, bandeau éponge vert sur le front, brassard de capitaine jaune au bras, maillot vert sapin des Tilleuls FC numéro 9, short blanc, chaussettes vertes. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (meilleur pote de Léo, capitaine au grand cœur, pas assez rapide pour le haut niveau), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "bertrand",
+      "nom": "Bertrand",
+      "animal": "corbeau",
+      "arme": "les mots : il casse et reconstruit les joueurs avec une phrase",
+      "arrive": 1,
+      "ref": "refs/bertrand.png",
+      "prompt": "Fiche de référence personnage : Bertrand, corbeau maigre d'une quarantaine d'années, plumes noires ébouriffées, coupe au bol de plumes noires, petites lunettes rondes cerclées de métal, cernes profonds, bec long et pâle, regard vide et inquiétant, long manteau noir à col montant boutonné jusqu'au bec, bol de nouilles instantanées fumant toujours à la main. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (créateur fou du Bunker, n'apparaît que sur écran géant, méprise le collectif, ne croit qu'à l'égoïsme), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste), énergie d'animé de sport épique : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, auras de détermination, fourrure et plumes douces stylisées. Couleurs saturées, contrastes forts noir et orange fluo dans le centre, lumière dorée et contre-jours dramatiques au stade. Décors immenses remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    }
+  ]
+}

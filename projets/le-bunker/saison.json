@@ -1,0 +1,99 @@
+{
+  "_lisez_moi": "Saison 1 en 10 épisodes. Chaque épisode a son épreuve et doit se comprendre seul (plan 2 = contexte en une phrase). /episode suit ce plan et ajoute les nouveaux personnages au fil de l'eau.",
+  "saison": 1,
+  "enjeu": "300 attaquants enfermés au Bunker, un seul deviendra l'attaquant de l'équipe de France ; les éliminés ne joueront plus jamais pour elle. Léo part dernier (rang 300).",
+  "episodes": [
+    {
+      "n": 1,
+      "format": "arrivée d'un nouveau",
+      "pitch": "Finale régionale : Léo promet de tout détruire, fait la passe au lieu de tirer, son pote rate. Arthur l'humilie. Convocation au Bunker, discours du corbeau, jeu du chat : Léo élimine Arthur d'une frappe à la dernière seconde. Arthur chuchote un secret coupé net."
+    },
+    {
+      "n": 2,
+      "format": "test / mise à l'épreuve",
+      "pitch": "Kévin refuse de passer à Léo, même si l'équipe perd. Le corbeau : les 11 derniers forment une équipe ; ce soir contre la chambre 7 ; défaite = tous éliminés sauf le meilleur buteur. Personne ne passe, 0-2. Réveil à la mi-temps, 2-2, Léo vole le ballon à Kévin : 3-2, la fête. La chambre 7 est éliminée… sauf Damien, qui s'installe chez eux."
+    },
+    {
+      "n": 3,
+      "format": "évènement public",
+      "pitch": "Dernier match de la première sélection : gagner = qualifiés, perdre = les onze éliminés. En face, Romain, génie qui joue depuis six mois, et Victor, fils de milliardaire. Romain dort en plein match à 0-2. Léo lit ses contrôles, revient à 2-2, vole le ballon à Romain réveillé et fait la passe à Damien, qui marque et l'insulte. 3-2, qualifiés. Romain, surpris pour la première fois, veut Léo avec lui ; Victor blêmit."
+    },
+    {
+      "n": 4,
+      "format": "course contre la montre",
+      "pitch": "Deuxième sélection, chacun pour soi : seul contre un gardien robot, 100 buts en 90 minutes, difficulté qui monte à 30 puis 60 buts. Léo bloque à 99 alors que le chrono s'emballe."
+    },
+    {
+      "n": 5,
+      "format": "piège",
+      "pitch": "Équipes de trois : le gagnant vole un joueur au perdant, celui qui reste seul est éliminé. Rayan, le n°1 glacial, bat Léo et lui prend Jules."
+    },
+    {
+      "n": 6,
+      "format": "test / mise à l'épreuve",
+      "pitch": "Léo se retrouve seul, personne ne veut de lui. Il doit se faire choisir avant la fin du chrono, et Romain lui tend la main sous les yeux de Victor."
+    },
+    {
+      "n": 7,
+      "format": "nuit blanche",
+      "pitch": "La nuit avant le dernier match de la sélection, Romain doit choisir entre Victor et Léo. Il lâche Victor. Thomas, le héros de l'équipe Z, est éliminé au matin."
+    },
+    {
+      "n": 8,
+      "format": "évènement public",
+      "pitch": "Bertrand annonce devant les 300 : match contre l'équipe de France U20 d'Antoine, le grand frère de Rayan. Si le Bunker perd, il ferme pour toujours. S'il gagne, il prend sa place. Arrivée de Gaspard, le roi égoïste, et de Jordan, le fou furieux."
+    },
+    {
+      "n": 9,
+      "format": "POV vidéo d'un témoin",
+      "pitch": "Match, première mi-temps filmée depuis la tribune : Antoine humilie tout le Bunker et méprise Rayan. Menés 1-3."
+    },
+    {
+      "n": 10,
+      "format": "flashback",
+      "pitch": "Fin du match, 3-3, dernière seconde : duel des deux frères, le ballon arrive sur Léo exactement comme en finale régionale. Flashback de la passe. Cette fois, il tire. 4-3."
+    }
+  ],
+  "fils": [
+    {
+      "id": "passe",
+      "statut": "ouvert",
+      "texte": "Léo a fait la passe au lieu de tirer en finale et n'ose plus être celui qui tire"
+    },
+    {
+      "id": "rang",
+      "statut": "ouvert",
+      "texte": "Léo est classé dernier du Bunker, rang 300"
+    },
+    {
+      "id": "arthur",
+      "statut": "ouvert",
+      "texte": "Arthur, éliminé par Léo, voulait révéler un secret sur le Bunker"
+    },
+    {
+      "id": "maxime",
+      "statut": "cache",
+      "texte": "Maxime n'a pas été convoqué et le cache à Léo"
+    },
+    {
+      "id": "bertrand_passe",
+      "statut": "cache",
+      "texte": "Bertrand a été écarté de l'équipe de France à 18 ans pour une passe"
+    },
+    {
+      "id": "fermeture",
+      "statut": "cache",
+      "texte": "si le Bunker perd son match final, le centre ferme et tous les joueurs sont bannis de l'équipe de France"
+    },
+    {
+      "id": "damien_coloc",
+      "statut": "ouvert",
+      "texte": "Damien, meilleur buteur de la chambre 7 éliminée, a été sauvé et s'installe dans la chambre de Léo"
+    },
+    {
+      "id": "romain_victor",
+      "statut": "ouvert",
+      "texte": "Romain, réveillé par Léo, veut jouer avec lui ; Victor a peur de le perdre"
+    }
+  ]
+}

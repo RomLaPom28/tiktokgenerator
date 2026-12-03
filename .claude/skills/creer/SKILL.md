@@ -90,7 +90,7 @@ L'histoire validée est la référence : on ne change pas la fin, les retourneme
 - `lieux.json` : `{id, nom, desc, son}`. `ton.md` : 10 lignes max (ton, humour, insultes maison, zéro mot rouge).
 - Série : `saison.json` (modèle `projets/la-ferme/saison.json`).
 
-**`episodes/ep001/episode.json`** : format exact de `projets/faux-joueur-district/episodes/ep001/episode.json` (plans `{n, role, duree: 6|10, lieu, lumiere, cadrage, angle, camera, persos[{id, tenue?, jeu}], detail_image?, texte_decor?, fin? (obligatoire pour 10 s), timeline[{t, action, camera?, son?}], dialogues[{t, parle, emotion, fonction, texte}], son?, texte_ecran?}`), plus :
+**`episodes/ep001/episode.json`** : format exact de `projets/faux-joueur-district/episodes/ep001/episode.json` (plans `{n, role, duree: 6|10, lieu, lumiere, cadrage, angle, camera, comprendre, persos[{id, tenue?, place?, jeu}], detail_image?, texte_decor?, fin? (obligatoire pour 10 s), timeline[{t, action, camera?, son?}], dialogues[{t, parle, emotion, fonction, texte}], son?, texte_ecran?}`), plus :
 - `moteur` : `desir, conflit, antagoniste` (ou obstacle), `enjeu, payoff` obligatoires ; `force_cachee, callback, kicker` seulement s'ils servent l'histoire.
 - `mecaniques_utilisees` : ids de `bible/mecaniques.json` réellement utilisés (ceux de l'étape A) ; une mécanique « à tester » est assumée comme test. Sans ce champ, la vidéo publiée ne pourra pas être comparée par mécanique (`/suivi`).
 - Hook : plan 1 serré, `texte_accroche` (7 mots max), 3 `hooks_alternatifs`. Plan 1 muet possible si l'image est le hook (`muet: "pourquoi"`).
@@ -99,7 +99,13 @@ L'histoire validée est la référence : on ne change pas la fin, les retourneme
 - Codes uniquement de `bible/realisation.json` et du projet. Ne pas écrire les prompts : `pack.py` les assemble.
 
 **Écriture : des outils, pas des quotas.**
-- Toujours : dialogues naturels, parlés, expressifs, qui portent le conflit ; chaque réplique a une `fonction` (attaque, riposte, revelation, reaction, menace, promesse, aveu) ; débit 4,2 mots/s max ; actions simples pour Grok (`capacites_generation`) ; plans de 6 et 10 s ; variété de cadrages, caméras, angles, lumières ; style cartoon exagéré.
+- Toujours : dialogues naturels, parlés, expressifs, qui portent le conflit ; chaque réplique a une `fonction` (attaque, riposte, revelation, reaction, menace, promesse, aveu) ; débit 3,8 mots/s visé (4,2 bloquant) ; plans de 6 et 10 s ; variété de cadrages, caméras, angles, lumières ; style cartoon exagéré ; `comprendre` dans chaque plan (une phrase : ce que le spectateur a compris à la fin du plan, section « Lisibilité » de `recettes.md`).
+- **Grok ne voit que l'image de début et ne connaît pas les prénoms** (retour utilisateur 30/11/2026) : le rythme vient du MONTAGE, pas de l'intérieur d'un clip.
+  - tout personnage qui parle ou agit est DANS l'image de début (sinon `hors_champ`, 1 voix max par plan, jamais un perso visible) ; 3 persos max à l'image, chacun avec une `place` différente dès 2 (gauche, droite, centre, premier_plan, fond, ecran) ; 2 personnes qui parlent max, 3 répliques max (6 s) / 4 (10 s) ;
+  - un seul mouvement de caméra simple par plan (`fixe`, `travelling_avant`, `travelling_lateral`, `panoramique`, `crash_zoom`, `zoom_dramatique`, `ralenti`, `secousse`, `choc`, `epaule`) ; `whip_pan`, `suivi_course`, `plongee_drone`, `orbite`, `travelling_arriere` font inventer du décor : à garder pour le montage ; pas de caméra dans la timeline ; 2 actions simples max (6 s), 3 (10 s) ;
+  - rien n'apparaît en cours de plan (lettre, écran, ballon, personnage) : tout objet utile est déjà dans l'image de début ; physique simple ;
+  - image de fin = MÊME plan quelques secondes plus tard (même angle, mêmes personnages ou moins) ;
+  - chaque personnage a une `etiquette` (« le renard roux ») dans personnages.json, que pack.py utilise à la place du prénom.
 - **Image de début = l'instant AVANT** (retour utilisateur : les images de début spoilaient la scène) : jamais le résultat (chiffre du radar, objet cassé, personnage qui pleure, gagnant) dans `persos[].jeu`, `detail_image` ou `texte_decor` du début. Le résultat va dans `fin` (avec `fin.texte_decor` pour un chiffre) ou dans `texte_ecran` au montage. Un plan de révélation = plutôt 10 s avec image de fin.
 - Quand ça sert l'histoire, pas par défaut : témoin qui réagit, clash attaque → riposte en rafale, callback de la phrase du méchant, gros chiffre dans le décor, boucle de fin, retournement à position fixe, coupure au pire moment.
 - Le dialogue reste la base. Un plan muet est permis s'il porte une tension ou une émotion précise (face-à-face, menace physique, découverte) : champ `muet` = ce qu'il porte. Pas de plan muet par paresse.

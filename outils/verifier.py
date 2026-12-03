@@ -111,6 +111,15 @@ def charger(projet, nom):
     return b, (None if manque else ep), rap
 
 
+
+def _bornes(t):
+    """« 0.3-1.8 » → (0.3, 1.8) ; (None, None) si illisible."""
+    a, _, z = str(t).partition("-")
+    try:
+        return float(a), float(z or a)
+    except ValueError:
+        return None, None
+
 # ====================================================================== contrôles
 def verifier(projet, nom):
     """Liste des contrôles (dicts) + infos pour le rapport final."""
@@ -187,7 +196,7 @@ def verifier(projet, nom):
     ok("durees_grok", all(d in P("durees_grok", "valeurs") for d in durees), durees)
     sans_fin = [p["n"] for p in plans if duree_plan(p) == 10 and not p.get("fin")]
     ok("image_fin_10s", not sans_fin, sans_fin or "oui")
-    hors, debit, lents, chevauche = [], [], [], []
+    hors, debit, lents, chevauche, lent = [], [], [], [], []
     vmax = P("debit_parle", "max_mots_s")
     for p in bruts:
         d = duree_plan(p)
@@ -202,8 +211,11 @@ def verifier(projet, nom):
                 hors.append(f"{p['n']}:{x['t']}")
             if x.get("texte") and z > a and len(x["texte"].split()) / (z - a) > vmax + 1e-9:
                 debit.append(f"{p['n']}:« {x['texte'][:25]}… » {len(x['texte'].split()) / (z - a):.1f} mots/s")
-        if not p.get("muet") and len(p.get("timeline") or []) < -(-d // P("temps_forts", "toutes_s")):
-            lents.append(f"{p['n']}:{len(p.get('timeline') or [])}/{-(-d // P('temps_forts', 'toutes_s'))}")
+        if len(p.get("timeline") or []) > (P("temps_forts", "max_10s") if d >= 10 else P("temps_forts", "max_6s")):
+            lents.append(f"{p['n']}:{len(p.get('timeline') or [])} actions")
+        lent.extend(f"{p['n']}:« {x['texte'][:25]}… » {len(x['texte'].split()) / (z - a):.1f} mots/s"
+                    for x in dialogues(p) for a, z in [_bornes(x["t"])]
+                    if a is not None and z > a and len(x["texte"].split()) / (z - a) > P("debit_synchro", "max_mots_s") + 1e-9)
         try:
             iv = sorted((float(str(x["t"]).split("-")[0]), float(str(x["t"]).split("-")[-1])) for x in dialogues(p))
             chevauche += [f"{p['n']}:{b2[0]}" for a2, b2 in zip(iv, iv[1:]) if b2[0] < a2[1] - 0.05]
@@ -217,6 +229,44 @@ def verifier(projet, nom):
     tot = sum(durees)
     ok("rush_total", P("rush_total", "min") <= tot <= P("rush_total", "max"), f"{tot} s")
     ok("temps_forts", not lents, ", ".join(lents) or "oui")
+    ok("debit_synchro", not lent, "; ".join(lent) or "oui")
+
+    # ---------- lisibilité pour Grok (il ne voit que l'image de début et ne connaît pas les prénoms) ----------
+    from bible import CAMERAS_GROK
+    g = []
+    for p in bruts:
+        n, d = p["n"], duree_plan(p)
+        ps = p.get("persos", [])
+        ids = [x["id"] for x in ps]
+        if len(ps) > 3:
+            g.append(f"{n}: {len(ps)} personnages à l'image (3 max)")
+        if len(ps) >= 2:
+            places = [x.get("place") for x in ps]
+            if not all(places) or len(set(places)) != len(places):
+                g.append(f"{n}: chaque personnage doit avoir une place différente (gauche, droite, centre, premier_plan, fond, ecran)")
+        if p.get("camera", "fixe") not in CAMERAS_GROK:
+            g.append(f"{n}: caméra {p.get('camera')} trop complexe pour Grok (garder pour le montage)")
+        if any(e.get("camera") for e in p.get("timeline") or []):
+            g.append(f"{n}: un seul mouvement de caméra par plan (pas de caméra dans la timeline)")
+        ds = dialogues(p)
+        if len(ds) > (4 if d >= 10 else 3):
+            g.append(f"{n}: {len(ds)} répliques (3 max en 6 s, 4 en 10 s)")
+        if len({x['parle'] for x in ds}) > 2:
+            g.append(f"{n}: plus de 2 personnages parlent")
+        g += [f"{n}: {x['parle']} parle mais n'est pas dans l'image de DÉBUT" for x in ds
+              if x["parle"] not in ids and not x.get("hors_champ")]
+        hc = [x for x in ds if x.get("hors_champ")]
+        if len(hc) > 1 or any(x["parle"] in ids for x in hc):
+            g.append(f"{n}: voix hors champ : 1 max, et jamais d'un personnage visible")
+        f_ = p.get("fin")
+        if f_:
+            if f_.get("angle", p.get("angle")) != p.get("angle"):
+                g.append(f"{n}: l'image de fin doit garder l'angle du début (même plan, quelques secondes plus tard)")
+            if not {x["id"] for x in f_.get("persos", [])} <= set(ids):
+                g.append(f"{n}: un personnage de l'image de fin n'est pas dans l'image de début")
+    ok("lisible_grok", not g, "; ".join(g) or "oui")
+    sans_c = [p["n"] for p in bruts if not p.get("comprendre")]
+    ok("comprendre", not sans_c, sans_c or "oui")
 
     # ---------- moteur et fonctions des répliques ----------
     mo = ep.get("moteur") or {}

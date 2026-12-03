@@ -52,10 +52,36 @@ QUALITE_IMAGE = ("Qualité : image clé de long-métrage d'animation 3D cartoon 
                  "en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, "
                  "contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux.")
 
-REGLES_GROK = ("Règles : animation 3D cartoon identique à l'image (mêmes personnages, mêmes couleurs, même décor), "
-               "mouvements rapides et pleins d'énergie avec des réactions exagérées façon dessin animé, "
-               "lèvres synchronisées en français, seul celui qui parle bouge les lèvres, aucune déformation du "
-               "visage ni des mains, aucun sous-titre ni texte ajouté, aucune musique.")
+REGLES_GROK = ("Règles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, "
+               "mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, "
+               "expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées "
+               "en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage "
+               "ni des mains, aucun sous-titre, aucune musique.")
+
+# Caméras que Grok tient sans inventer de décor ni de personnage (les coups de fouet se font au montage).
+CAMERAS_GROK = {"fixe", "travelling_avant", "travelling_lateral", "panoramique", "zoom_dramatique", "crash_zoom",
+                "ralenti", "secousse", "choc", "epaule"}
+
+PLACES = {"gauche": "à gauche de l'image", "droite": "à droite de l'image", "centre": "au centre de l'image",
+          "premier_plan": "au premier plan, de dos, flou", "fond": "à l'arrière-plan",
+          "ecran": "affiché en vidéo sur l'écran (il n'est PAS physiquement dans la pièce)"}
+
+AUCUN_HUMAIN = ("Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes "
+                "habillés comme des humains.")
+
+
+def _place(p):
+    pl = p.get("place")
+    return PLACES.get(pl, pl) if pl else ""
+
+
+def _etiquette(b, p):
+    """Comment Grok reconnaît un personnage : son apparence + sa place dans l'image (Grok ne connaît pas les prénoms).
+    Champ `etiquette` de personnages.json (ex. « le renard roux »), sinon l'animal."""
+    x = b.persos[p["id"]]
+    e = x.get("etiquette") or f"le personnage {x['animal']}"
+    pl = _place(p)
+    return f"{e} {pl}" if pl else e
 
 
 def _texte(plan, b=None):
@@ -69,10 +95,24 @@ def _texte(plan, b=None):
 
 
 def _persos(b, persos):
-    return [f"{b.persos[p['id']]['adn']}, {b.tenue(p['id'], p.get('tenue'))} : {p['jeu']}." for p in persos]
+    return [f"{b.persos[p['id']]['adn']}, {b.tenue(p['id'], p.get('tenue'))}" + (f", {_place(p)}" if p.get("place") else "")
+            + f" : {p['jeu']}." for p in persos]
 
 
-def prompt_image(b, plan, fin=False):
+def absents(b, ep):
+    """Personnages déjà vus dans la série mais absents de cet épisode : on interdit de les dessiner
+    (sinon ChatGPT les ressort de la conversation précédente, ex. le lion éliminé)."""
+    if not ep:
+        return ""
+    ici = {p["id"] for pl in ep["plans"] for p in pl["persos"] + pl.get("fin", {}).get("persos", [])}
+    vus = [x for x in b.persos.values() if x["id"] not in ici and int(x.get("arrive", 99)) < int(ep.get("numero", 1))]
+    if not vus:
+        return ""
+    return ("Ces personnages ne sont PAS dans cet épisode, ne les dessine jamais, même en figurant : "
+            + ", ".join(x.get("etiquette") or x["animal"] for x in vus) + ".")
+
+
+def prompt_image(b, plan, fin=False, ep=None):
     """Image de début du plan (ou image de fin si fin=True et plan['fin'] existe)."""
     r = b.real
     lieu = b.lieux[plan["lieu"]]
@@ -90,7 +130,7 @@ def prompt_image(b, plan, fin=False):
     ]
     if src.get("detail_image"):
         morceaux.append(_phrase(src["detail_image"]).rstrip(".") + ".")
-    morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE,
+    morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE, AUCUN_HUMAIN, absents(b, ep),
                  "Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de "
                  "référence et les images précédentes. Format vertical 9:16.",
                  # l'image de fin peut avoir son propre texte (résultat révélé) : il n'apparaît jamais dans l'image de début
@@ -110,35 +150,63 @@ def _tc(t):
     return f"[{a}-{z}s]" if z else f"[{a}s]"
 
 
+def _sans_prenoms(b, texte):
+    """Remplace les prénoms par l'apparence (« Léo » → « le renard roux ») : Grok ne connaît pas les prénoms."""
+    import re
+    for x in b.persos.values():
+        if x.get("etiquette"):
+            texte = re.sub(rf"\b{re.escape(x['nom'])}\b", x["etiquette"], texte)
+    return texte
+
+
 def prompt_grok(b, plan):
+    """Prompt vidéo : Grok ne voit que l'image et ne connaît pas les prénoms. On décrit donc qui est où, qui parle
+    (par son apparence et sa place), un seul mouvement de caméra, et peu d'actions simples."""
     from commun import dialogues, duree_plan
     r = b.real
     lieu = b.lieux[plan["lieu"]]
     d = duree_plan(plan)
-    lignes = [f"Vidéo verticale 9:16 de {d} secondes à partir de l'image jointe"
-              + (" (l'image de fin jointe est la dernière image à atteindre)" if plan.get("fin") else "")
-              + (". Animation 3D cartoon, silence volontaire et tendu : " + _phrase(plan["muet"]).rstrip(".") + "."
-                 if plan.get("muet") else ". Animation 3D cartoon, rythme très nerveux, aucun temps mort.")]
-    evts = []
-    tl = plan.get("timeline") or [{"t": f"0-{d}", "action": plan.get("mouvement", "")}]
-    for e in tl:
-        x = _phrase(e["action"]).rstrip(".") + "."
-        if e.get("camera"):
-            x += f" Caméra : {r['cameras'].get(e['camera'], e['camera'])}."
-        if e.get("son"):
-            x += f" Bruitage : {e['son']}."
-        evts.append((_debut(e["t"]), 0, f"{_tc(e['t'])} {x}"))
+    visibles = plan.get("persos", [])
+    lignes = [f"Vidéo verticale 9:16 de {d} secondes qui anime l'image jointe"
+              + (", et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard)" if plan.get("fin") else "")
+              + ". Animation 3D cartoon. Un seul plan continu, sans coupe."
+              + (" Silence volontaire et tendu : " + _phrase(plan["muet"]).rstrip(".") + "." if plan.get("muet") else "")]
+    if visibles:
+        lignes.append("À l'image, et personne d'autre :")
+        for p in visibles:
+            x = b.persos[p["id"]]
+            lignes.append(f"- {_etiquette(b, p)} — voix : {x['voix']}.")
+    ordre = []
     for di in dialogues(plan):
-        p = b.persos[di["parle"]]
-        evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} {p['nom'].upper()}{' (hors champ)' if di.get('hors_champ') else ''} ({p['voix']}, {di.get('emotion') or 'naturel'}) "
-                                         f"dit en français : « {di['texte']} »"))
-    if not plan.get("timeline") and plan.get("camera"):
-        evts.append((0, -1, f"Caméra : {r['cameras'][plan['camera']]}."))
+        qui = ("une voix hors champ, de quelqu'un qu'on ne voit pas" if di["parle"] not in {p["id"] for p in visibles}
+               or di.get("hors_champ") else _etiquette(b, next(p for p in visibles if p["id"] == di["parle"])))
+        if not ordre or ordre[-1] != qui:
+            ordre.append(qui)
+    if ordre:
+        lignes.append("Qui parle, dans l'ordre : " + ", puis ".join(ordre) + ". Personne d'autre n'ouvre la bouche.")
+    cam = plan.get("camera", "fixe")
+    lignes.append(f"Caméra : {r['cameras'].get(cam, cam)}, un seul mouvement, lent et continu.")
+    evts = []
+    for e in plan.get("timeline") or [{"t": f"0-{d}", "action": plan.get("mouvement", "")}]:
+        if e.get("action"):
+            evts.append((_debut(e["t"]), 0, f"{_tc(e['t'])} {_phrase(_sans_prenoms(b, e['action'])).rstrip('.')}."
+                                            + (f" Bruitage : {e['son']}." if e.get("son") else "")))
+    ids = {p["id"]: p for p in visibles}
+    for di in dialogues(plan):
+        x = b.persos[di["parle"]]
+        emo = di.get("emotion") or "naturel"
+        if di["parle"] in ids and not di.get("hors_champ"):
+            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} {_phrase(_etiquette(b, ids[di['parle']]))} parle, {emo} : "
+                                             f"« {di['texte']} »"))
+        else:
+            evts.append((_debut(di["t"]), 1, f"{_tc(di['t'])} Voix hors champ ({x['voix']}, {emo}) : "
+                                             f"« {di['texte']} » Personne à l'image ne bouge les lèvres."))
+    lignes.append("Déroulé :")
     lignes += [x for _, _, x in sorted(evts)]
     if not dialogues(plan):
         lignes.append("Personne ne parle : seulement des réactions, des souffles et des bruitages.")
     son = lieu["son"] + (f", {plan['son']}" if plan.get("son") else "")
-    lignes.append(f"Ambiance sonore : {son}, bruitages cartoon bien appuyés (whoosh, impacts, chocs).")
+    lignes.append(f"Ambiance sonore : {son}.")
     lignes.append(REGLES_GROK)
     return "\n".join(lignes)
 
@@ -158,11 +226,14 @@ def ouverture_chatgpt(b, ep):
     return ("Tu vas générer les images d'une vidéo. Toutes les images : format vertical 9:16, même style, "
             "mêmes personnages avec EXACTEMENT les mêmes visages, couleurs et accessoires d'une image à l'autre. "
             "Aucun sous-titre ni bulle ; le seul texte autorisé est celui que je décris dans le décor "
-            "(tableau d'affichage, banderole, maillot), écrit sans faute.\n\n"
+            "(tableau d'affichage, banderole, maillot), écrit sans faute. " + AUCUN_HUMAIN + " Un personnage dit "
+            "« sur l'écran » est une image vidéo affichée sur l'écran, jamais en vrai dans la pièce.\n\n"
             f"STYLE : {b.style}\n\n"
             + (f"MAILLOTS : {b.projet['maillots_reels']}\n\n" if b.projet.get("maillots_reels") else "")
             + f"PERSONNAGES DE CET ÉPISODE (looks fixes) :\n{fiches}\n\n"
-            "Si je joins des images de référence, ce sont ces personnages : respecte-les à la lettre.\n"
+            + (absents(b, ep) + " Oublie les images des épisodes précédents.\n\n" if absents(b, ep) else "") +
+            "Si leurs portraits ont déjà été générés plus haut dans cette conversation, ou si je joins des images de "
+            "référence, ce sont ces personnages : reprends exactement ces visages et ces couleurs.\n"
             "Je vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image "
             "demandée, sans commentaire. Réponds juste OK à ce message."), refs
 
@@ -176,4 +247,5 @@ def prompt_portrait(b, pid):
             f"Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux "
             f"brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. "
             f"STYLE : {b.style} Vertical 9:16, aucun texte"
-            + (" en dehors des écussons et sponsors des vrais maillots." if b.projet.get("maillots_reels") else ", aucun logo."))
+            + (" en dehors des écussons et sponsors des vrais maillots." if b.projet.get("maillots_reels")
+               else " ni vrai logo en dehors de ce que décrit la fiche."))

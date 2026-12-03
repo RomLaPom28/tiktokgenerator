@@ -211,9 +211,19 @@ class Assouplissement(BaseProjet):
         res, _ = self.verifier()
         self.assertEqual(self.echecs(res), [])
         for rid in ("parole_part", "silence_max", "pingpong", "clashs", "cameras_variees", "cadrage_repete",
-                    "retournements_positions", "temps_forts", "question_milieu"):
+                    "retournements_positions", "question_milieu"):
             self.assertIn("À VOIR", niveaux(res, rid), rid)
             self.assertEqual(next(x["nature"] for x in res if x["id"] == rid), "preference", rid)
+
+    def test_clip_grok_trop_charge_signale_sans_bloquer(self):
+        p = self.ep["plans"][0]
+        p["timeline"] = [{"t": f"{i}-{i + 1}", "action": "il bouge"} for i in range(5)]
+        p["camera"] = "orbite"
+        self.ecrire()
+        res, _ = self.verifier()
+        self.assertEqual(self.echecs(res), [])
+        self.assertIn("À VOIR", niveaux(res, "temps_forts"))
+        self.assertNotIn("OK", niveaux(res, "lisible_grok"))
 
     def test_plan_muet_declare_ne_compte_pas_comme_silence(self):
         p = self.ep["plans"][5]

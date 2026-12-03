@@ -22,6 +22,11 @@ La page est la source de vérité de ce projet :
 - Idée donnée ou vote gagnant : l'intégrer, quitte à adapter le pitch de saison.
 - **Projet `/copier`** (`projet.json` a `adaptation`) : lire `analyses/<source>/dissection.json` (source = `saison.json.episodes[n].source` si série source, sinon `adaptation.source`) et la plage `repliques` de cet épisode ; écrire avec les règles de `.claude/skills/copier/SKILL.md` étape 5 (réplique par réplique, champ `source`), mettre `adaptation` (source, repliques…) dans l'`episode.json` avant `verifier.py`.
 
+## 1 bis. Faire valider l'histoire AVANT d'écrire (obligatoire, demande utilisateur 30/11/2026)
+Proposer 2 à 3 histoires racontées en langage simple, comme à quelqu'un qui n'a jamais vu la série (test « ma mère comprend ») :
+la phrase d'accroche exacte, la règle de l'épreuve en une phrase, 5 à 7 scènes en une ligne chacune, la fin, la question posée au public.
+Une seule émotion forte et un seul dilemme par épisode. Recommander une option, `AskUserQuestion`, puis seulement écrire les plans.
+
 ## 2. Écrire
 Mêmes règles que `/creer` étape C (lire `.claude/skills/creer/SKILL.md` étape C : format timeline + dialogues timecodés, plans de 6 et 10 s avec image de fin, hooks de rechange, style cartoon ; les techniques de rythme sont des outils, pas des quotas). Projet `creer: 3` : relire `histoire.json` (variante validée, `saison`) ; le vérificateur applique les règles souples. Anciens projets : règles d'origine. En plus :
 - `reprend` : comment le plan 1 enchaîne sur la fin précédente. Plan 2 : contexte en une phrase pour les nouveaux.

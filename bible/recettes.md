@@ -132,3 +132,17 @@ Histoire la plus simple possible, une seule question sur 3 parties : « le petit
 6. **Héros en décalage comique** : il ne sent rien (« c'est la première fois que je sens une charge », « ah, j'avais pas compris »). Jamais de vantardise.
 7. **Boucle finale sur la vie d'avant** (« fini le chantier ») + question « quel concours ensuite ? » → 0,40 % de commentaires.
 Leçon pour nous : nos dialogues trop chargés et nos intrigues à tiroirs cassent l'attente. Une question, des chiffres, des visages.
+
+
+## Lisibilité « comme au cinéma » (retour utilisateur 30/11/2026 : « on comprend pas ce qui se passe »)
+Le spectateur n'a vu ni l'épisode précédent ni l'œuvre qui nous inspire. Chaque scène doit se comprendre seule.
+- **Champ `comprendre` dans chaque plan** : une phrase qui dit ce que le spectateur doit avoir compris à la fin du plan. Si on ne peut pas l'écrire simplement, le plan est flou : le réécrire.
+- **Une règle = une phrase + un texte à l'écran** : toute règle de jeu ou enjeu est dite à voix haute en 10 mots max ET affichée (« 3 DÉFAITES = DEHORS »). Jamais une règle sous-entendue.
+- **Carte d'identité** au montage (`texte_ecran`) à la 1re apparition de chaque personnage : « KÉVIN · 291e · LE RAGEUX ».
+- **Cartes de temps et de score** : « LE LENDEMAIN », « 80e MINUTE · 0-4 ». Elles remplacent les scènes de transition qu'on n'a pas le temps de tourner.
+- **Cause → effet visible** : chaque retournement montre ce qui le provoque (le rang LED qui a changé, le ballon volé). Pas de « on apprend que » hors champ.
+- **Un fil principal par épisode** (+ un kicker qui lance le suivant). Les fils de saison secondaires : une réplique, pas plus.
+- **Le thème dit une fois en clair** par un personnage (« Personne passe, tout le monde veut tirer ») : c'est ce que le spectateur retiendra.
+- **Dans un clip Grok** : 2-3 gestes simples, une seule caméra, aucun élément qui apparaît ; la rupture toutes les 2-3 s se fait au montage (éléments inventés et mauvais personnage qui parle quand le clip est trop chargé).
+- **Pas de nombre long à l'oral** (« 297 » = 5 mots prononcés, la synchro décroche) : le chiffre va dans le décor ou à l'écran.
+- **Personnage sur un écran mural** : cadrage GP/PR + place `ecran`, jamais le cadrage `ECRAN` (= cadre de smartphone).
