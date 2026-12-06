@@ -11,6 +11,16 @@
    Le contrôle qualité refuse toute réplique trop proche de l'original et tout nom propre repris.
    Vidéo source de plus de 95 s : découpée en parties (série), la suite avec `/episode <id>`.
 
+## Adapter une vidéo téléchargée, sans rien choisir (PC)
+1. Télécharge la vidéo TikTok (snaptik…) puis **`/adapter-video`** : il prend la plus récente de Téléchargements dont le nom porte un id TikTok
+   (ou `/adapter-video <chemin.mp4>`, et ajoute le lien TikTok si tu veux ses vraies statistiques).
+2. Mêmes outils que `/copier` : analyse complète, dissection, 3 transpositions, mais **Claude choisit lui-même** la meilleure
+   (les 2 autres restent dans `dissection.md`) et réinvente scènes, personnages, mise en scène et dialogues (jamais une paraphrase).
+3. Script Doctor : s'il trouve des faiblesses, une correction automatique puis nouvelle revue.
+   **Seul arrêt possible** : verdict encore `faible` après cette correction ; sinon `pack.html` s'ouvre directement.
+4. Sans lien ni relevé précédent, les statistiques de la source sont notées **inconnues**, jamais estimées.
+   Le fichier téléchargé est copié dans `sources/videos/`, jamais déplacé ni supprimé.
+
 ## Créer une vidéo (toujours de zéro)
 1. **`/creer`** (ou `/creer` + un thème, ex. `/creer foot`).
 2. Tu choisis : **vidéo unique** ou **nouvelle série**.
