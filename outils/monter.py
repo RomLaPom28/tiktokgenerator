@@ -20,6 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bible import Bible  # noqa: E402
 from commun import FONT_BOLD, MUSIQUE, a_un_son, compat_plan, duree, lire_json, run, whisper  # noqa: E402
+from storyboard import EXT_CLIP as EXT, associer_clips, numero_fichier as num  # noqa: E402
 
 DUREE_MIN = 61.0  # au-dessus d'1 minute pour la rémunération TikTok
 
@@ -60,16 +61,10 @@ def rythme(clips, plans, dos):
     return [(round(a, 2), round(b, 2)) for a, b, _ in fen]
 
 W, H, FPS = 1080, 1920, 30
-EXT = {".mp4", ".mov", ".webm", ".mkv"}
 COULEURS = ["&H00FFFFFF", "&H0000E5FF", "&H007CFF5B", "&H00FFC85A", "&H00A08CFF", "&H0066B3FF", "&H00F0A0FF"]
 
 
 # ---------- 1. récupérer les clips ----------
-def num(p):
-    m = re.match(r"(\d+)", p.stem)
-    return int(m.group(1)) if m else None
-
-
 def recuperer_clips(dos, n, refaire):
     clips = dos / "clips"
     clips.mkdir(exist_ok=True)
@@ -261,8 +256,15 @@ def main():
     ep = lire_json(dos / "episode.json")
     plans = [compat_plan(p) for p in ep["plans"]]
     clips = recuperer_clips(dos, len(plans), a.refaire)
-    if len(clips) != len(plans):
-        print(f"ATTENTION : {len(clips)} clips pour {len(plans)} plans.")
+    nb_plans = len(plans)
+    if len(clips) != nb_plans:
+        print(f"ATTENTION : {len(clips)} clips pour {nb_plans} plans.")
+    par_plan = associer_clips(clips, [p["n"] for p in plans])
+    if par_plan is None:  # noms sans numéro fiable : comme avant, le 1er clip va au 1er plan, etc.
+        print("ATTENTION : noms de clips ambigus, association dans l'ordre des fichiers.")
+    else:  # chaque clip va au plan de son numéro, même s'il en manque au milieu
+        plans = [p for p in plans if p["n"] in par_plan]
+        clips = [par_plan[p["n"]] for p in plans]
 
     fen = None
     if not a.sans_rythme:
@@ -335,7 +337,7 @@ def main():
     fr = run(["ffmpeg", "-hide_banner", "-i", str(final), "-vf", "freezedetect=n=-55dB:d=1.5",
               "-map", "0:v:0", "-f", "null", "-"])
     gels = re.findall(r"freeze_start: ([\d.]+)", fr)
-    sans_son = [i + 1 for i, c in enumerate(clips) if not a_un_son(c)]
+    sans_son = [plans[i]["n"] if i < len(plans) else i + 1 for i, c in enumerate(clips) if not a_un_son(c)]
     mots_script = len(dialogue.split())
     couverture_dialogue = round(len(tr["mots"]) / mots_script * 100) if mots_script else 0
     dfin = duree(final)
@@ -344,7 +346,7 @@ def main():
         return f"| {'OK' if ok else 'ATTENTION'} | {regle} | {mesure_} |"
 
     rap = ["# Rapport de montage", "", "| Résultat | Contrôle | Mesure |", "|---|---|---|",
-           ligne(len(clips) == len(plans), "Un clip par plan", f"{len(clips)} clips / {len(plans)} plans"),
+           ligne(len(clips) == nb_plans, "Un clip par plan", f"{len(clips)} clips / {nb_plans} plans"),
            ligne(60 <= dfin <= 80, "Durée 60 à 80 s (Creator Rewards > 60 s)", f"{dfin:.1f} s"),
            ligne(abs(float(I) + 14) <= 1, "Volume -14 LUFS", f"{I} LUFS, crête {tp} dBFS"),
            ligne(not gels, "Aucune image figée > 1,5 s", ", ".join(f"{float(g):.1f}s" for g in gels) or "aucune"),

@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from commun import BIBLE, PROJETS, lire_json  # noqa: E402
+from commun import BIBLE, PROJETS, image_plan, lire_json  # noqa: E402
 
 
 class Bible:
@@ -104,7 +104,7 @@ def absents(b, ep):
     (sinon ChatGPT les ressort de la conversation précédente, ex. le lion éliminé)."""
     if not ep:
         return ""
-    ici = {p["id"] for pl in ep["plans"] for p in pl["persos"] + pl.get("fin", {}).get("persos", [])}
+    ici = {p["id"] for pl in ep["plans"] for p in pl["persos"] + (pl.get("fin") or {}).get("persos", [])}
     vus = [x for x in b.persos.values() if x["id"] not in ici and int(x.get("arrive", 99)) < int(ep.get("numero", 1))]
     if not vus:
         return ""
@@ -116,25 +116,21 @@ def prompt_image(b, plan, fin=False, ep=None):
     """Image de début du plan (ou image de fin si fin=True et plan['fin'] existe)."""
     r = b.real
     lieu = b.lieux[plan["lieu"]]
-    src = plan.get("fin", {}) if fin else plan
-    cadrage = src.get("cadrage", plan["cadrage"])
-    angle = src.get("angle", plan.get("angle", "face"))
-    tenues = {p["id"]: p.get("tenue") for p in plan["persos"]}
-    persos = [dict(p, tenue=p.get("tenue", tenues.get(p["id"]))) for p in src.get("persos", plan["persos"])]
+    img = image_plan(plan, fin)
     titre = f"Image {plan['n']}{' FIN (dernière image du plan, quelques secondes plus tard)' if fin else ''}"
     morceaux = [
-        f"{titre} : {r['cadrages'][cadrage]}, {r['angles'][angle]}.",
+        f"{titre} : {r['cadrages'][img['cadrage']]}, {r['angles'][img['angle']]}.",
         f"Décor : {lieu['desc']}.",
         f"Lumière : {r['lumieres'][plan['lumiere']]}.",
-        *_persos(b, persos),
+        *_persos(b, img["persos"]),
     ]
-    if src.get("detail_image"):
-        morceaux.append(_phrase(src["detail_image"]).rstrip(".") + ".")
+    if img["detail_image"]:
+        morceaux.append(_phrase(img["detail_image"]).rstrip(".") + ".")
     morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE, AUCUN_HUMAIN, absents(b, ep),
                  "Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de "
                  "référence et les images précédentes. Format vertical 9:16.",
                  # l'image de fin peut avoir son propre texte (résultat révélé) : il n'apparaît jamais dans l'image de début
-                 _texte(dict(plan, texte_decor=src["texte_decor"]) if fin and src.get("texte_decor") else plan, b)]
+                 _texte(img, b)]
     return " ".join(morceaux)
 
 
@@ -162,7 +158,7 @@ def _sans_prenoms(b, texte):
 def prompt_grok(b, plan):
     """Prompt vidéo : Grok ne voit que l'image et ne connaît pas les prénoms. On décrit donc qui est où, qui parle
     (par son apparence et sa place), un seul mouvement de caméra, et peu d'actions simples."""
-    from commun import dialogues, duree_plan
+    from commun import dialogues, duree_plan, timeline
     r = b.real
     lieu = b.lieux[plan["lieu"]]
     d = duree_plan(plan)
@@ -187,7 +183,7 @@ def prompt_grok(b, plan):
     cam = plan.get("camera", "fixe")
     lignes.append(f"Caméra : {r['cameras'].get(cam, cam)}, un seul mouvement, lent et continu.")
     evts = []
-    for e in plan.get("timeline") or [{"t": f"0-{d}", "action": plan.get("mouvement", "")}]:
+    for e in timeline(plan):
         if e.get("action"):
             evts.append((_debut(e["t"]), 0, f"{_tc(e['t'])} {_phrase(_sans_prenoms(b, e['action'])).rstrip('.')}."
                                             + (f" Bruitage : {e['son']}." if e.get("son") else "")))

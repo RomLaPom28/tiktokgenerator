@@ -53,6 +53,7 @@
 
 ## Commandes manuelles
 - `python outils/verifier.py <id> [epNNN] [--detail]` : contrôle qualité (verdict technique + verdict éditorial ; `--detail` liste chaque contrôle).
+- `python outils/storyboard.py <id> [epNNN]` : tableau plan par plan (lieu, personnages, image de début, image de fin, clip), références cassées, images et clips qui manquent encore. `--json` : la vue complète (format : `bible/storyboard.schema.json`). Pour que les fichiers soient reconnus, les ranger dans `episodes/epNNN/` : `images/01.png`, `images/01-fin.png`, `clips/01.mp4`.
 - `/doctor <id> [epNNN]` : critique éditoriale (Script Doctor) d'un épisode, même ancien. `python3 outils/doctor.py <id> [epNNN]` : ses indices automatiques seuls.
 - `python3 -m unittest discover -s tests` : tests (contrôle qualité, suivi des performances ; tous les projets existants doivent rester valides).
 - `suivi/stats.csv` : relevés de nos vidéos publiées ; `suivi/rapports/` : rapports de performances.

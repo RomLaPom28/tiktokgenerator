@@ -15,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bible import Bible, ouverture_chatgpt, prompt_grok, prompt_image, prompt_portrait  # noqa: E402
 from commun import ANALYSES, args_projet, compat_plan, dialogues, duree_plan, ecrire_json, lire_json  # noqa: E402
+from storyboard import nom_image  # noqa: E402
 
 
 def construire(b, nom):
@@ -165,9 +166,9 @@ def page_locale(b, nom, pack):
     def carte(p):
         dl = "".join(f"<li><code>{esc(d['t'])}s</code><b>{esc(d['qui'])}</b> : « {esc(d['texte'])} »</li>"
                      for d in p["dialogues"]) or "<li>Plan muet (réactions + bruitages)</li>"
-        blocs = [bloc(f"Image {p['n']} · début", p['image'])]
+        blocs = [bloc(f"Image {p['n']} · début → enregistrer {nom_image(p['n'])}", p['image'])]
         if p["image_fin"]:
-            blocs.append(bloc(f"Image {p['n']} · fin", p['image_fin']))
+            blocs.append(bloc(f"Image {p['n']} · fin → enregistrer {nom_image(p['n'], fin=True)}", p['image_fin']))
         blocs.append(bloc(f"Vidéo {p['n']} · {p['duree']} s (joindre l'image {p['n']}{' début + fin' if p['image_fin'] else ''})",
                           p['grok'], 'Grok', 'k'))
         ecran = ("<p class=\"r\">Texte à l'écran au montage : <b>" + esc(p["texte_ecran"]) + "</b></p>") if p["texte_ecran"] else ""

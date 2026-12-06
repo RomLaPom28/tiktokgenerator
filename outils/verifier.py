@@ -22,7 +22,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import doctor  # noqa: E402
-from commun import ANALYSES, args_projet, compat_plan, dialogues, duree_plan, lire_json  # noqa: E402
+import storyboard  # noqa: E402
+from commun import ANALYSES, args_projet, bornes, compat_plan, dialogues, duree_plan, lire_json  # noqa: E402
 
 PROCHES = {"TGP", "GP", "PR"}
 NIVEAU = {"technique": "ÉCHEC", "editorial": "À VOIR", "preference": "À VOIR"}
@@ -88,37 +89,18 @@ def charger(projet, nom):
     except (json.JSONDecodeError, UnicodeDecodeError) as e:
         rap.echec("json_valide", f"episode.json invalide : {e}")
         return b, None, rap
+    if not isinstance(ep, dict):
+        rap.echec("json_valide", "episode.json doit contenir un objet { … }")
+        return b, None, rap
     rap.ok("json_valide", True, "oui")
-    rap.choix = ep.get("choix_creatifs") or {}
-    manque = [k for k in ("numero", "titre", "plans") if k not in ep]
-    if not manque and (not isinstance(ep["plans"], list) or not ep["plans"]):
-        manque.append("plans (liste vide)")
-    for i, p in enumerate(ep.get("plans") or []):
-        if not isinstance(p, dict):
-            manque.append(f"plans[{i}] n'est pas un objet")
-            continue
-        for k in ("n", "lieu", "lumiere", "cadrage", "camera", "persos"):
-            if k not in p:
-                manque.append(f"plan {p.get('n', i + 1)}.{k}")
-        for j, d in enumerate(p.get("dialogues") or []):
-            manque += [f"plan {p.get('n', i + 1)} dialogues[{j}].{k}" for k in ("t", "parle", "texte") if not d.get(k)]
-        for j, e in enumerate(p.get("timeline") or []):
-            manque += [f"plan {p.get('n', i + 1)} timeline[{j}].{k}" for k in ("t", "action") if not e.get(k)]
-        for j, x in enumerate(p.get("persos") or []):
-            if not isinstance(x, dict) or "id" not in x:
-                manque.append(f"plan {p.get('n', i + 1)} persos[{j}].id")
+    manque, types = storyboard.structure(ep)
+    rap.ok("types_champs", not types, "; ".join(types[:12]) + (" …" if len(types) > 12 else "") or "oui")
     rap.ok("champs_obligatoires", not manque, "; ".join(manque[:12]) + (" …" if len(manque) > 12 else "") or "oui")
-    return b, (None if manque else ep), rap
+    if manque or types:
+        return b, None, rap
+    rap.choix = ep.get("choix_creatifs") or {}
+    return b, ep, rap
 
-
-
-def _bornes(t):
-    """« 0.3-1.8 » → (0.3, 1.8) ; (None, None) si illisible."""
-    a, _, z = str(t).partition("-")
-    try:
-        return float(a), float(z or a)
-    except ValueError:
-        return None, None
 
 # ====================================================================== contrôles
 def verifier(projet, nom):
@@ -149,34 +131,7 @@ def verifier(projet, nom):
     ok("nb_plans_bornes", P("nb_plans_bornes", "min") <= len(plans) <= P("nb_plans_bornes", "max"), len(plans))
     if not adapt:
         ok("plans_conseilles", P("plans_conseilles", "min") <= len(plans) <= P("plans_conseilles", "max"), len(plans))
-    err = {"codes_realisation": [], "lieux_existants": [], "persos_existants": [], "tenues_existantes": [],
-           "jeu_present": [], "parleur_present": [], "mouvement_present": []}
-    for p in plans:
-        if p.get("lieu") not in b.lieux:
-            err["lieux_existants"].append(f"plan {p['n']} lieu={p.get('lieu')}")
-        for champ, table in (("lumiere", r["lumieres"]), ("cadrage", r["cadrages"]), ("angle", r["angles"]), ("camera", r["cameras"])):
-            if p.get(champ, "face" if champ == "angle" else None) not in table:
-                err["codes_realisation"].append(f"plan {p['n']} {champ}={p.get(champ)}")
-        fin = p.get("fin") or {}
-        for champ, table in (("cadrage", r["cadrages"]), ("angle", r["angles"])):
-            if champ in fin and fin[champ] not in table:
-                err["codes_realisation"].append(f"plan {p['n']} fin.{champ}={fin[champ]}")
-        for pe in p.get("persos", []) + fin.get("persos", []):
-            if pe["id"] not in b.persos:
-                err["persos_existants"].append(f"plan {p['n']} {pe['id']}")
-            elif pe.get("tenue", "base") not in b.persos[pe["id"]]["tenues"]:
-                err["tenues_existantes"].append(f"plan {p['n']} {pe['id']}.{pe.get('tenue')}")
-            if not pe.get("jeu"):
-                err["jeu_present"].append(f"plan {p['n']} {pe['id']}")
-        presents = {x["id"] for x in p.get("persos", [])} | {x["id"] for x in fin.get("persos", [])}
-        for d in dialogues(p):
-            if d.get("parle") not in b.persos:
-                err["persos_existants"].append(f"plan {p['n']} parle={d.get('parle')}")
-            elif d.get("parle") not in presents and not d.get("hors_champ"):
-                err["parleur_present"].append(f"plan {p['n']} {d.get('parle')}")
-        if not p.get("mouvement") and not p.get("timeline"):
-            err["mouvement_present"].append(f"plan {p['n']}")
-    for rid, e in err.items():
+    for rid, e in storyboard.references(b, ep).items():
         ok(rid, not e, "; ".join(e) or "oui")
 
     tous = {pe["id"] for p in plans for pe in p["persos"] + (p.get("fin") or {}).get("persos", [])}
@@ -214,7 +169,7 @@ def verifier(projet, nom):
         if len(p.get("timeline") or []) > (P("temps_forts", "max_10s") if d >= 10 else P("temps_forts", "max_6s")):
             lents.append(f"{p['n']}:{len(p.get('timeline') or [])} actions")
         lent.extend(f"{p['n']}:« {x['texte'][:25]}… » {len(x['texte'].split()) / (z - a):.1f} mots/s"
-                    for x in dialogues(p) for a, z in [_bornes(x["t"])]
+                    for x in dialogues(p) for a, z in [bornes(x["t"])]
                     if a is not None and z > a and len(x["texte"].split()) / (z - a) > P("debit_synchro", "max_mots_s") + 1e-9)
         try:
             iv = sorted((float(str(x["t"]).split("-")[0]), float(str(x["t"]).split("-")[-1])) for x in dialogues(p))

@@ -8,6 +8,8 @@
   "regles": {
     "json_valide": {"nature": "technique", "nom": "Fichiers JSON lisibles (episode, personnages, lieux, projet)"},
     "champs_obligatoires": {"nature": "technique", "nom": "Champs obligatoires (épisode : numero, titre, plans ; plan : n, lieu, lumiere, cadrage, camera, persos ; réplique : t, parle, texte ; timeline : t, action)"},
+    "types_champs": {"nature": "technique", "nom": "Champs du bon type (texte, nombre, liste, objet), y compris dans fin, dialogues et timeline"},
+    "ids_uniques": {"nature": "technique", "nom": "Aucun id en double dans personnages.json et lieux.json", "pourquoi": "la dernière fiche écraserait l'autre sans rien dire"},
     "numerotation_plans": {"nature": "technique", "nom": "Plans numérotés 1, 2, 3… sans trou ni doublon"},
     "nb_plans_bornes": {"nature": "technique", "nom": "Nombre de plans dans des bornes réalistes", "min": 3, "max": 40},
     "codes_realisation": {"nature": "technique", "nom": "Codes de réalisation connus (lumière, cadrage, angle, caméra)"},

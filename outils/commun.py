@@ -139,6 +139,33 @@ def parleurs(p):
     return vus
 
 
+def bornes(t):
+    """« 0.3-1.8 » → (0.3, 1.8) ; « 2 » → (2.0, 2.0) ; (None, None) si illisible."""
+    a, _, z = str(t).partition("-")
+    try:
+        return float(a), float(z or a)
+    except ValueError:
+        return None, None
+
+
+def timeline(p):
+    """Actions [{t, action, son?}] ; convertit l'ancien format (un seul champ mouvement)."""
+    return p.get("timeline") or [{"t": f"0-{duree_plan(p)}", "action": p.get("mouvement", "")}]
+
+
+def image_plan(p, fin=False):
+    """Contenu résolu de l'image de début ou de fin : {cadrage, angle, persos, detail_image, texte_decor}.
+    L'image de fin n'écrit que ce qui change : cadrage, angle, personnages, tenues et texte du décor viennent
+    sinon du début (pas detail_image, qui décrit un instant précis)."""
+    src = (p.get("fin") or {}) if fin else p
+    tenues = {x["id"]: x.get("tenue") for x in p["persos"]}
+    return {"cadrage": src.get("cadrage", p["cadrage"]),
+            "angle": src.get("angle", p.get("angle", "face")),
+            "persos": [dict(x, tenue=x.get("tenue", tenues.get(x["id"]))) for x in src.get("persos", p["persos"])],
+            "detail_image": src.get("detail_image"),
+            "texte_decor": src.get("texte_decor") or p.get("texte_decor")}
+
+
 def compat_plan(p):
     """Ajoute replique/parle (format attendu par monter.py) à un plan du nouveau format."""
     q = dict(p)
