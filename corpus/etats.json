@@ -1,0 +1,278 @@
+{
+ "inventaire:.dramatik.fruit": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:42:19Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 216,
+   "releves": 219,
+   "connues": 3,
+   "recues": 219
+  }
+ },
+ "inventaire:7vizory7": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:42:35Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 45,
+   "connues": 5,
+   "releves": 50,
+   "recues": 50
+  }
+ },
+ "inventaire:cine_fruit1": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:42:53Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 54,
+   "connues": 5,
+   "releves": 59,
+   "recues": 59
+  }
+ },
+ "inventaire:clip.drama.ia": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:43:05Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 15,
+   "connues": 5,
+   "releves": 20,
+   "recues": 20
+  }
+ },
+ "inventaire:fruitdeguerre": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:43:14Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "connues": 5,
+   "nouvelles": 1,
+   "releves": 6,
+   "recues": 6
+  }
+ },
+ "inventaire:fruitwist.tv": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:43:36Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 86,
+   "connues": 5,
+   "releves": 91,
+   "recues": 91
+  }
+ },
+ "inventaire:fruitystoryfr_": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:44:00Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 97,
+   "connues": 5,
+   "releves": 102,
+   "recues": 102
+  }
+ },
+ "inventaire:histoiredefruitofficiel0": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:44:13Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "connues": 5,
+   "nouvelles": 17,
+   "releves": 22,
+   "recues": 22
+  }
+ },
+ "inventaire:histoiresfruite": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:44:42Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 129,
+   "connues": 5,
+   "releves": 134,
+   "recues": 134
+  }
+ },
+ "inventaire:ldtfuit": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:45:11Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 130,
+   "connues": 5,
+   "releves": 135,
+   "recues": 135
+  }
+ },
+ "inventaire:les.storytv": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:45:23Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "connues": 4,
+   "nouvelles": 13,
+   "releves": 17,
+   "recues": 17
+  }
+ },
+ "inventaire:onlyfrubidi_off": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:45:33Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 8,
+   "connues": 3,
+   "releves": 11,
+   "recues": 11
+  }
+ },
+ "inventaire:sans_pepin": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:45:48Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 30,
+   "connues": 5,
+   "releves": 35,
+   "recues": 35
+  }
+ },
+ "inventaire:skibifruit3d": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:46:16Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 128,
+   "connues": 5,
+   "releves": 133,
+   "recues": 133
+  }
+ },
+ "inventaire:squishh92": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:46:31Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 51,
+   "connues": 5,
+   "releves": 56,
+   "recues": 56
+  }
+ },
+ "inventaire:une.histoire.ia2": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-03T22:46:51Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 63,
+   "connues": 5,
+   "releves": 68,
+   "recues": 68
+  }
+ },
+ "inventaire:fruitbook4": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-06T22:02:24Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 14,
+   "releves": 14,
+   "recues": 14
+  }
+ },
+ "inventaire:ds.sdv": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-06T22:02:36Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 21,
+   "releves": 21,
+   "recues": 21
+  }
+ },
+ "inventaire:nahreally.films": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-06T22:02:51Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 35,
+   "releves": 35,
+   "recues": 35
+  }
+ },
+ "inventaire:fruitstory433": {
+  "passages": 1,
+  "max": 500,
+  "statut": "termine",
+  "maj": "2026-12-06T22:03:12Z",
+  "erreur": null,
+  "ambigus": 0,
+  "resultat": {
+   "nouvelles": 78,
+   "releves": 78,
+   "recues": 78
+  }
+ }
+}

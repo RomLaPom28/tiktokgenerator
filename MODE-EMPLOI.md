@@ -31,6 +31,7 @@
 - **`/suivi`** : après publication, donne les chiffres de TikTok Studio (voir « Suivre les performances »).
 - **`/episode <id>`** : épisode suivant d'une série (reprend la fin du précédent).
 - **`/analyser`** + liens TikTok : apprend des vidéos virales. Ça nourrit tous les futurs `/creer`.
+- **`/corpus`** : suit les comptes des autres créateurs et l'évolution de leurs chiffres (voir « Cataloguer les comptes »).
 
 ## Suivre les performances de tes vidéos
 1. **Relever** dans TikTok Studio → Analyse de la vidéo, de préférence à **J+2** et **J+7** (J+30 si elle vit encore) : vues, likes, commentaires, partages, favoris, temps moyen de visionnage, taux de complétion (« a regardé la vidéo en entier »), nouveaux abonnés, revenus. Ce que tu n'as pas : laisse vide, rien n'est estimé.
@@ -43,6 +44,13 @@
    Lecture : « ×1,8 » = 1,8 fois la médiane des autres vidéos au même âge. « Hypothèse » = 1 vidéo ou moins de 3 projets. « Signal répété » = 3 projets concordants sans variable confondue. Ce n'est jamais une preuve de cause.
 4. **Test A/B** (le seul qui approche une cause) : même épisode republié avec un autre hook (`hooks_alternatifs`), colonnes `test` (même nom pour les deux) et `variante` (A, B), relevés à J+2.
 5. Comparer deux vidéos : `python outils/suivi.py liste` puis `python outils/suivi.py comparer <pubA> <pubB>`.
+
+## Cataloguer les comptes étudiés
+1. **Ajouter** : `/corpus ajouter @compte`, puis `/corpus actualiser` (PC). Aucune vidéo n'est téléchargée.
+2. **Actualiser une fois par semaine** : chaque passage ajoute un relevé daté, rien n'est écrasé. Il faut deux relevés pour voir une évolution.
+3. **Lire** : `/corpus etat` (combien de vidéos, quels champs), `/corpus classer @compte` (fortes, intermédiaires, faibles par rapport au même compte), `/corpus evolution <id>`.
+4. **Préparer une analyse** : `/corpus echantillon` choisit des trios forte + intermédiaire + faible. Tu valides, puis `/analyser` les télécharge.
+5. **Coupure ou blocage** : `/corpus reprendre` continue où ça s'est arrêté.
 
 ## Dossiers
 - `projets/<id>/` : un projet = une vidéo unique ou une série (personnages, décors, saison, épisodes, prompts, vidéo finale).
@@ -58,6 +66,7 @@
 - `python3 -m unittest discover -s tests` : tests (contrôle qualité, suivi des performances ; tous les projets existants doivent rester valides).
 - `suivi/stats.csv` : relevés de nos vidéos publiées ; `suivi/rapports/` : rapports de performances.
 - `bible/controles.json` : liste des contrôles, leur nature (technique / editorial / preference) et leurs seuils.
+- `python outils/corpus.py <commande>` : catalogue des vidéos étudiées (`--help` pour la liste). Données dans `corpus/` : `comptes.json`, `videos/`, `releves/` (ne pas enregistrer depuis Excel : il abîme les identifiants), `echantillons/`, `etats.json`, `journal.jsonl`.
 - `python outils/pack.py <id> [epNNN]` : régénère les prompts.
 - `python3 outils/creer.py dossier` : recalcule le dossier éditorial ; `concepts propositions/<fichier>.json` : contrôle des concepts (étape A) ; `histoire <id>` : contrôle de l'histoire (étape B).
 - `propositions/` : les lots de concepts proposés par /creer (`.json` + `.md` lisible), gardés pour y revenir plus tard.

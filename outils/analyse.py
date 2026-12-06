@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from commun import ANALYSES, SOURCES, duree, ecrire_json, police, run, whisper, a_un_son  # noqa: E402
+from corpus import depuis_epoch  # noqa: E402
 
 VIDEOS = SOURCES / "videos"
 COMPTES = ANALYSES / "_comptes"
@@ -172,6 +173,7 @@ def analyser(url):
         "favoris": info.get("save_count"),  # absent selon la version de yt-dlp : reste null, jamais estimé
         "abonnes": info.get("channel_follower_count"),
         "date": info.get("upload_date"), "duree": round(total, 1),
+        "releve_le": depuis_epoch(info.get("epoch")),  # moment réel du relevé des stats ; null si inconnu (voir corpus.py)
         "musique": info.get("track") or info.get("artist"),
     }
     if meta["vues"]:
