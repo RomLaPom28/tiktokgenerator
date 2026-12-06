@@ -1,0 +1,15 @@
+{
+ "proposition:enjeu_en_banderole": {
+  "videos": 1,
+  "exemples": [
+   {
+    "code": "V01",
+    "t": [
+     0.0,
+     3.8
+    ],
+    "description": "L'enjeu de l'histoire est écrit en toutes lettres dans le décor (banderole de stade) dès la première image, puis répété par le personnage."
+   }
+  ]
+ }
+}

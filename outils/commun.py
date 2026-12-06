@@ -107,7 +107,8 @@ def whisper(audio, langue=None, prompt=None):
     for s in segs:
         phrases.append({"debut": round(s.start, 2), "fin": round(s.end, 2), "texte": s.text.strip()})
         for w in (s.words or []):
-            mots.append({"debut": round(w.start, 2), "fin": round(w.end, 2), "mot": w.word.strip()})
+            mots.append({"debut": round(w.start, 2), "fin": round(w.end, 2), "mot": w.word.strip(),
+                         "p": round(w.probability, 2)})  # fiabilité du mot (0-1) : sous 0,5 = signalé incertain
     return {"langue": info.language, "phrases": phrases, "mots": mots}
 
 

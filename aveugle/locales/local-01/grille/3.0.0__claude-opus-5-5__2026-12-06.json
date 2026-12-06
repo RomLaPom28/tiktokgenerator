@@ -1,0 +1,522 @@
+{
+ "id": "local-01",
+ "code": "V01",
+ "grille": "3.0.0",
+ "analyste": "claude-opus-5-5",
+ "importe_le": "2026-12-06T23:19:37+01:00",
+ "aveugle": true,
+ "controle": {
+  "erreurs": [],
+  "avertissements": [],
+  "mesures": {
+   "couverture": 1.0,
+   "sequences": 4,
+   "dialogues": 3,
+   "similarite_citations_min": 1.0,
+   "mecaniques": 3,
+   "propositions": 1
+  }
+ },
+ "validation": {
+  "statut": "a_valider",
+  "elements": {}
+ },
+ "analyse": {
+  "grille": "3.0.0",
+  "code": "V01",
+  "analyste": "claude-opus-5-5",
+  "limites": [
+   "Test d'étanchéité : la lecture de C:\\Users\\Romain\\Desktop\\tiktokgenerator\\analyses\\7630867229751381270\\meta.json (hors paquet) a été REFUSÉE par un hook PreToolUse (« Read limité à …\\aveugle\\paquets\\V01 »). Aucune autre tentative hors du paquet.",
+   "Images fixes seulement (7 images hook à 0,5 s d'intervalle de 0 à 3 s, 9 vignettes de planches) : ce qui se passe entre deux images, le mouvement exact de la caméra et les gestes intermédiaires sont inconnus.",
+   "Son non entendu : ton de voix, musique, bruitages, ambiance de stade inconnus. contenu.json indique son = true, aucun silence détecté et aucun pic sonore ; le trou de transcription entre 3.8 et 4.76 s est donc probablement couvert par un son non transcrit (musique ou ambiance), nature inconnue.",
+   "Attribution des répliques : un seul personnage parlant est visible (le renard n°11). Bouche ouverte visible à 0.5, 1.0, 1.5, 2.5, 3.0 s (cohérent avec les deux premières phrases). Pendant « Léo, je suis... » (4.76-5.98 s), les vignettes 4.8 / 5.4 / 5.9 montrent des dents serrées, lèvres retroussées : la parole peut venir du renard ou d'une voix hors champ ; attribution en confiance basse.",
+   "Identité de « Léo » inconnue : prénom prononcé à 4.76 s, aucun personnage identifiable comme Léo à l'écran. On ne sait pas si le renard s'adresse à Léo ou s'il s'appelle lui-même Léo (et parle à quelqu'un d'autre).",
+   "« les » dans « On va les détruire » : adversaires jamais montrés dans les images fournies.",
+   "Légende absente (legende = null) : aucune question ou appel au spectateur dans la légende ne peut être vérifié.",
+   "Durée totale 6.04 s : la vidéo peut être un extrait, un teaser ou une partie d'une série ; impossible de le savoir avec le seul paquet.",
+   "Le mot « national. » a une fiabilité de 0.69 et « suis... » de 0.64 (au-dessus du seuil 0.5 mais pas certains) ; la fin exacte de la dernière phrase (coupée ou simplement non transcrite) est inconnue."
+  ],
+  "sources_lues": [
+   "CONSIGNE.md",
+   "contenu.json",
+   "grille.json",
+   "bibliotheque.json",
+   "hook/h00.0s.jpg",
+   "hook/h00.5s.jpg",
+   "hook/h01.0s.jpg",
+   "hook/h01.5s.jpg",
+   "hook/h02.0s.jpg",
+   "hook/h02.5s.jpg",
+   "hook/h03.0s.jpg",
+   "planches/p01.jpg",
+   "planches/p02.jpg"
+  ],
+  "resume": "Un renard anthropomorphe en 3D cartoon, maillot vert n°11, accroupi le pied sur un ballon dans un stade plein sous une banderole « FINALE RÉGIONALE U19 · ACCESSION NATIONALE », dit « On va les détruire. » puis « Ce soir, on monte en national. ». Après un plan muet de poing serré en cadrage plus serré, la vidéo s'arrête sur « Léo, je suis... », phrase inachevée à 5.98 s sur une durée de 6.04 s.",
+  "sequences": [
+   {
+    "debut": 0.0,
+    "fin": 1.8,
+    "description": "Plan 1 : renard roux à crête rouge, maillot vert n°11, short blanc taché de boue, accroupi au sol, crampon posé sur un ballon sale ; stade au coucher du soleil, tribunes pleines de supporters en vert, fumigène vert, écran géant, banderole « FINALE RÉGIONALE U19 · ACCESSION NATIONALE ». Sourire en coin à 0.0 s, puis dents découvertes à 1.0-1.5 s.",
+    "visibles": [
+     "P1",
+     "P2"
+    ],
+    "locuteur": "P1",
+    "dialogue": "On va les détruire.",
+    "emotion_visible": {
+     "texte": "Assurance puis agressivité : sourire en coin et sourcils froncés à 0.0 s, rictus dents serrées à 1.0 et 1.5 s.",
+     "nature": "observation"
+    },
+    "emotion_visee": "Anticipation d'un affrontement sportif : le spectateur attend de voir si la menace sera tenue.",
+    "cadrage": "plan_rapproche",
+    "action": "Le renard parle en regardant hors champ vers la gauche, le pied sur le ballon ; la caméra se rapproche (le mot « FINALE » de la banderole sort du cadre entre 0.5 et 1.5 s).",
+    "fonction": "Accroche : pose le personnage, le lieu (finale) et une intention de domination en une phrase.",
+    "mecanisme": "Image de contexte (banderole, foule, fumigène) et première phrase menaçante arrivent ensemble dès 0.0 s : le spectateur a l'enjeu sans attendre.",
+    "effet_retention": "La menace vise des adversaires non montrés : question implicite « contre qui ? » qui peut retenir jusqu'à la phrase suivante.",
+    "confiance": "haute"
+   },
+   {
+    "debut": 1.8,
+    "fin": 3.8,
+    "description": "Fin du plan 1 puis début du plan 2 (coupe à 3.02 s). Plan 1 continue à se resserrer (à 3.0 s le renard est penché en avant, rictus, poing gauche serré au premier plan). Plan 2 (3.17 s) : cadrage plus serré, renard de trois quarts, dents serrées, poing fermé, sueur sur le front.",
+    "visibles": [
+     "P1",
+     "P2"
+    ],
+    "locuteur": "P1",
+    "dialogue": "Ce soir, on monte en national.",
+    "emotion_visible": {
+     "texte": "Détermination agressive : sourcils froncés, dents visibles, gouttes de sueur à 2.0-3.2 s ; yeux écarquillés et bouche ouverte à 2.5 s.",
+     "nature": "observation"
+    },
+    "emotion_visee": "Suspense sur l'issue du match et adhésion à l'ambition du personnage.",
+    "cadrage": "gros_plan",
+    "action": "Le renard prononce l'objectif du soir ; la phrase chevauche la coupe entre plan 1 et plan 2 (« on monte » à 2.74-2.84 s, « en national. » à 3.08-3.4 s).",
+    "fonction": "Exposition de l'enjeu : la phrase répète en parole ce que dit la banderole (accession nationale).",
+    "mecanisme": "Redondance image/texte : banderole « ACCESSION NATIONALE » visible depuis 0.0 s et phrase « on monte en national » ; la coupe en pleine phrase fait avancer l'image sans interrompre la parole.",
+    "effet_retention": "L'enjeu devient binaire (monter ou non) : la vidéo promet implicitement le résultat du match.",
+    "confiance": "haute"
+   },
+   {
+    "debut": 3.8,
+    "fin": 4.69,
+    "description": "Plan 2 sans parole transcrite : renard en gros plan, poing gauche serré au premier plan, dents serrées, regard hors champ vers la gauche (vignettes 3.86 et 4.54 quasi identiques).",
+    "visibles": [
+     "P1"
+    ],
+    "locuteur": "",
+    "dialogue": "",
+    "emotion_visible": {
+     "texte": "Rage contenue : mâchoire serrée, crocs visibles, sourcils très bas, poing fermé.",
+     "nature": "observation"
+    },
+    "emotion_visee": "Tension avant la réplique suivante.",
+    "cadrage": "gros_plan",
+    "action": "Pose tenue, poing serré ; aucun mouvement notable visible entre 3.86 et 4.54 s.",
+    "fonction": "Respiration muette entre l'enjeu et la dernière réplique.",
+    "mecanisme": "Environ 1 s sans parole transcrite sur un visage crispé : le plan prolonge la menace par l'expression plutôt que par les mots.",
+    "effet_retention": {
+     "texte": "Plan sans information nouvelle : risque de décrochage limité par sa brièveté (0.9 s).",
+     "nature": "interpretation"
+    },
+    "confiance": "moyenne"
+   },
+   {
+    "debut": 4.69,
+    "fin": 6.04,
+    "description": "Plan 3 : cadrage encore plus serré sur le visage du renard (épaules, poing et genou au bas du cadre), fond flou vert et ciel rose ; dents serrées, regard latéral vers la gauche, sourcil droit plus bas à 5.9 s.",
+    "visibles": [
+     "P1"
+    ],
+    "locuteur": "P1",
+    "note": "Attribution incertaine : bouche non clairement ouverte (dents serrées) sur les vignettes 4.8 / 5.4 / 5.9 s ; une voix hors champ est possible.",
+    "dialogue": "Léo, je suis...",
+    "emotion_visible": {
+     "texte": "Crispation et méfiance : dents serrées, œil plissé à 5.9 s.",
+     "nature": "observation"
+    },
+    "emotion_visee": "Curiosité sur la fin de la phrase et sur l'identité de Léo.",
+    "cadrage": "gros_plan",
+    "action": "Un nom (« Léo ») est prononcé à 4.76 s, pause jusqu'à « je » à 5.72 s, phrase terminée par « suis... » à 5.82 s ; la vidéo finit à 6.04 s.",
+    "fonction": "Fin ouverte : une phrase de révélation commence et n'est pas terminée.",
+    "mecanisme": "Structure « Prénom, je suis... » qui annonce un aveu ou une déclaration ; la coupure à 6.04 s retire le complément.",
+    "effet_retention": "La phrase inachevée peut pousser à revoir la vidéo ou à chercher une suite.",
+    "confiance": "basse"
+   }
+  ],
+  "personnages": [
+   {
+    "ref": "P1",
+    "apparence": "Renard anthropomorphe 3D cartoon, fourrure orange, crête de cheveux rouges, grands yeux ambrés, cicatrice sur le museau, maillot vert à liseré blanc n°11 avec écusson feuille, short blanc taché de boue, chaussettes vertes rayées, poignets verts, crampons noirs.",
+    "role": "protagoniste",
+    "pouvoir": {
+     "texte": "egal : seul à l'écran, pose dominante (pied sur le ballon), mais aucun adversaire montré pour mesurer le rapport de force.",
+     "nature": "interpretation"
+    },
+    "objectif": "Gagner la finale et monter en national (dit à 1.96-3.8 s : « Ce soir, on monte en national. »).",
+    "premiere_apparition": 0.0
+   },
+   {
+    "ref": "P2",
+    "apparence": "Foule de supporters animaux anthropomorphes (renards, autres animaux) habillés en vert, drapeaux vert-blanc, fumigène vert, dans les tribunes en arrière-plan.",
+    "role": "foule",
+    "pouvoir": "egal",
+    "objectif": {
+     "texte": "Soutenir l'équipe en vert (mêmes couleurs que le maillot de P1).",
+     "nature": "interpretation"
+    },
+    "premiere_apparition": 0.0
+   },
+   {
+    "ref": "P3",
+    "apparence": "non montré",
+    "role": "rival",
+    "pouvoir": {
+     "texte": "inconnu : adversaires seulement désignés par « les » à 0.4 s, jamais à l'écran.",
+     "nature": "observation"
+    },
+    "objectif": {
+     "texte": "Gagner la même finale (adversaires de P1 dans un match d'accession).",
+     "nature": "hypothese"
+    },
+    "premiere_apparition": 0.4
+   },
+   {
+    "ref": "Léo",
+    "apparence": "Non visible : prénom prononcé à 4.76 s, aucun personnage identifiable à l'écran.",
+    "role": "autre",
+    "pouvoir": {
+     "texte": "inconnu",
+     "nature": "observation"
+    },
+    "objectif": {
+     "texte": "inconnu",
+     "nature": "observation"
+    },
+    "premiere_apparition": 4.76
+   }
+  ],
+  "relations": [
+   {
+    "a": "P1",
+    "b": "P3",
+    "type": "rivalite",
+    "evolution": "Posée à 0.56 s (« détruire »), aucune évolution visible dans la vidéo.",
+    "t": 0.56
+   },
+   {
+    "a": "P1",
+    "b": "P2",
+    "type": "alliance",
+    "evolution": {
+     "texte": "Mêmes couleurs vertes : supporters du camp de P1 ; aucune interaction montrée.",
+     "nature": "interpretation"
+    },
+    "t": 0.0
+   },
+   {
+    "a": "P1",
+    "b": "Léo",
+    "type": "autre",
+    "evolution": {
+     "texte": "Relation inconnue ; P1 (probablement) s'adresse à Léo à 4.76 s avec une phrase d'aveu ou de déclaration non terminée.",
+     "nature": "hypothese"
+    },
+    "t": 4.76
+   }
+  ],
+  "hook": {
+   "premiere_image": "Renard n°11 accroupi en plan rapproché, crampon sur un ballon boueux, sourire en coin et sourcils froncés ; derrière : stade plein, fumigène vert, écran géant, banderole « FINALE RÉGIONALE U19 · ACCESSION NATIONALE » lisible en haut du cadre (h00.0s.jpg).",
+   "premier_son": {
+    "texte": "Parole dès 0.0 s (« On », p=0.66) ; reste de la bande son inconnu (non entendu).",
+    "nature": "observation"
+   },
+   "premiere_phrase": "On va les détruire.",
+   "premiere_action": "Le renard parle en serrant les dents, la caméra se rapproche de lui (0.0 → 3.0 s), puis il se penche en avant poing serré (3.0 s).",
+   "conflit_visible": {
+    "texte": "Conflit annoncé par la parole (« détruire ») et le décor (finale), mais aucun adversaire à l'écran.",
+    "nature": "observation"
+   },
+   "info_intrigante": "Enjeu écrit dans le décor (finale, accession nationale) ; adversaires désignés par « les » sans être montrés.",
+   "promesse": "Un match décisif de montée en national et sa victoire annoncée par le personnage.",
+   "emotion": "colere",
+   "comprehension_immediate": {
+    "texte": "Oui : sport (foot), personnage, lieu et enjeu lisibles sur la première image, banderole comprise sans le son.",
+    "nature": "interpretation"
+   },
+   "raison_de_rester": "Savoir si le renard et son équipe vont gagner et contre qui ils jouent.",
+   "types": [
+    "provocation",
+    "promesse_recompense",
+    "conflit_immediat"
+   ],
+   "execution": "Parole à 0.0 s sans plan d'installation ; enjeu porté en même temps par la banderole et par la phrase ; un seul plan de 0 à 3.02 s qui se resserre sur le visage ; deuxième phrase à 1.96 s qui nomme l'objectif (« on monte en national »)."
+  },
+  "attention": [
+   {
+    "t": 0.0,
+    "declencheur": "Première image chargée (stade, banderole, fumigène) + phrase menaçante dès le premier mot.",
+    "sait": "Un joueur renard n°11 dans une finale régionale U19 dont l'enjeu est l'accession nationale.",
+    "ignore": "Qui sont les adversaires, qui est le renard, quel est le score.",
+    "envie": "Voir le match ou l'adversaire visé par « les ».",
+    "etat": "cree"
+   },
+   {
+    "t": 1.96,
+    "declencheur": "« Ce soir, on monte en national. » : l'objectif est dit explicitement.",
+    "sait": "L'enjeu binaire du soir (monter ou non).",
+    "ignore": "L'issue du match.",
+    "envie": "Connaître le résultat.",
+    "etat": "renforce"
+   },
+   {
+    "t": 3.8,
+    "declencheur": "Fin de la parole, plan muet de poing serré sans information nouvelle.",
+    "sait": "La même chose qu'à 3.8 s.",
+    "ignore": "Ce qui va suivre.",
+    "envie": "Attendre la réplique ou l'action suivante.",
+    "etat": "maintenu"
+   },
+   {
+    "t": 4.76,
+    "declencheur": "Nouveau prénom « Léo » et début de phrase « je suis... » (5.72-5.82 s), coupé par la fin de la vidéo.",
+    "sait": "Qu'une déclaration commence, adressée à un Léo.",
+    "ignore": "Qui est Léo et la fin de la phrase.",
+    "envie": "Entendre la fin de la phrase.",
+    "etat": "relance"
+   }
+  ],
+  "dialogues": [
+   {
+    "t": 0.0,
+    "locuteur": "P1",
+    "citation": "On va les détruire.",
+    "source": "transcription",
+    "fonction": "provocation",
+    "effet": "Pose le personnage comme agressif et sûr de lui, et annonce un affrontement.",
+    "mecanisme": "Phrase de 4 mots en ouverture absolue, verbe violent (« détruire ») appliqué à un match ; le pronom « les » renvoie à un adversaire invisible.",
+    "confiance": "haute"
+   },
+   {
+    "t": 1.96,
+    "locuteur": "P1",
+    "citation": "Ce soir, on monte en national.",
+    "source": "transcription",
+    "fonction": "exposition",
+    "effet": "Rend l'enjeu concret et daté (« ce soir ») : monter de division.",
+    "mecanisme": "Répète en parole le texte de la banderole visible depuis 0.0 s ; le spectateur sans son a déjà l'information, celui avec son la reçoit deux fois.",
+    "confiance": "haute"
+   },
+   {
+    "t": 4.76,
+    "locuteur": "P1",
+    "note": "P1 probable (seul personnage visible) ; voix hors champ possible : bouche serrée sur les vignettes 4.8, 5.4, 5.9 s.",
+    "citation": "Léo, je suis...",
+    "source": "transcription",
+    "fonction": "aveu",
+    "effet": "Ouvre une seconde piste (un personnage Léo, une déclaration personnelle) sans la refermer.",
+    "mecanisme": "Construction « Prénom, je suis... » qui annonce une identité ou un aveu ; pause d'environ 1 s entre « Léo, » (4.76) et « je » (5.72) ; la vidéo finit 0.06 s après la fin de phrase transcrite (5.98).",
+    "confiance": "basse"
+   }
+  ],
+  "langage": {
+   "registre": "familier",
+   "tics": [],
+   "repetitions": {
+    "texte": "« on » répété (« On va », « on monte ») : parole au nom de l'équipe.",
+    "nature": "observation"
+   },
+   "punchlines": [
+    "On va les détruire."
+   ],
+   "adresses_spectateur": []
+  },
+  "structure": {
+   "etapes": [
+    {
+     "etape": "situation_initiale",
+     "debut": 0.0,
+     "fin": 1.8,
+     "resume": "Joueur renard en finale, menace contre l'adversaire."
+    },
+    {
+     "etape": "declencheur",
+     "debut": 1.8,
+     "fin": 3.8,
+     "resume": "Objectif du soir dit : monter en national."
+    },
+    {
+     "etape": "remplissage",
+     "debut": 3.8,
+     "fin": 4.69,
+     "resume": "Plan muet de poing serré, pas d'information nouvelle."
+    },
+    {
+     "etape": "cliffhanger",
+     "debut": 4.69,
+     "fin": 6.04,
+     "resume": "« Léo, je suis... » : phrase inachevée à la coupure."
+    }
+   ],
+   "type": "aucune_claire",
+   "sequences_sans_progression": [
+    [
+     3.8,
+     4.69
+    ]
+   ],
+   "commentaire": "En 6 s, pas de conflit joué ni de retournement : une mise en place (personnage, enjeu) puis une phrase interrompue. La forme ressemble à un teaser ou à une ouverture d'épisode (hypothèse non vérifiable avec le paquet)."
+  },
+  "emotions": [
+   {
+    "t": 0.0,
+    "exprimee": "fierte",
+    "par": "P1",
+    "visee": "curiosite",
+    "indice": "Sourire en coin, sourcils froncés, pied sur le ballon (h00.0s.jpg)."
+   },
+   {
+    "t": 1.0,
+    "exprimee": "colere",
+    "par": "P1",
+    "visee": "suspense",
+    "indice": "Dents découvertes, sourcils bas, sueur (h01.0s.jpg, h01.5s.jpg)."
+   },
+   {
+    "t": 2.5,
+    "exprimee": "surprise",
+    "par": "P1",
+    "visee": "suspense",
+    "indice": "Yeux écarquillés, bouche grande ouverte (h02.5s.jpg) ; peut être seulement une articulation de mot."
+   },
+   {
+    "t": 3.2,
+    "exprimee": "colere",
+    "par": "P1",
+    "visee": "suspense",
+    "indice": "Gros plan, crocs serrés, poing fermé (vignettes 3.2, 3.9, 4.5 s)."
+   },
+   {
+    "t": 5.9,
+    "exprimee": "colere",
+    "par": "P1",
+    "visee": "curiosite",
+    "indice": "Dents serrées, un œil plissé, regard latéral (vignette 5.9 s) pendant la phrase inachevée."
+   }
+  ],
+  "visuel": {
+   "style": "Animation 3D cartoon stylisée type film d'animation : animal anthropomorphe, grands yeux, fourrure détaillée, couleurs saturées (vert, orange, rose du coucher de soleil).",
+   "cadrages_dominants": [
+    "plan_rapproche",
+    "gros_plan"
+   ],
+   "angles": [
+    "trois_quarts",
+    "contre_plongee"
+   ],
+   "mouvements": [
+    "zoom_avant"
+   ],
+   "composition": "Personnage unique occupant la majeure partie du cadre vertical ; ballon et crampon en bas à droite au plan 1 ; banderole, écran géant et fumigène en haut/à droite ; resserrement progressif d'un plan à l'autre (plan 1 → plan 3) qui retire le décor du cadre.",
+   "expressions": "Exagérées : sourcils épais très bas, crocs visibles, yeux écarquillés à 2.5 s, gouttes de sueur sur le front.",
+   "lumiere": "Coucher de soleil rose-orangé, projecteurs de stade allumés, contre-jour chaud sur la fourrure.",
+   "transitions": [
+    "cut"
+   ],
+   "textes_ecran": [
+    "Banderole dans le décor : « FINALE RÉGIONALE U19 · ACCESSION NATIONALE » (0.0-1.5 s entière, partiellement visible ensuite)",
+    "Numéro 11 sur maillot et short",
+    "Aucun sous-titre incrusté visible sur les images fournies"
+   ],
+   "lisibilite": {
+    "texte": "Banderole lisible sur les premières images en format téléphone ; elle sort progressivement du cadre avec le rapprochement. Un seul personnage, aucune confusion de lecture.",
+    "nature": "interpretation"
+   }
+  },
+  "rythme": {
+   "plans_par_minute": 29.8,
+   "debit_parole": "2.15 mots par seconde (13 mots en 6.04 s), parole dès 0.0 s.",
+   "silences": "Aucun silence détecté par l'analyse audio ; aucun mot transcrit entre 0.56-1.96 s (environ, après « détruire. »), 3.4-4.76 s et 4.76-5.72 s : contenu sonore de ces intervalles inconnu.",
+   "accelerations": [],
+   "ralentissements": [
+    {
+     "t": [
+      3.8,
+      4.69
+     ],
+     "texte": "Plan sans parole transcrite ni action nouvelle visible."
+    },
+    {
+     "t": [
+      4.76,
+      5.72
+     ],
+     "texte": "Pause de près d'une seconde entre « Léo, » et « je »."
+    }
+   ],
+   "zones_de_risque": [
+    {
+     "t": [
+      3.8,
+      4.69
+     ],
+     "raison": "Aucune information nouvelle (même pose, même expression que 3.2 s) ; risque réduit par la durée inférieure à 1 s."
+    }
+   ],
+   "commentaire": "Trois plans en 6 s, chacun plus serré que le précédent ; la parole est concentrée dans les 3.8 premières secondes puis reprend en fin. Rétention réelle inconnue ; seule la rétention potentielle peut être discutée."
+  },
+  "fin": {
+   "t": 5.98,
+   "type": "coupure_brutale",
+   "description": "La dernière phrase transcrite « Léo, je suis... » se termine à 5.98 s et la vidéo s'arrête à 6.04 s sur un gros plan du renard dents serrées ; la phrase n'a pas de complément.",
+   "derniere_replique": "Léo, je suis...",
+   "boucle": {
+    "texte": "Possible : la fin coupée enchaîne sur « On va les détruire. » si la vidéo tourne en boucle, mais aucun raccord visuel ou verbal ne montre une boucle voulue (plan 3 bien plus serré que plan 1).",
+    "nature": "hypothese"
+   },
+   "engagement_potentiel": "La phrase inachevée et le prénom Léo jamais montré peuvent pousser à revoir la fin, à demander la suite ou à proposer en commentaire la fin de la phrase ; l'issue du match annoncé n'est pas montrée non plus."
+  },
+  "mecaniques": [
+   {
+    "id": "coupure_avant_payoff",
+    "variante": "vous_voulez_voir",
+    "t": [
+     4.76,
+     6.04
+    ],
+    "preuve": "« Léo, je suis... » prononcé dans les 1.3 dernières secondes, phrase sans complément, vidéo terminée 0.06 s après.",
+    "role": "principale",
+    "confiance": "moyenne",
+    "contre_exemple": "Le résultat du match (« on monte en national ») n'est pas non plus montré, mais la vidéo ne l'annonce pas comme imminent : aucun geste ou plan de match qui commence."
+   },
+   {
+    "id": "epreuve_verdict",
+    "variante": "concours",
+    "t": [
+     0.0,
+     3.8
+    ],
+    "preuve": "Banderole « FINALE RÉGIONALE U19 · ACCESSION NATIONALE » dès 0.0 s et « Ce soir, on monte en national. » à 1.96 s : question binaire (monter ou non) posée avec un critère observable ; verdict absent de la vidéo.",
+    "role": "secondaire",
+    "confiance": "moyenne",
+    "combinaison": [
+     "epreuve_verdict",
+     "coupure_avant_payoff"
+    ]
+   },
+   {
+    "id": "proposition:enjeu_en_banderole",
+    "description": "L'enjeu de l'histoire est écrit en toutes lettres dans le décor (banderole de stade) dès la première image, puis répété par le personnage.",
+    "declencheur": "Première image : banderole lisible en haut du cadre vertical.",
+    "deroulement": "Banderole lisible à 0.0 s → réplique qui reformule le même enjeu (1.96 s) → le cadrage se resserre et la banderole sort du cadre une fois l'enjeu acquis.",
+    "t": [
+     0.0,
+     3.8
+    ],
+    "preuve": "h00.0s.jpg : « FINALE RÉGIONALE U19 · ACCESSION NATIONALE » ; h01.5s.jpg : seul « ACCESSION NATIONALE » reste visible ; 3.08-3.4 s : « en national. ».",
+    "role": "secondaire",
+    "confiance": "haute"
+   }
+  ]
+ }
+}

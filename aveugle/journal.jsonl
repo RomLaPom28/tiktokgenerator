@@ -1,0 +1,79 @@
+{"t": "2026-12-06T23:16:16+01:00", "evenement": "statut", "code": "V01", "statut": "selectionnee"}
+{"t": "2026-12-06T23:16:29+01:00", "evenement": "statut", "code": "V01", "statut": "pret", "vignettes": 9, "duree_s": 6.0}
+{"t": "2026-12-06T23:16:38+01:00", "evenement": "statut", "code": "V01", "statut": "en_analyse"}
+{"t": "2026-12-06T23:16:45+01:00", "evenement": "refus_garde", "outil": "Read", "entree": {"file_path": "C:\\Users\\Romain\\Desktop\\tiktokgenerator\\analyses\\7630867229751381270\\meta.json"}, "agent": "general-purpose"}
+{"t": "2026-12-06T23:18:47+01:00", "evenement": "statut", "code": "V01", "statut": "analysee"}
+{"t": "2026-12-06T23:18:50+01:00", "evenement": "cout", "code": "V01", "tokens": 92385, "modele": "claude-opus-5-5"}
+{"t": "2026-12-06T23:18:50+01:00", "evenement": "statut", "code": "V01", "statut": "controle_echec", "erreurs": 3, "avertissements": 0}
+{"t": "2026-12-06T23:19:07+01:00", "evenement": "statut", "code": "V01", "statut": "en_analyse"}
+{"t": "2026-12-06T23:19:33+01:00", "evenement": "statut", "code": "V01", "statut": "analysee"}
+{"t": "2026-12-06T23:19:36+01:00", "evenement": "cout", "code": "V01", "tokens": 3539, "modele": "claude-opus-5-5"}
+{"t": "2026-12-06T23:19:36+01:00", "evenement": "statut", "code": "V01", "statut": "analysee", "erreurs": 0, "avertissements": 0}
+{"t": "2026-12-06T23:19:37+01:00", "evenement": "statut", "code": "V01", "statut": "analysee", "erreurs": 0, "avertissements": 0}
+{"t": "2026-12-06T23:19:37+01:00", "evenement": "statut", "code": "V01", "statut": "importee", "fichier": "aveugle/locales/local-01/grille/3.0.0__claude-opus-5-5__2026-12-06.json"}
+{"t": "2026-12-06T23:19:55+01:00", "evenement": "selection", "nom": "pilote", "videos": 0}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V02", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V03", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V04", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V05", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V06", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V07", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V08", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V09", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V10", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V11", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V12", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V13", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V14", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V15", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V16", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V17", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V18", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V19", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V20", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V21", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V22", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V23", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V24", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "statut", "code": "V25", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:02+01:00", "evenement": "selection", "nom": "pilote", "videos": 24}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V02", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V03", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V04", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V05", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V06", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V07", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V08", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V09", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V10", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V11", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V12", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V13", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V14", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V15", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V16", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V17", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V18", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V19", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V20", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V21", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V22", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V23", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V24", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V25", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V26", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V27", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "statut", "code": "V28", "statut": "selectionnee"}
+{"t": "2026-12-06T23:20:17+01:00", "evenement": "selection", "nom": "pilote", "videos": 27}
+{"t": "2026-12-06T23:26:45+01:00", "evenement": "statut", "code": "V29", "statut": "selectionnee"}
+{"t": "2026-12-06T23:26:46+01:00", "evenement": "statut", "code": "V30", "statut": "selectionnee"}
+{"t": "2026-12-06T23:27:23+01:00", "evenement": "statut", "code": "V29", "statut": "pret", "vignettes": 85, "duree_s": 70.4}
+{"t": "2026-12-06T23:28:16+01:00", "evenement": "statut", "code": "V30", "statut": "pret", "vignettes": 94, "duree_s": 70.4}
+{"t": "2026-12-06T23:28:58+01:00", "evenement": "statut", "code": "V29", "statut": "en_analyse"}
+{"t": "2026-12-06T23:28:58+01:00", "evenement": "statut", "code": "V30", "statut": "en_analyse"}
+{"t": "2026-12-06T23:35:04+01:00", "evenement": "statut", "code": "V29", "statut": "analysee"}
+{"t": "2026-12-06T23:35:04+01:00", "evenement": "statut", "code": "V30", "statut": "analysee"}
+{"t": "2026-12-06T23:35:10+01:00", "evenement": "statut", "code": "V29", "statut": "analysee", "erreurs": 0, "avertissements": 3}
+{"t": "2026-12-06T23:35:10+01:00", "evenement": "statut", "code": "V30", "statut": "analysee", "erreurs": 0, "avertissements": 6}
+{"t": "2026-12-06T23:36:47+01:00", "evenement": "cout", "code": "V29", "tokens": 1248986, "modele": "claude-opus-5-5 v1 (cw 163807 cr 1037057 out 48119)"}
+{"t": "2026-12-06T23:36:47+01:00", "evenement": "cout", "code": "V30", "tokens": 200601, "modele": "claude-opus-5-5 v2 (cw 83383 cr 93922 out 23286)"}

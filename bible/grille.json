@@ -1,0 +1,131 @@
+{
+  "version": "3.0.0",
+  "date": "2026-12-06",
+  "role": "Grille d'analyse éditoriale À L'AVEUGLE (phase A). L'analyste ne reçoit que la vidéo (images, transcription, plans) : aucune statistique, aucun classement, aucun nom de compte. Le rapprochement avec les performances (phase B) se fait plus tard, hors de l'analyse.",
+  "principes": [
+    "Décrire ce qui se voit et s'entend avant d'interpréter. Chaque affirmation porte une nature : observation, interpretation ou hypothese.",
+    "Ne jamais inventer : une réplique non audible ou une image absente se signale dans `limites`, elle ne se devine pas.",
+    "Citer les répliques mot pour mot depuis la transcription fournie (corrigée seulement si l'image ou le contexte le prouvent, et alors `source` = corrigee).",
+    "Ne pas confondre l'apparence d'un personnage (fruit, animal, costume) et son rôle narratif.",
+    "Ne pas forcer une structure : si la vidéo n'a pas de retournement, l'écrire.",
+    "Distinguer émotion exprimée (visible à l'écran), émotion visée (ce que la vidéo cherche à provoquer chez le spectateur) et émotion mesurée (toujours inconnue ici).",
+    "Le potentiel de rétention ou d'engagement est une interprétation, jamais une mesure.",
+    "Une mécanique n'est citée que si un passage précis (timecode + preuve observable) la montre."
+  ],
+  "natures": ["observation", "interpretation", "hypothese"],
+  "confiance": ["haute", "moyenne", "basse"],
+  "seuils": {
+    "couverture_min": 0.9,
+    "trou_max_s": 1.5,
+    "similarite_citation_min": 0.6,
+    "mot_incertain": 0.5,
+    "longueur_min_justification": 25
+  },
+  "formulations_vagues": [
+    "captive", "captiver", "capte l'attention", "accrocheur", "accrocheuse", "efficace", "intéressant", "intéressante",
+    "engageant", "engageante", "dynamique", "percutant", "percutante", "marche bien", "fonctionne bien", "fait le buzz",
+    "viral", "virale", "rend curieux", "crée de l'émotion", "attire l'œil", "donne envie", "bien fait", "réussi",
+    "impactant", "impactante", "puissant", "puissante", "fort", "forte"
+  ],
+  "vocabulaires": {
+    "hook_types": ["provocation", "insulte", "injustice", "revelation", "situation_absurde", "danger", "mystere", "question",
+                   "conflit_immediat", "humiliation", "promesse_recompense", "contradiction", "surprise_visuelle", "autre"],
+    "attention_etat": ["cree", "maintenu", "renforce", "relance", "affaibli", "abandonne"],
+    "roles": ["protagoniste", "antagoniste", "victime", "allie", "mentor", "juge", "temoin", "foule", "rival", "traitre",
+              "objet_du_desir", "obstacle", "narrateur", "figurant", "autre"],
+    "relations": ["famille", "couple", "amitie", "rivalite", "hierarchie", "domination", "dette", "alliance", "trahison",
+                  "inconnus", "autre"],
+    "fonctions_replique": ["accroche", "provocation", "insulte", "revelation", "mensonge", "aveu", "menace", "defi", "question",
+                           "reponse", "exposition", "justification", "supplication", "ordre", "refus", "humiliation", "riposte",
+                           "chute", "callback", "reaction", "appel_au_spectateur", "transition", "autre"],
+    "registre": ["familier", "courant", "soutenu", "argot", "enfantin", "theatral", "mixte"],
+    "etapes": ["situation_initiale", "declencheur", "conflit", "escalade", "revelation", "retournement", "climax", "chute",
+               "resolution", "cliffhanger", "coda", "remplissage"],
+    "structures": ["lineaire", "flash_forward", "enquete", "epreuve_verdict", "escalade", "double_retournement",
+                   "boucle", "sketch_a_chute", "episode_de_serie", "compilation", "autre", "aucune_claire"],
+    "emotions": ["joie", "fierte", "amour", "tendresse", "surprise", "choc", "peur", "angoisse", "colere", "indignation",
+                 "degout", "tristesse", "honte", "humiliation", "jalousie", "mepris", "soulagement", "satisfaction_revanche",
+                 "amusement", "malaise", "suspense", "curiosite", "neutre", "autre"],
+    "cadrages": ["tres_gros_plan", "gros_plan", "plan_rapproche", "plan_americain", "plan_moyen", "plan_large",
+                 "plan_ensemble", "insert", "autre"],
+    "angles": ["face", "profil", "trois_quarts", "plongee", "contre_plongee", "vue_subjective", "dos", "zenithal", "autre"],
+    "mouvements": ["fixe", "zoom_avant", "zoom_arriere", "travelling", "panoramique", "camera_portee", "orbite", "autre"],
+    "transitions": ["cut", "fondu", "raccord_mouvement", "flash", "ecran_noir", "texte", "autre"],
+    "fins": ["chute_comique", "revelation", "cliffhanger", "resolution", "morale", "question_ouverte", "appel_suite",
+             "boucle_vers_debut", "coupure_brutale", "aucune_fin_claire", "autre"],
+    "sources_dialogue": ["transcription", "corrigee", "sous_titre_incruste", "inaudible"]
+  },
+  "dimensions": {
+    "A_hook": {
+      "champ": "hook",
+      "fenetre_s": [0, 3],
+      "obligatoires": ["premiere_image", "premier_son", "premiere_phrase", "premiere_action", "conflit_visible",
+                       "info_intrigante", "promesse", "emotion", "comprehension_immediate", "raison_de_rester",
+                       "types", "execution"],
+      "aide": "Décrire précisément les 3 premières secondes. `types` : un ou plusieurs de vocabulaires.hook_types. `execution` : comment c'est fait (ordre image/son/phrase, cadrage, timing), pas un jugement."
+    },
+    "B_attention": {
+      "champ": "attention",
+      "liste": true,
+      "obligatoires": ["t", "declencheur", "sait", "ignore", "envie", "etat"],
+      "aide": "Chaque moment où l'attention du spectateur est créée, relancée ou risque de tomber. `sait` / `ignore` : ce que le spectateur sait ou ignore à cet instant. `etat` : vocabulaires.attention_etat."
+    },
+    "C_personnages": {
+      "champ": "personnages",
+      "liste": true,
+      "obligatoires": ["ref", "apparence", "role", "pouvoir", "objectif", "premiere_apparition"],
+      "aide": "`ref` : identifiant court (P1, P2…) ou prénom s'il est dit à l'écran. Un personnage seulement cité ou hors champ (« les » adversaires, une voix) se déclare aussi, avec `apparence` = « non montré ». `role` : vocabulaires.roles. `pouvoir` : dominant / domine / egal / change (préciser quand). Les relations vont dans `relations` (a, b, type, evolution, t)."
+    },
+    "D_dialogues": {
+      "champ": "dialogues",
+      "liste": true,
+      "prioritaire": true,
+      "obligatoires": ["t", "locuteur", "citation", "source", "fonction", "effet", "mecanisme"],
+      "aide": "`locuteur` = une ref déclarée (ou inconnu / hors_champ / voix_off), jamais une phrase : le doute va dans `confiance` et `note`. Une entrée par réplique importante (toutes si la vidéo en a moins de 15). `citation` exacte ; `source` : vocabulaires.sources_dialogue ; `fonction` : vocabulaires.fonctions_replique ; `effet` : ce que la réplique change pour le spectateur ; `mecanisme` : pourquoi elle produit cet effet (construction, place, contraste). Traits de langage globaux dans `langage` (registre, tics, repetitions, punchlines, adresses_spectateur)."
+    },
+    "E_structure": {
+      "champ": "structure",
+      "obligatoires": ["etapes", "type", "sequences_sans_progression", "commentaire"],
+      "aide": "`etapes` : liste {etape, debut, fin, resume} avec vocabulaires.etapes. `type` : vocabulaires.structures ; `aucune_claire` est une réponse valable."
+    },
+    "F_emotions": {
+      "champ": "emotions",
+      "liste": true,
+      "obligatoires": ["t", "exprimee", "par", "visee", "indice"],
+      "aide": "Chronologie. `exprimee` : émotion visible du personnage `par` ; `visee` : émotion que la vidéo cherche chez le spectateur ; `indice` : ce qui le montre. L'émotion mesurée n'existe pas dans cette phase."
+    },
+    "G_visuel": {
+      "champ": "visuel",
+      "obligatoires": ["style", "cadrages_dominants", "angles", "mouvements", "composition", "expressions", "lumiere",
+                       "transitions", "textes_ecran", "lisibilite"],
+      "aide": "Décrire ; toute lecture symbolique (couleur = danger…) est une interpretation."
+    },
+    "H_rythme": {
+      "champ": "rythme",
+      "obligatoires": ["plans_par_minute", "debit_parole", "silences", "accelerations", "ralentissements", "zones_de_risque", "commentaire"],
+      "aide": "`zones_de_risque` : passages où le spectateur pourrait décrocher, avec raison observable. Rétention réelle inconnue : parler de rétention potentielle."
+    },
+    "I_fin": {
+      "champ": "fin",
+      "obligatoires": ["t", "type", "description", "derniere_replique", "boucle", "engagement_potentiel"],
+      "aide": "`type` : vocabulaires.fins. `engagement_potentiel` : ce qui pourrait pousser à commenter, partager, revoir ou suivre (interpretation, jamais une mesure)."
+    }
+  },
+  "sequence": {
+    "obligatoires": ["debut", "fin", "description", "visibles", "locuteur", "dialogue", "emotion_visible", "emotion_visee",
+                     "cadrage", "action", "fonction", "mecanisme", "effet_retention", "confiance"],
+    "aide": "Découpage temporel continu de 0 à la durée totale (les plans fournis servent de base, une séquence peut regrouper plusieurs plans). `dialogue` : indices des répliques de la séquence dans `dialogues` (ex. [0, 1]) ou [] si aucune parole ; `visibles` : refs des personnages à l'écran."
+  },
+  "mecanique_citee": {
+    "obligatoires": ["id", "t", "preuve", "role", "confiance"],
+    "aide": "`id` : un id de la bibliothèque fournie, ou `proposition:<nom_court>` pour une mécanique absente (alors `description`, `declencheur`, `deroulement` obligatoires). `role` : principale / secondaire. `contre_exemple` : un passage où la mécanique aurait pu jouer et ne joue pas (facultatif). `combinaison` : ids des mécaniques avec lesquelles elle forme un enchaînement ordonné (facultatif)."
+  },
+  "format_sortie": {
+    "fichier": "sortie/analyse.json",
+    "racine": ["grille", "code", "analyste", "limites", "sources_lues", "resume", "sequences", "personnages", "relations",
+               "hook", "attention", "dialogues", "langage", "structure", "emotions", "visuel", "rythme", "fin", "mecaniques"],
+    "affirmation": "Un champ texte peut s'écrire {\"texte\": \"...\", \"nature\": \"observation|interpretation|hypothese\"}. Chaîne simple : nature par défaut du champ (champs_interpretatifs = interpretation, les autres = observation). Écrire la nature explicitement pour une hypothèse."
+  },
+  "champs_interpretatifs": ["effet", "mecanisme", "effet_retention", "emotion_visee", "visee", "raison_de_rester", "promesse",
+                            "envie", "engagement_potentiel", "zones_de_risque", "fonction", "commentaire", "execution"]
+}
