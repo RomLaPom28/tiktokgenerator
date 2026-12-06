@@ -21,7 +21,7 @@
     {
       "n": 4,
       "format": "course contre la montre",
-      "pitch": "Deuxième sélection, chacun pour soi : seul contre un gardien robot, 100 buts en 90 minutes, difficulté qui monte à 30 puis 60 buts. Léo bloque à 99 alors que le chrono s'emballe."
+      "pitch": "Victor, jaloux, truque le robot de Léo au niveau 10. Deuxième sélection : 100 buts en 90 minutes, les 150 plus lents éliminés. Rayan, le n°1 : « Ici, y a personne à qui faire la passe. » Léo comprend que le robot suit ses yeux, marque le 100e à 2 secondes de la fin et passe 2e. Victor finit 151e… mais Bertrand le garde : « Justement. »"
     },
     {
       "n": 5,
@@ -63,7 +63,7 @@
     {
       "id": "rang",
       "statut": "ouvert",
-      "texte": "Léo est classé dernier du Bunker, rang 300"
+      "texte": "Léo, parti dernier (rang 300), est passé 2e après l'épreuve du robot, juste derrière Rayan"
     },
     {
       "id": "arthur",
@@ -94,6 +94,11 @@
       "id": "romain_victor",
       "statut": "ouvert",
       "texte": "Romain, réveillé par Léo, veut jouer avec lui ; Victor a peur de le perdre"
+    },
+    {
+      "id": "victor_triche",
+      "statut": "ouvert",
+      "texte": "Victor a truqué le robot de Léo et fini 151e, mais Bertrand le garde parce qu'il a triché"
     }
   ]
 }

@@ -48,6 +48,18 @@
       "nom": "Arène centrale du Bunker",
       "desc": "immense arène souterraine circulaire, pelouse verte éclatante sous une lumière blanche, gradins de béton noir en cercle pleins de jeunes attaquants animaux en combinaisons noires avec rang LED orange sur la poitrine, énorme cube d'écrans orange suspendu au-dessus du rond central, tribune vitrée en hauteur, buts aux filets orange",
       "son": "foule énorme qui gronde en écho, sifflets, tambours"
+    },
+    {
+      "id": "salle_tir",
+      "nom": "Salle de tir du Bunker",
+      "desc": "immense salle souterraine en béton noir aux néons orange, longue rangée de cages de tir vitrées côte à côte, dans chaque cage un petit but aux filets noirs et un gardien robot humanoïde en métal blanc et orange avec une visière LED à la place du visage, au-dessus de chaque cage un compteur orange « BUTS /100 » avec le prénom du joueur, un chrono géant orange au fond, en hauteur une cabine de contrôle vitrée",
+      "son": "tirs qui claquent en écho, bips des compteurs, moteurs des robots, chrono qui tique"
+    },
+    {
+      "id": "cabine_controle",
+      "nom": "Cabine de contrôle de la salle de tir",
+      "desc": "cabine de contrôle vitrée en hauteur, console noire couverte de molettes orange numérotées de 1 à 10, petits écrans de compteurs orange, grande vitre inclinée qui donne sur la rangée de cages de tir en contrebas, fauteuil en cuir noir",
+      "son": "bips de console, ventilation, tirs étouffés derrière la vitre"
     }
   ]
 }

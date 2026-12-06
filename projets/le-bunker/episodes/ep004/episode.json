@@ -1,0 +1,914 @@
+{
+  "numero": 4,
+  "titre": "Le robot truqué",
+  "format": "course contre la montre",
+  "accroche_type": "aveu",
+  "cliff_type": "twist final",
+  "centre": "victor",
+  "texte_accroche": "Il a truqué son robot.",
+  "question_milieu": {
+    "plan": 6,
+    "texte": "Il peut encore en mettre 91, à ton avis ? 🤔"
+  },
+  "vote_question": "Bertrand a-t-il raison de garder Victor ?",
+  "fils_avances": [
+    "passe",
+    "rang",
+    "romain_victor"
+  ],
+  "revele": [],
+  "reprend": "Suite directe de l'épisode 3 (Romain veut Léo avec lui, Victor blêmit). Plan 1 = Victor, jaloux, truque le robot de Léo en le disant à voix haute : le spectateur sait, Léo non. Plan 2 donne la règle et l'enjeu (300 attaquants, 1 seule place) pour les nouveaux.",
+  "moteur": {
+    "desir": "marquer 100 buts en 90 minutes pour ne pas faire partie des 150 éliminés",
+    "injustice": "Victor règle en cachette le robot de Léo au niveau 10 (les autres au niveau 1), puis Rayan et Damien l'humilient pour son score",
+    "antagoniste": "Victor, fils de milliardaire jaloux qui triche ; Rayan, n°1 glacial ; au-dessus, Bertrand",
+    "enjeu_chiffre": "100 buts, 90 minutes, 150 éliminés ; Léo 0, puis 3, puis 9 buts ; niveau 10 contre niveau 1 ; 99 buts à 3 secondes",
+    "force_cachee": "Léo lit le jeu : il voit que le robot suit les yeux du tireur, regarde d'un côté et tire de l'autre",
+    "payoff": "100e but à 00:02, puis Léo renvoie à Rayan sa phrase ; Victor, qui a passé le match à tricher, finit 151e",
+    "callback": "Ici, y a personne à qui faire la passe.",
+    "kicker": "Léo passe de 300e à 2e ; Victor est éliminé, mais Bertrand le garde : « Justement. »"
+  },
+  "hooks_alternatifs": [
+    "Il a truqué son robot. Et le renard le sait pas.",
+    "Quatre-vingt-dix-neuf buts. Trois secondes. Tire !",
+    "Quarante et une minutes. Toi, t'en as trois."
+  ],
+  "recettes_utilisees": [
+    "Moteur d'histoire : ironie dramatique (le spectateur voit la triche, pas Léo)",
+    "Sous-estimé à force cachée",
+    "Gros chiffre lisible à l'écran (compteurs, chrono, niveau 10)",
+    "Témoin choqué après chaque réplique-choc",
+    "Moteur d'histoire : payoff par la phrase du méchant (callback)"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "role": "accroche",
+      "duree": 6,
+      "lieu": "cabine_controle",
+      "lumiere": "tele",
+      "cadrage": "PR",
+      "angle": "face",
+      "camera": "crash_zoom",
+      "comprendre": "Victor, jaloux que Romain veuille jouer avec Léo, règle en cachette le robot de Léo au niveau maximum pour le faire éliminer.",
+      "persos": [
+        {
+          "id": "victor",
+          "place": "gauche",
+          "jeu": "penché sur la console, une patte sur une molette orange, sourire de fils riche, regard mauvais"
+        },
+        {
+          "id": "leo",
+          "place": "fond",
+          "jeu": "tout petit en contrebas derrière la vitre, dans sa cage de tir, ballon au pied, ne se doute de rien"
+        }
+      ],
+      "detail_image": "la grande vitre de la cabine donne sur la rangée de cages de tir vitrées et leurs robots gardiens blancs et orange",
+      "texte_decor": "sur l'écran de la console, en lettres orange : « CAGE 300 · LÉO · NIVEAU 10 · MAX »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lévrier tourne la molette orange à fond",
+          "son": "clics de molette secs"
+        },
+        {
+          "t": "3-6",
+          "action": "il lève les yeux vers la caméra avec un sourire en coin",
+          "son": "bip aigu de la console"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "victor",
+          "fonction": "aveu",
+          "emotion": "snob, mauvais, à mi-voix",
+          "texte": "Tu veux me prendre Romain ? Niveau maximum."
+        },
+        {
+          "t": "2.9-5.6",
+          "parle": "victor",
+          "fonction": "menace",
+          "emotion": "sourire glacial",
+          "texte": "Tu toucheras plus un ballon, le passeur."
+        }
+      ],
+      "texte_ecran": "IL A TRUQUÉ SON ROBOT"
+    },
+    {
+      "n": 2,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "plongee",
+      "camera": "fixe",
+      "comprendre": "La règle : 300 attaquants, chacun seul face à un robot, 100 buts en 90 minutes, la moitié la plus lente est éliminée.",
+      "persos": [
+        {
+          "id": "bertrand",
+          "place": "ecran",
+          "jeu": "en gros plan sur l'écran géant suspendu au-dessus des cages, bol de nouilles fumant à la main, regard vide derrière ses lunettes rondes"
+        },
+        {
+          "id": "jules",
+          "place": "gauche",
+          "jeu": "accroché la tête en bas au toit de sa cage vitrée, queue en point d'interrogation"
+        }
+      ],
+      "detail_image": "en dessous, la rangée de cages vitrées pleines de jeunes attaquants animaux en combinaisons noires qui lèvent la tête",
+      "texte_decor": "sous l'écran géant, en lettres orange : « 100 BUTS · 90 MIN · LES 150 PLUS LENTS ÉLIMINÉS »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le corbeau remonte ses lunettes d'une plume",
+          "son": "écho métallique"
+        },
+        {
+          "t": "3-6",
+          "action": "il aspire une nouille sans quitter la caméra des yeux",
+          "son": "aspiration de nouille amplifiée"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "parle": "bertrand",
+          "fonction": "revelation",
+          "emotion": "monocorde, glacial",
+          "texte": "Chacun seul contre son robot. Cent buts."
+        },
+        {
+          "t": "2.4-4.6",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "murmure lent",
+          "texte": "La moitié la plus lente… rentre chez elle."
+        },
+        {
+          "t": "4.8-5.8",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu, paniqué",
+          "texte": "La moitié ?!"
+        }
+      ],
+      "texte_ecran": "300 ATTAQUANTS · 1 SEULE PLACE EN ÉQUIPE DE FRANCE"
+    },
+    {
+      "n": 3,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PA",
+      "angle": "profil",
+      "camera": "secousse",
+      "comprendre": "Léo n'arrive pas à marquer un seul but alors que Jules, dans la cage d'à côté, en a déjà douze.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "dans sa cage de tir, ballon au pied face au robot gardien, oreilles plaquées"
+        },
+        {
+          "id": "jules",
+          "place": "droite",
+          "jeu": "dans la cage voisine, collé à la vitre qui les sépare, grand sourire plein de dents"
+        }
+      ],
+      "detail_image": "devant le renard, le petit but aux filets noirs et le robot gardien blanc et orange, visière LED rouge",
+      "texte_decor": "au-dessus de la cage du renard : « LÉO 0/100 » ; au-dessus de celle du singe : « JULES 12/100 » ; chrono géant « 80:00 »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard tire, le robot attrape le ballon d'une seule main",
+          "son": "tir sec puis claquement métallique"
+        },
+        {
+          "t": "3-6",
+          "action": "le renard se prend la tête entre les pattes",
+          "son": "bip moqueur du compteur"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.9",
+          "parle": "jules",
+          "fonction": "attaque",
+          "emotion": "fier, aigu",
+          "texte": "Douze ! Et toi, Léo ?"
+        },
+        {
+          "t": "3.4-4.9",
+          "parle": "leo",
+          "fonction": "aveu",
+          "emotion": "sonné",
+          "texte": "Zéro. Il arrête tout."
+        },
+        {
+          "t": "5.0-5.8",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "part dans les aigus",
+          "texte": "Zéro ?!"
+        }
+      ],
+      "texte_ecran": "10e MINUTE · LÉO : 0 BUT"
+    },
+    {
+      "n": 4,
+      "role": "developpement",
+      "duree": 10,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PT",
+      "angle": "contre_plongee",
+      "camera": "travelling_lateral",
+      "comprendre": "Rayan, le n°1 du Bunker, a déjà fini ses 100 buts ; il humilie Léo et le traite de passeur.",
+      "persos": [
+        {
+          "id": "rayan",
+          "place": "gauche",
+          "jeu": "debout devant la vitre de la cage du renard, serviette sur l'épaule, expression glaciale, ne cligne pas des yeux"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "derrière la vitre de sa cage, essoufflé, mâchoire serrée"
+        }
+      ],
+      "detail_image": "derrière le loup, sa propre cage vitrée vide, robot gardien couché par terre",
+      "texte_decor": "au-dessus de la cage derrière le loup : « RAYAN 100/100 · 41:12 · QUALIFIÉ » ; au-dessus du renard : « LÉO 3/100 »",
+      "fin": {
+        "persos": [
+          {
+            "id": "rayan",
+            "place": "gauche",
+            "jeu": "de dos, s'éloigne le long des cages"
+          },
+          {
+            "id": "leo",
+            "place": "droite",
+            "jeu": "seul derrière la vitre, oreilles plaquées, regard baissé"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le loup s'arrête devant la vitre et fixe le renard",
+          "son": "bips des compteurs"
+        },
+        {
+          "t": "3-6",
+          "action": "il écarte lentement sa frange d'une patte",
+          "son": "silence tendu"
+        },
+        {
+          "t": "6-10",
+          "action": "il tourne le dos et s'éloigne",
+          "son": "pas qui résonnent"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.8",
+          "parle": "rayan",
+          "fonction": "attaque",
+          "emotion": "bas, froid",
+          "texte": "Quarante et une minutes. Toi, t'en as trois."
+        },
+        {
+          "t": "3.0-4.6",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "rageur",
+          "texte": "Mon robot arrête tout !"
+        },
+        {
+          "t": "4.8-6.5",
+          "parle": "rayan",
+          "fonction": "attaque",
+          "emotion": "glacial",
+          "texte": "Les excuses, c'est pour les passeurs."
+        },
+        {
+          "t": "6.8-9.6",
+          "parle": "rayan",
+          "fonction": "attaque",
+          "emotion": "dos tourné, sans hausser la voix",
+          "texte": "Ici, y a personne à qui faire la passe."
+        }
+      ],
+      "texte_ecran": "RAYAN · N°1 · LE LOUP"
+    },
+    {
+      "n": 5,
+      "role": "retournement",
+      "duree": 6,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "contre_plongee",
+      "camera": "travelling_avant",
+      "comprendre": "Léo découvre que son robot est réglé au niveau 10 alors que les autres sont au niveau 1, et voit Victor qui le nargue depuis la cabine.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "le nez levé vers le petit écran de sa cage, yeux exorbités"
+        },
+        {
+          "id": "victor",
+          "place": "droite",
+          "jeu": "en hauteur derrière la vitre de la cabine de contrôle, petit signe de la main, sourire supérieur"
+        }
+      ],
+      "detail_image": "entre eux, la paroi de béton noir et l'escalier métallique qui monte à la cabine",
+      "texte_decor": "sur le petit écran de la cage du renard : « NIVEAU 10 » ; sur celui de la cage voisine : « NIVEAU 1 »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard pointe l'écran « NIVEAU 10 » du doigt",
+          "son": "bip d'alarme"
+        },
+        {
+          "t": "3-6",
+          "action": "le lévrier lui fait un petit signe de la main",
+          "son": "rires étouffés"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "leo",
+          "fonction": "revelation",
+          "emotion": "choqué puis furieux",
+          "texte": "Niveau dix ?! Les autres sont à un !"
+        },
+        {
+          "t": "2.8-4.4",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "faussement désolé",
+          "texte": "Problème technique, le passeur ?"
+        },
+        {
+          "t": "4.6-5.9",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "glacial",
+          "texte": "Le problème, c'est toi."
+        }
+      ],
+      "texte_ecran": "NIVEAU 10 CONTRE NIVEAU 1"
+    },
+    {
+      "n": 6,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PA",
+      "angle": "face",
+      "camera": "epaule",
+      "comprendre": "Au bout d'une heure, Léo n'a que 9 buts sur 100 ; Victor le nargue au haut-parleur et Léo est au fond du trou.",
+      "persos": [
+        {
+          "id": "jules",
+          "place": "gauche",
+          "jeu": "dans la cage voisine, collé à la vitre, yeux exorbités, queue en point d'interrogation"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "à genoux dans sa cage, ballon devant lui, oreilles plaquées"
+        }
+      ],
+      "detail_image": "derrière le renard, le robot gardien immobile, visière LED rouge, et un haut-parleur noir fixé au plafond de la cage",
+      "texte_decor": "au-dessus du renard : « LÉO 9/100 » ; au-dessus du singe : « JULES 71/100 » ; chrono géant « 30:00 »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le singe lève les yeux vers le haut-parleur du plafond",
+          "son": "grésillement de haut-parleur"
+        },
+        {
+          "t": "3-6",
+          "action": "le renard fixe le robot sans bouger",
+          "son": "moteur du robot qui ronronne"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "snob, voix de haut-parleur",
+          "texte": "Neuf buts ! Fais tes valises, le passeur.",
+          "hors_champ": true
+        },
+        {
+          "t": "2.9-5.7",
+          "parle": "leo",
+          "fonction": "aveu",
+          "emotion": "à voix basse",
+          "texte": "Il plonge avant que je tire… à chaque fois."
+        }
+      ],
+      "texte_ecran": "60e MINUTE · 9 BUTS SUR 100"
+    },
+    {
+      "n": 7,
+      "role": "retournement",
+      "duree": 6,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "TGP",
+      "angle": "face",
+      "camera": "zoom_dramatique",
+      "comprendre": "Léo comprend le secret du robot : il ne regarde pas le ballon, il suit les yeux du tireur.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "centre",
+          "jeu": "les yeux qui se plissent, le regard qui passe de gauche à droite"
+        }
+      ],
+      "detail_image": "flou derrière lui, la visière LED rouge du robot gardien tournée vers ses yeux",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard regarde à gauche, puis à droite",
+          "son": "bip du robot à chaque regard"
+        },
+        {
+          "t": "3-6",
+          "action": "ses yeux deviennent orange vif",
+          "son": "note grave"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "leo",
+          "fonction": "revelation",
+          "emotion": "souffle coupé",
+          "texte": "Il regarde pas le ballon. Il regarde mes yeux."
+        },
+        {
+          "t": "2.9-3.9",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu",
+          "texte": "Et alors ?!",
+          "hors_champ": true
+        },
+        {
+          "t": "4.2-5.8",
+          "parle": "leo",
+          "fonction": "promesse",
+          "emotion": "glacial",
+          "texte": "Alors je vais lui mentir."
+        }
+      ],
+      "texte_ecran": "LE ROBOT SUIT SES YEUX"
+    },
+    {
+      "n": 8,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PA",
+      "angle": "profil",
+      "camera": "ralenti",
+      "comprendre": "Léo regarde à gauche, tire à droite : le robot plonge du mauvais côté, premier but facile.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "ballon au pied, la tête tournée ostensiblement vers le coin gauche du but"
+        }
+      ],
+      "detail_image": "face à lui, le petit but aux filets noirs et le robot gardien blanc et orange accroupi",
+      "texte_decor": "au-dessus de la cage : « LÉO 10/100 »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard fixe le coin gauche, le robot se penche à gauche",
+          "son": "moteur du robot"
+        },
+        {
+          "t": "3-6",
+          "action": "il tire à droite, le robot plonge à gauche, le filet tremble",
+          "son": "tir sec puis filet qui claque"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.9",
+          "parle": "leo",
+          "fonction": "promesse",
+          "emotion": "calme, tranchant",
+          "texte": "Je regarde à gauche…"
+        },
+        {
+          "t": "3.0-4.3",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid",
+          "texte": "Je tire à droite."
+        },
+        {
+          "t": "4.6-5.8",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "hurle de joie",
+          "texte": "QUOI ?!",
+          "hors_champ": true
+        }
+      ],
+      "texte_ecran": "10 BUTS"
+    },
+    {
+      "n": 9,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "cabine_controle",
+      "lumiere": "tele",
+      "cadrage": "PT",
+      "angle": "profil",
+      "camera": "panoramique",
+      "comprendre": "Léo enchaîne les buts ; Victor panique, Romain admire Léo, et Victor réalise qu'il n'a lui-même presque rien marqué.",
+      "persos": [
+        {
+          "id": "victor",
+          "place": "gauche",
+          "jeu": "tape sur la molette orange déjà au maximum, pelage en bataille"
+        },
+        {
+          "id": "romain",
+          "place": "droite",
+          "jeu": "allongé dans le fauteuil de cuir, console de jeu à la main, regarde par la vitre vers le bas"
+        }
+      ],
+      "detail_image": "derrière la vitre, en contrebas, la cage du renard et son compteur",
+      "texte_decor": "en contrebas, au-dessus de la cage du renard : « LÉO 64/100 » ; sur l'écran de la console : « VICTOR 31/100 »",
+      "fin": {
+        "persos": [
+          {
+            "id": "victor",
+            "place": "gauche",
+            "jeu": "figé, fixe l'écran de la console, bouche ouverte"
+          },
+          {
+            "id": "romain",
+            "place": "droite",
+            "jeu": "redressé dans le fauteuil, petit sourire"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lévrier tape du poing sur la molette",
+          "son": "coups sur la console"
+        },
+        {
+          "t": "3-6",
+          "action": "le paresseux se redresse pour regarder par la vitre",
+          "son": "clameur étouffée en bas"
+        },
+        {
+          "t": "6-10",
+          "action": "le lévrier se fige devant l'écran de la console",
+          "son": "bip grave"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.0",
+          "parle": "victor",
+          "fonction": "aveu",
+          "emotion": "panique",
+          "texte": "Il est au maximum, pourtant !"
+        },
+        {
+          "t": "2.3-3.8",
+          "parle": "romain",
+          "fonction": "revelation",
+          "emotion": "lent, soupire",
+          "texte": "Il est pas relou, lui."
+        },
+        {
+          "t": "4.1-6.0",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "voix qui monte",
+          "texte": "Arrête de le regarder, mon trésor !"
+        },
+        {
+          "t": "6.6-9.2",
+          "parle": "romain",
+          "fonction": "riposte",
+          "emotion": "lent, innocent",
+          "texte": "Et toi… t'en as marqué combien ?"
+        }
+      ],
+      "texte_ecran": "VICTOR : 31 BUTS · 10 MIN RESTANTES"
+    },
+    {
+      "n": 10,
+      "role": "climax",
+      "duree": 10,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "face",
+      "camera": "choc",
+      "comprendre": "Il reste 3 secondes, Léo a 99 buts : il regarde à droite, tire à gauche et marque le 100e à 2 secondes de la fin.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "centre",
+          "jeu": "ballon au pied, fixe le coin droit du but, yeux orange vif, bout blanc de la queue qui frémit"
+        },
+        {
+          "id": "jules",
+          "place": "droite",
+          "jeu": "dans la cage voisine, plaqué contre la vitre, bouche grande ouverte"
+        }
+      ],
+      "detail_image": "face au renard, le robot gardien blanc et orange accroupi devant le petit but, chrono géant orange au fond",
+      "texte_decor": "au-dessus de la cage : « LÉO 99/100 » ; chrono géant « 00:03 »",
+      "fin": {
+        "persos": [
+          {
+            "id": "leo",
+            "place": "centre",
+            "jeu": "poing levé, ballon au fond du filet derrière le robot étalé à droite"
+          },
+          {
+            "id": "jules",
+            "place": "droite",
+            "jeu": "saute contre la vitre en hurlant de joie"
+          }
+        ],
+        "detail_image": "au-dessus de la cage, le compteur affiche « LÉO 100/100 · QUALIFIÉ » et le chrono « 00:02 »"
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard fixe le coin droit, le robot se penche à droite",
+          "son": "chrono qui tique très fort"
+        },
+        {
+          "t": "3-6",
+          "action": "il tire à gauche, le robot plonge à droite, le filet tremble",
+          "son": "tir sec puis filet qui claque"
+        },
+        {
+          "t": "6-10",
+          "action": "le renard lève le poing, le singe saute contre la vitre",
+          "son": "sirène de fin, clameur"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.8",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "hurle",
+          "texte": "Trois secondes ! Tire !"
+        },
+        {
+          "t": "2.0-3.6",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "glacial, au robot",
+          "texte": "Je l'ai vu avant toi."
+        },
+        {
+          "t": "4.0-6.2",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "hurle",
+          "texte": "Il l'a mis… il l'a mis !"
+        },
+        {
+          "t": "6.6-8.6",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "hurle de joie",
+          "texte": "Cent ! T'es qualifié !"
+        }
+      ],
+      "texte_ecran": "99 BUTS · 3 SECONDES"
+    },
+    {
+      "n": 11,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "salle_tir",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "face",
+      "camera": "travelling_avant",
+      "comprendre": "Léo renvoie à Rayan sa propre phrase, et le n°1 est surpris pour la première fois.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "sorti de sa cage, passe devant le loup sans s'arrêter, regard froid"
+        },
+        {
+          "id": "rayan",
+          "place": "droite",
+          "jeu": "adossé à une vitre, bras croisés, expression glaciale"
+        }
+      ],
+      "detail_image": "derrière eux, la rangée de compteurs orange, dont beaucoup sont bloqués sous 100",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard passe devant le loup sans le regarder",
+          "son": "pas qui résonnent"
+        },
+        {
+          "t": "3-6",
+          "action": "le loup cligne des yeux pour la première fois",
+          "son": "note grave"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.3",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "calme",
+          "texte": "T'avais raison."
+        },
+        {
+          "t": "1.5-4.0",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid, sans s'arrêter",
+          "texte": "Ici, y a personne à qui faire la passe."
+        },
+        {
+          "t": "4.3-5.8",
+          "parle": "rayan",
+          "fonction": "reaction",
+          "emotion": "bas, une pointe de surprise",
+          "texte": "…T'es encore en dessous."
+        }
+      ],
+      "texte_ecran": "LÉO · 100/100 ✅"
+    },
+    {
+      "n": 12,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "hall_bunker",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "contre_plongee",
+      "camera": "fixe",
+      "comprendre": "Au classement, Léo passe de dernier à 2e, juste derrière Rayan, et Victor est 151e : éliminé.",
+      "persos": [
+        {
+          "id": "jules",
+          "place": "gauche",
+          "jeu": "suspendu la tête en bas à une rambarde, queue en point d'interrogation, yeux exorbités"
+        },
+        {
+          "id": "leo",
+          "tenue": "rang2",
+          "place": "droite",
+          "jeu": "debout, lève les yeux vers l'écran géant, bouche entrouverte"
+        }
+      ],
+      "detail_image": "derrière eux, la foule d'attaquants en combinaisons noires qui lève la tête vers l'écran géant suspendu",
+      "texte_decor": "sur l'écran géant : « 1 · RAYAN — 2 · LÉO … 150 · ÉRIC — ligne rouge — 151 · VICTOR · ÉLIMINÉ »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le singe pointe l'écran géant du doigt",
+          "son": "murmures de foule"
+        },
+        {
+          "t": "3-6",
+          "action": "le renard baisse les yeux vers sa poitrine qui affiche « 2 »",
+          "son": "bip"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu, choqué",
+          "texte": "Deuxième ?! T'étais dernier ce matin !"
+        },
+        {
+          "t": "2.9-4.4",
+          "parle": "leo",
+          "fonction": "revelation",
+          "emotion": "froid",
+          "texte": "Regarde sous la ligne rouge."
+        },
+        {
+          "t": "4.6-5.9",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "part dans les aigus",
+          "texte": "Victor… éliminé ?!"
+        }
+      ],
+      "texte_ecran": "LÉO : 300e → 2e"
+    },
+    {
+      "n": 13,
+      "role": "cliff",
+      "duree": 6,
+      "lieu": "hall_bunker",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "plongee",
+      "camera": "crash_zoom",
+      "comprendre": "Bertrand garde Victor alors qu'il a triché, et le dit : pour lui, tricher pour gagner, c'est justement ce qu'il veut.",
+      "persos": [
+        {
+          "id": "bertrand",
+          "place": "ecran",
+          "jeu": "sur l'écran géant, bol de nouilles à la main, regard vide derrière ses lunettes rondes"
+        },
+        {
+          "id": "leo",
+          "tenue": "rang2",
+          "place": "gauche",
+          "jeu": "le doigt pointé vers l'écran, furieux"
+        },
+        {
+          "id": "victor",
+          "place": "droite",
+          "jeu": "à genoux par terre, relève la tête, un sourire qui revient"
+        }
+      ],
+      "detail_image": "autour d'eux, la foule d'attaquants en combinaisons noires, immobile",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard pointe l'écran du doigt",
+          "son": "foule qui gronde"
+        },
+        {
+          "t": "3-6",
+          "action": "le corbeau aspire une nouille, le lévrier se relève en souriant",
+          "son": "aspiration de nouille amplifiée"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.4",
+          "parle": "bertrand",
+          "fonction": "revelation",
+          "emotion": "monocorde",
+          "texte": "Victor reste."
+        },
+        {
+          "t": "1.7-3.0",
+          "parle": "leo",
+          "fonction": "attaque",
+          "emotion": "hurle",
+          "texte": "Il a triché !"
+        },
+        {
+          "t": "3.3-4.6",
+          "parle": "bertrand",
+          "fonction": "riposte",
+          "emotion": "murmure glacial",
+          "texte": "Justement."
+        }
+      ],
+      "texte_ecran": "PARTIE 5 ?"
+    }
+  ],
+  "resume": "Victor, jaloux que Romain veuille Léo, règle en cachette son robot au niveau maximum. Deuxième sélection : chacun seul contre un robot, 100 buts en 90 minutes, les 150 plus lents éliminés. Léo n'en marque aucun ; Rayan, le n°1, a fini en 41 minutes et lui lance « Ici, y a personne à qui faire la passe ». Léo découvre le niveau 10, Victor le nargue au haut-parleur. Puis il comprend que le robot suit ses yeux : il regarde d'un côté, tire de l'autre. Victor panique et réalise qu'il n'a que 31 buts. Léo marque le 100e à 2 secondes de la fin et renvoie sa phrase à Rayan. Léo passe 2e, Victor 151e… mais Bertrand le garde : « Justement. »",
+  "fin": "Léo : « Il a triché ! » Bertrand, en aspirant une nouille : « Justement. »",
+  "titre_couverture": "Il a truqué son robot",
+  "legende": "Partie 4 · 100 buts en 90 minutes contre un robot… sauf que le sien a été truqué 😳",
+  "hashtags": [
+    "#foot",
+    "#animation",
+    "#serie",
+    "#lebunker",
+    "#ia",
+    "#partie4"
+  ],
+  "commentaire_epingle": "Bertrand a raison de garder Victor ? ✅ Oui, au Bunker tout est permis / ❌ Non, un tricheur doit sortir",
+  "texte_ecran_final": "PARTIE 5 ?"
+}

@@ -13,7 +13,8 @@
       "tenues": {
         "base": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 300 »",
         "maison": "sweat gris à capuche trop grand, jogging noir, chaussettes dépareillées",
-        "match": "maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés"
+        "match": "maillot vert sapin des Tilleuls FC numéro 11, short blanc, chaussettes vertes, crampons usés",
+        "rang2": "combinaison d'entraînement noire moulante à liserés orange fluo, logo orange en hexagone avec un B stylisé sur l'épaule, écran LED orange sur la poitrine qui affiche son rang « 2 »"
       },
       "voix": "voix de jeune homme de 18 ans, claire, un peu tendue, qui devient froide et déterminée quand il se décide",
       "caractere": "lit le jeu avant tout le monde, gentil, trop collectif, doute de lui, explose quand on le pousse à bout",
@@ -262,7 +263,7 @@
       "nom": "Rayan",
       "animal": "loup gris",
       "etiquette": "le loup gris aux yeux turquoise",
-      "arrive": 6,
+      "arrive": 4,
       "arme": "la frappe chirurgicale : il place le ballon au centimètre",
       "adn": "Rayan, jeune loup gris de 18 ans, pelage gris acier, yeux turquoise perçants aux pupilles fines, cils longs, frange qui tombe sur un œil, expression glaciale permanente",
       "tenues": {
