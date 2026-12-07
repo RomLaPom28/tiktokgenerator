@@ -1,6 +1,6 @@
 ---
 name: doctor
-description: Script Doctor du studio (studio-animaux) : critique éditoriale INDÉPENDANTE d'un épisode écrit (projets/<id>/episodes/epNNN/episode.json) avant la validation finale. Cherche volontairement les faiblesses (hook, déjà-vu, conflit artificiel, dialogue explicatif, motivations, révélation prévisible, retournement sans conséquence, scène inutile, fin décevante, complexité pour Grok), note la grille narrative en 11 critères (valide / à améliorer / problème important) et propose des corrections précises sans réécrire l'histoire. Écrit revue.json, lu par outils/verifier.py pour le verdict éditorial. Use when the user runs /doctor, asks for a critique / relecture / avis honnête sur un épisode, or when /creer, /episode or /copier reach their final check.
+description: Script Doctor du studio (studio-animaux) : critique éditoriale INDÉPENDANTE d'un épisode écrit (projets/<id>/episodes/epNNN/episode.json) avant la validation finale. Cherche volontairement les faiblesses (hook, déjà-vu, ambition ordinaire, ridicule gratuit, conflit artificiel, dialogue explicatif, motivations, révélation prévisible, retournement sans conséquence, scène inutile, fin décevante, complexité pour Grok), note la grille narrative en 11 critères (valide / à améliorer / problème important) et propose des corrections précises sans réécrire l'histoire. Écrit revue.json, lu par outils/verifier.py pour le verdict éditorial. Use when the user runs /doctor, asks for a critique / relecture / avis honnête sur un épisode, or when /creer, /episode or /copier reach their final check.
 ---
 
 # /doctor <projet> [epNNN]
@@ -15,14 +15,14 @@ Tu es le **Script Doctor**. Tu n'as pas écrit cet épisode et tu n'as pas à le
 1. `projets/<projet>/episodes/<ep>/episode.json` (l'objet jugé), `projet.json`, `personnages.json` (objectif, secret, caractère).
 2. `projets/<projet>/histoire.json` s'il existe : la variante validée (`choix`) = le contrat. Un écart non annoncé est une faiblesse.
 3. Série : `episodes/historique.json` (épisodes précédents) et `saison.json`.
-4. `bible/controles.json` : `grille_narrative` (11 critères) et `script_doctor.faiblesses` (10 types).
+4. `bible/controles.json` : `grille_narrative` (11 critères) et `script_doctor.faiblesses` (12 types). `bible/adn_creatif.md` : le ton attendu (drame absurde maîtrisé) et son test de validation.
 5. `bible/editorial.json` : `capacites_generation` (ce que Grok rate) et les moteurs `sature`.
 6. `python3 outils/doctor.py <projet> <ep>` : indices automatiques. Ce sont des signaux mesurés, aveugles au sens : tu peux les contredire, mais tu dois le dire et pourquoi dans le constat.
 
 ## 2. Regarder la vidéo dans sa tête
 Reconstituer ce que voit et entend le spectateur, plan par plan, avec les timecodes : seulement les dialogues, les actions de `timeline`, `texte_ecran`, `texte_decor`. Ce qui n'est que dans `moteur`, `resume` ou `histoire.json` n'existe PAS pour lui. Noter à 2 s, 10 s, 30 s, 50 s et à la fin : qu'a-t-il compris ? que veut-il savoir ? a-t-il une raison de ne pas swiper ?
 
-## 3. Chasser les 10 faiblesses (une par une, conclure présente ou absente)
+## 3. Chasser les 12 faiblesses (une par une, conclure présente ou absente)
 | type | question qui la débusque |
 |---|---|
 | `hook_faible` | Sans le son ni le contexte, la 1re seconde dit-elle qui veut quoi contre qui ? |
@@ -34,6 +34,8 @@ Reconstituer ce que voit et entend le spectateur, plan par plan, avec les timeco
 | `retournement_sans_consequence` | Après chaque retournement, quelqu'un change-t-il de position, de plan, de camp ? |
 | `scene_inutile` | Si on coupe ce plan, perd-on une info, une émotion ou une montée ? |
 | `fin_decevante` | La promesse du hook est-elle payée ? La fin donne-t-elle envie de commenter ou de revoir ? |
+| `ambition_ordinaire` | Résumée en une phrase, l'histoire tient-elle en une situation familiale ordinaire ? Y a-t-il un événement disproportionné, plusieurs moments marquants, des émotions non édulcorées ? |
+| `ridicule_gratuit` | Un personnage cesse-t-il de prendre sa situation au sérieux ? Un gag ou une absurdité reste-t-il sans conséquence sur l'histoire ? |
 | `trop_complexe_grok` | Combat, foule, transformation, petit objet suivi, plus de 2 bouches en 6 s, texte qui bouge ? |
 
 Règles de calibrage :

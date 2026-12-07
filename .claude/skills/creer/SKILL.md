@@ -14,6 +14,7 @@ Principes (lire avant tout) :
 - Ne jamais inventer une preuve. Les références affichées sont produites par `outils/creer.py` à partir des données ; une idée sans preuve s'écrit `{"hypothese": "…"}` et s'annonce comme telle.
 - Les concepts diffèrent par leur **moteur narratif** (ce qui fait avancer l'histoire et la question que se pose le spectateur), pas par le décor ou l'espèce.
 - Faux pauvre, test amoureux, humiliation-revanche : **saturés** (décision utilisateur). Deux concepts au plus par proposition, et seulement avec un angle neuf.
+- **ADN créatif** (`bible/adn_creatif.md`) : chaque concept porte un **événement disproportionné** (fortune, perte, trahison, humiliation hors norme) ; un concept qui se résume à une situation familiale ordinaire est à refaire, pas à proposer.
 
 ## Étape 0 · Unique ou série ?
 Si l'utilisateur ne l'a pas dit : `AskUserQuestion` (Vidéo unique : histoire complète ~70 s / Nouvelle série : épisode 1 + plan de saison).
@@ -25,6 +26,7 @@ Si l'utilisateur ne l'a pas dit : `AskUserQuestion` (Vidéo unique : histoire co
 2. `bible/editorial.json` : moteurs narratifs, émotions, grilles de score et de faisabilité, `capacites_generation`.
 3. `bible/histoires.json` (squelettes et greffes) ; pour les 3-4 squelettes ou vidéos qui inspirent un concept, lire `analyses/<id>/fiche.md` (et `transcript.json` si besoin de sentir le rythme). Inclure au moins une vidéo **sous la médiane de son compte** dans la réflexion (section 3 du dossier) : qu'est-ce qui lui manquait ?
 4. `bible/mecaniques.json` : pour chaque mécanique envisagée, `effet`, `fonctionnement`, `conditions`, `erreurs`. Une mécanique « dépend du contexte » n'est utilisée que si l'histoire remplit ses conditions (ex. `epreuve_verdict` adossée à une identité révélée ou une force cachée).
+4 bis. `bible/adn_creatif.md` : le ton (drame absurde maîtrisé) et son test de validation.
 5. `bible/concepts.json` (`regles_generiques` : prénoms, univers inventé), `bible/conformite.json`.
 6. Nos propres résultats, s'ils existent : le dernier `suivi/rapports/*.md` et le bloc `resultats_propres` des mécaniques. Ils pèsent comme le reste : une hypothèse (1 vidéo, moins de 3 projets) peut inspirer un concept « à tester », jamais l'imposer ni en écarter un. Citer le niveau de confiance quand on s'en sert.
 
@@ -77,6 +79,7 @@ Puis `AskUserQuestion` : les 4 concepts les mieux classés en options (le recomm
  "choix": null, "valide": null, "notes_utilisateur": ""}
 ```
    - Deux variantes seulement si elles diffèrent **réellement** (autre retournement, autre fin, autre camp pour le spectateur), pas une variation de détail. Sinon une seule.
+   - ADN créatif (`bible/adn_creatif.md`) : plusieurs événements marquants, au moins un retournement fort qui change la situation, émotions non édulcorées, personnages sérieux dans l'absurde. Passer le test de validation (résumé en une phrase) avant de montrer l'histoire.
    - Motivations crédibles pour chaque personnage important, y compris l'antagoniste (pourquoi il agit, de son point de vue).
    - Série : ajouter `saison` (enjeu, 8-12 pitchs d'épisodes aux formats différents, 2 secrets cachés).
 3. `python3 outils/creer.py histoire <id>` → 0 ÉCHEC. Montrer le `.md` produit. `AskUserQuestion` : « Variante A / Variante B / Modifier » (ou « Valider / Modifier » si une seule). **Fin de l'étape B : attendre.**

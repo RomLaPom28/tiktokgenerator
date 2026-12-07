@@ -39,7 +39,7 @@ Puis `analyses/<id>/dissection.md` (lisible, court) : chiffres · casting (combi
 
 ## 3 · Montrer la dissection + choisir la transposition (SEULE validation)
 Afficher dans la réponse (court) : chiffres, casting, décors, déroulé, 5 « pourquoi ça marche », améliorations proposées.
-Puis proposer **3 transpositions**, chacune : nouvel univers (pas le même domaine que la source, foot jamais par défaut), casting (espèces ≠ source, prénoms selon la règle PRÉNOMS), table de correspondance (élément source → nôtre : objet, chiffre, lieu, trahison), et les améliorations retenues. Si la source dure plus de 95 s : préciser le découpage en N parties (série).
+Puis proposer **3 transpositions**, chacune : nouvel univers (pas le même domaine que la source, foot jamais par défaut), casting (espèces ≠ source, prénoms selon la règle PRÉNOMS), table de correspondance (élément source → nôtre : objet, chiffre, lieu, trahison), et les améliorations retenues. ADN créatif (`bible/adn_creatif.md`) : si la source est plus sage, monter l'enjeu ou la démesure de l'événement central, sans ajouter de personnage, de scène ni de fil. Si la source dure plus de 95 s : préciser le découpage en N parties (série).
 `AskUserQuestion` (3 transpositions recommandée en 1re ; « Other » = la sienne).
 
 ## 4 · Générer le projet `projets/<id>/`

@@ -17,6 +17,7 @@ La page est la source de vérité de ce projet :
 
 ## 1. Lire avant d'écrire (obligatoire)
 - `bible/conformite.json` (règles TikTok), `bible/realisation.json` (codes autorisés), `bible/recettes.md` (bibliothèque générée + règles de fabrication) et `projets/<projet>/recettes.md` s'il existe. Écrire `mecaniques_utilisees` (3 ids de `bible/mecaniques.json` minimum, comme /creer).
+- `bible/adn_creatif.md` (drame absurde maîtrisé) : chaque épisode a au moins un événement marquant disproportionné et un retournement fort.
 - `projets/<projet>/ton.md`, `personnages.json`, `lieux.json`, `saison.json` (pitch prévu pour ce numéro, fils ouverts/cachés).
 - `projets/<projet>/episodes/historique.json` : l'épisode reprend EXACTEMENT la fin du précédent.
 - Idée donnée ou vote gagnant : l'intégrer, quitte à adapter le pitch de saison.

@@ -123,6 +123,8 @@
       "retournement_sans_consequence": "Retournement sans conséquence : rien ne change après",
       "scene_inutile": "Scène inutile : on peut la couper sans rien perdre",
       "fin_decevante": "Fin décevante : la promesse du hook n'est pas payée",
+      "ambition_ordinaire": "Ambition ordinaire : l'histoire se résume à une situation familiale banale, sans événement disproportionné ni émotion assumée (bible/adn_creatif.md)",
+      "ridicule_gratuit": "Ridicule gratuit : un personnage ne prend plus sa situation au sérieux, ou une absurdité reste sans conséquence",
       "trop_complexe_grok": "Complexité excessive pour Grok (combat, foule, trop de bouches, petit objet à suivre)"
     },
     "gravites": ["a_ameliorer", "probleme"],

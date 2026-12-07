@@ -27,7 +27,8 @@ Coder aussi `analyses/<id>/mecaniques.json` si absent (ids de `bible/mecaniques.
 1. fidélité au mécanisme (le conflit et le rapport de force se transposent sans être affaiblis) ;
 2. faisabilité Grok (3 persos max par plan, décors simples, rien qui apparaît) ;
 3. domaine différent de la source et des projets récents ; foot jamais par défaut ; pas un moteur saturé de `bible/editorial.json` sans angle neuf ;
-4. lisibilité pour une audience large (familles, trahisons, riches/pauvres, secrets…).
+4. lisibilité pour une audience large (familles, trahisons, riches/pauvres, secrets…) ;
+5. ADN créatif (`bible/adn_creatif.md`) : l'événement central est disproportionné (si la source est plus sage, monter l'enjeu sans ajouter de personnage, de scène ni de fil).
 Ajouter à la fin de `dissection.md` une section « Transpositions » : les 3, celle retenue et pourquoi en 2 lignes, les 2 écartées (l'utilisateur peut en demander une après coup). Ne pas s'arrêter.
 
 ## 4 · Écrire le projet et l'épisode
