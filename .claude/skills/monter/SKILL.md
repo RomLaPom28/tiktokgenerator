@@ -17,6 +17,8 @@ Les étapes « téléphone » ne servent que si `projets/<projet>/projet.json` a
 
 **Depuis le PC** : si aucun clip sur la page, `monter.py` prend les N dernières vidéos de Téléchargements (dans l'ordre de téléchargement) quand `clips/` est vide. Montrer à l'utilisateur quel fichier va à quel plan.
 
+**Vérifier les liens** : `python outils/storyboard.py <projet> epNNN` montre quel clip va à quel plan. Le numéro en tête du nom (`03.mp4`) décide ; sans numéro fiable, `monter.py` les prend dans l'ordre et l'affiche.
+
 ## 2. Monter
 `python outils/monter.py <projet> epNNN` (en arrière-plan, 2 à 5 min). Options :
 - `--sans-rythme` : garder les clips Grok entiers (par défaut on coupe les silences, avec 61 s minimum).

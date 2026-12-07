@@ -1,0 +1,188 @@
+{
+ "grille": null,
+ "videos": [
+  {
+   "code": "V01",
+   "id": "local-01",
+   "origine": "local",
+   "inscrite_le": "2026-12-06T23:16:16+01:00",
+   "fichier": "C:\\Users\\Romain\\Desktop\\tiktokgenerator\\projets\\le-bunker\\episodes\\ep001\\clips\\01.mp4"
+  },
+  {
+   "code": "V02",
+   "id": "7618337293828492558",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V03",
+   "id": "7613489784970939678",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V04",
+   "id": "7602798450924735757",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V05",
+   "id": "7636759091737546006",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V06",
+   "id": "7626140306467015958",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V07",
+   "id": "7620464510406692098",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V08",
+   "id": "7628677097145273623",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V09",
+   "id": "7627935003682344214",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V10",
+   "id": "7627563725796707586",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V11",
+   "id": "7647945680329231648",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V12",
+   "id": "7661694759051808032",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V13",
+   "id": "7642266161882680608",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V14",
+   "id": "7702430609221733664",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V15",
+   "id": "7705738682040339745",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V16",
+   "id": "7704301023430479137",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V17",
+   "id": "7695333570973420833",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V18",
+   "id": "7694643287495413025",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V19",
+   "id": "7681187700971441441",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V20",
+   "id": "7711418937031920928",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V21",
+   "id": "7711805246980263201",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V22",
+   "id": "7711049135612300576",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V23",
+   "id": "7706575690669264160",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V24",
+   "id": "7712568276575849761",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V25",
+   "id": "7703633872478620960",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V26",
+   "id": "7699060684147002657",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V27",
+   "id": "7676838978183580960",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V28",
+   "id": "7695393741816761633",
+   "origine": "selection:pilote",
+   "inscrite_le": "2026-12-06T23:20:17+01:00"
+  },
+  {
+   "code": "V29",
+   "id": "local-frappe-a",
+   "origine": "local",
+   "inscrite_le": "2026-12-06T23:26:45+01:00",
+   "fichier": "C:\\Users\\Romain\\AppData\\Local\\Temp\\claude\\s\\681092739187\\scratchpad\\A\\frappe-a.mp4"
+  },
+  {
+   "code": "V30",
+   "id": "local-frappe-b",
+   "origine": "local",
+   "inscrite_le": "2026-12-06T23:26:46+01:00",
+   "fichier": "C:\\Users\\Romain\\AppData\\Local\\Temp\\claude\\s\\681092739187\\scratchpad\\B\\frappe-b.mp4"
+  }
+ ]
+}

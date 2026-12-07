@@ -1,0 +1,26 @@
+{
+  "_lisez_moi": "Adaptation /adapter-video d'une vidéo source de 100,6 s coupée en 2 parties (plage de répliques par épisode). /episode suit ce plan.",
+  "enjeu": "Chassée par Régis parce que ses louveteaux sont gris, Sandrine a fait renaître la miellerie de Mathieu grâce à son flair. Régis, ruiné, revient saboter la Fête du Miel : sera-t-il arrêté à temps, et que lui restera-t-il ?",
+  "episodes": [
+    {
+      "n": 1,
+      "format": "chute et renaissance",
+      "source": "7637545193796799758",
+      "repliques": "r1-r15",
+      "pitch": "Régis voulait un héritier à crinière : le troisième louveteau est gris, il chasse toute la meute. À l'abribus, Lucas demande si c'est parce qu'ils n'ont pas de crinière. Sandrine répond à l'annonce « cherche un nez » de Mathieu, sauve ses ruches au flair et toute la meute est accueillie. Un an plus tard, Fête du Miel ; Régis, ruiné, épie : il lui faut son nez. Cliff : il secoue une bombe d'insecticide devant les ruches."
+    },
+    {
+      "n": 2,
+      "format": "chute du méchant",
+      "source": "7637545193796799758",
+      "repliques": "r16-r27",
+      "pitch": "Lucas repère Régis près des ruches ; Sandrine l'affronte, Mathieu le fait sortir, Franck le vigile l'attrape. Régis supplie (« regarde comme mes petits sont forts ») ; Sandrine lui renvoie sa phrase. Il hurle qu'il est le roi en finissant dans la benne à cire. Lucas appelle Mathieu « papa » ; Régis, la crinière devenue grise, mendie sous l'affiche du miel de Sandrine (« je voulais un fils doré, c'est moi qui suis devenu gris »). Kicker : Sandrine attend un ourson… doré comme le miel. « Il aurait détesté voir comme il brille. »"
+    }
+  ],
+  "fils": [
+    {"id": "lignee_doree", "statut": "ouvert", "texte": "Régis ne veut qu'un héritier à crinière dorée et rejette tout ce qui est gris."},
+    {"id": "flair_sandrine", "statut": "cache", "texte": "Sandrine a le meilleur flair de la vallée ; Régis l'a toujours traité de « nez à poubelles »."},
+    {"id": "ruine_regis", "statut": "cache", "texte": "Les shampoings « Crinière » ne se vendent plus : sans nez pour les parfums, Régis est ruiné et veut récupérer Sandrine."},
+    {"id": "sabotage_ruches", "statut": "cache", "texte": "Régis veut empoisonner les ruches pendant la Fête du Miel."}
+  ]
+}

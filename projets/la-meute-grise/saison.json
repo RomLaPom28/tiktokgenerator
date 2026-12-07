@@ -1,0 +1,47 @@
+{
+  "_lisez_moi": "Adaptation /adapter-video d'une vidéo source de 100,6 s coupée en 2 parties (plage de répliques par épisode). /episode suit ce plan.",
+  "enjeu": "Chassée avec son bébé gris par Régis, Sandrine a fait renaître la miellerie de Mathieu grâce à son flair ; un an plus tard, leur miel a gagné le Pot d'or. Régis, ruiné, revient empoisonner les ruches : sera-t-il arrêté à temps, et que lui restera-t-il ?",
+  "episodes": [
+    {
+      "n": 1,
+      "format": "chute et renaissance",
+      "source": "7637545193796799758",
+      "repliques": "r1-r15",
+      "pitch": "Régis tient une petite couronne d'or pour son héritier : Lucas naît louveteau tout gris, la couronne tombe. « Ça n'a même pas de crinière. » Dehors, toi et ton chiot : la porte se ferme sous la pluie. À l'abribus, « Gris comme moi. Tant mieux. », puis l'affiche « CHERCHE UN NEZ ». Chez Mathieu, Sandrine trouve les yeux fermés le pot gâté : « Alors on sera trois. » Un an plus tard, Pot d'or et premier mot de Lucas, « Doré ! ». Cliff : Régis ruiné lève une bombe d'insecticide vers les ruches."
+    },
+    {
+      "n": 2,
+      "format": "chute du méchant",
+      "source": "7637545193796799758",
+      "repliques": "r16-r27",
+      "pitch": "Reprise au rucher, le même soir. Sur la terrasse, Lucas, 1 an, renifle l'air et tend la patte vers la haie ; Sandrine sent l'insecticide de loin (son flair, encore), confie Lucas à une amie et accourt (règle TikTok : Lucas n'est jamais à l'image pendant la dispute). Sandrine l'affronte (« Tu oses gâcher notre fête ? ») ; Mathieu ordonne de le sortir, Franck le vigile l'attrape avant qu'il appuie. Régis supplie (« Regarde comme il est fort, mon fils ! Laisse-moi revenir ») ; Sandrine lui renvoie sa phrase : « Tu n'en voulais pas quand il était gris. » Il hurle qu'il est le roi en finissant dans la benne à cire. Lucas tend les pattes vers Mathieu et dit son deuxième mot : « Papa ! » Régis, la crinière devenue toute grise, mendie sous l'affiche du miel de Sandrine (« Je voulais un fils doré. C'est moi qui suis devenu gris. »). Kicker : Sandrine attend un ourson… doré comme le miel. « Il aurait détesté voir comme il brille. »"
+    }
+  ],
+  "fils": [
+    {
+      "id": "lignee_doree",
+      "statut": "ouvert",
+      "texte": "Régis ne voulait qu'un héritier à crinière dorée : il a rejeté Lucas, né gris, et lâché la petite couronne d'or."
+    },
+    {
+      "id": "flair_sandrine",
+      "statut": "ouvert",
+      "texte": "Sandrine sent un miel tourné à travers le pot ; c'est son flair qui a sauvé la miellerie (révélé en partie 1)."
+    },
+    {
+      "id": "ruine_regis",
+      "statut": "cache",
+      "texte": "Les shampoings « Crinière » ont fait faillite : Régis a tout perdu et sa crinière ternit."
+    },
+    {
+      "id": "sabotage_ruches",
+      "statut": "cache",
+      "texte": "Régis veut empoisonner les ruches pendant la Fête du Miel."
+    },
+    {
+      "id": "mots_de_lucas",
+      "statut": "ouvert",
+      "texte": "Lucas a 1 an : il dit un seul mot à la fois. Premier mot « Doré ! » (partie 1), deuxième mot « Papa ! » à Mathieu (partie 2)."
+    }
+  ]
+}

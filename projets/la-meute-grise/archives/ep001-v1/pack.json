@@ -1,0 +1,367 @@
+{
+  "id": "ep001",
+  "numero": 1,
+  "titre": "Pas un poil doré",
+  "resume": "Au manoir, Régis attend son héritier à crinière : le troisième louveteau de Sandrine est gris. Il chasse toute la meute et referme la grille sur eux. Sous la pluie, à l'abribus, Lucas demande si c'est parce qu'ils n'ont pas de crinière ; Sandrine voit l'annonce « cherche un nez » de la miellerie. Chez Mathieu, l'ours apiculteur, elle trouve au flair les pots gâtés : il l'embauche et prend toute la meute. Un an plus tard, à la Fête du Miel, leur miel gagne le Pot d'or. Derrière la haie, Régis ruiné les épie : il lui faut son nez… et il secoue une bombe d'insecticide devant les ruches.",
+  "projet": "la-meute-grise",
+  "projet_titre": "La Meute grise",
+  "type": "serie",
+  "portraits": [
+    {
+      "id": "regis",
+      "nom": "Régis",
+      "ref": "refs/regis.png",
+      "prompt": "Fiche de référence personnage : Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite, costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (patron des shampoings « Crinière », vaniteux, ne jure que par la lignée, méprise tout ce qui est gris), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "sandrine",
+      "nom": "Sandrine",
+      "ref": "refs/sandrine.png",
+      "prompt": "Fiche de référence personnage : Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (mère courage, discrète, s'est toujours crue « bonne à rien » à côté de Régis), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "lucas",
+      "nom": "Lucas",
+      "ref": "refs/lucas.png",
+      "prompt": "Fiche de référence personnage : Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire, pull rayé bleu et blanc trop grand, petit short beige, chaussettes dépareillées. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (curieux, dit tout ce qu'il pense, adore sa mère), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    },
+    {
+      "id": "mathieu",
+      "nom": "Mathieu",
+      "ref": "refs/mathieu.png",
+      "prompt": "Fiche de référence personnage : Mathieu, ours brun de 40 ans, grand et rond, pelage brun chocolat doux, bonne tête ronde, petits yeux marron rieurs et bienveillants, petites oreilles rondes, barbe un peu plus claire autour du museau, salopette en toile beige d'apiculteur sur une chemise à carreaux rouges retroussée, gants d'apiculteur glissés dans la poche. Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, expression typique de son caractère (apiculteur bon et simple, héritier de la miellerie de son grand-père, au bord de la faillite), fond uni dégradé chaud, lumière studio douce. Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Vertical 9:16, aucun texte ni vrai logo en dehors de ce que décrit la fiche."
+    }
+  ],
+  "ouverture": "Tu vas générer les images d'une vidéo. Toutes les images : format vertical 9:16, même style, mêmes personnages avec EXACTEMENT les mêmes visages, couleurs et accessoires d'une image à l'autre. Aucun sous-titre ni bulle ; le seul texte autorisé est celui que je décris dans le décor (tableau d'affichage, banderole, maillot), écrit sans faute. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains. Un personnage dit « sur l'écran » est une image vidéo affichée sur l'écran, jamais en vrai dans la pièce.\n\nSTYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor.\n\nPERSONNAGES DE CET ÉPISODE (looks fixes) :\n- Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite. Tenues : costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière / le même costume doré déchiré et taché de boue, cravate desserrée, chemise noire sortie du pantalon, crinière terne et emmêlée pleine de brindilles.\n- Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front. Tenues : robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte / robe longue en satin couleur miel doré, épaules nues, collier de petites perles ambrées.\n- Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire. Tenues : pull rayé bleu et blanc trop grand, petit short beige, chaussettes dépareillées / petit gilet de costume crème, nœud papillon jaune miel, chemise blanche.\n- Mathieu, ours brun de 40 ans, grand et rond, pelage brun chocolat doux, bonne tête ronde, petits yeux marron rieurs et bienveillants, petites oreilles rondes, barbe un peu plus claire autour du museau. Tenues : salopette en toile beige d'apiculteur sur une chemise à carreaux rouges retroussée, gants d'apiculteur glissés dans la poche / costume crème en lin, chemise blanche ouverte, petite abeille dorée épinglée au revers.\n\nSi leurs portraits ont déjà été générés plus haut dans cette conversation, ou si je joins des images de référence, ce sont ces personnages : reprends exactement ces visages et ces couleurs.\nJe vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image demandée, sans commentaire. Réponds juste OK à ce message.",
+  "refs": [
+    "refs/regis.png",
+    "refs/sandrine.png",
+    "refs/lucas.png",
+    "refs/mathieu.png"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "duree": 10,
+      "role": "accroche",
+      "titre": "Salon du manoir, séance du portrait officiel · PR",
+      "dialogues": [
+        {
+          "t": "0.3-3.0",
+          "qui": "Régis",
+          "texte": "Pas un poil doré. Tu le fais exprès ?"
+        },
+        {
+          "t": "3.8-5.4",
+          "qui": "Sandrine",
+          "texte": "Regarde-le, il a tes yeux…"
+        },
+        {
+          "t": "5.8-9.4",
+          "qui": "Régis",
+          "texte": "Des yeux de chien de fourrière. Toi et ta meute, dehors !"
+        }
+      ],
+      "replique": "Pas un poil doré. Tu le fais exprès ? Regarde-le, il a tes yeux… Des yeux de chien de fourrière. Toi et ta meute, dehors !",
+      "parle": "regis",
+      "texte_ecran": "IL VOULAIT UN HÉRITIER DORÉ",
+      "image": "Image 1 : plan rapproché, de la tête à la poitrine, caméra à hauteur des yeux. Décor : grand salon doré d'un manoir, marbre blanc et rideaux dorés, statues de lions à crinière de chaque côté de la cheminée, chevalet portant un grand cadre doré vide gravé « L'HÉRITIER », toile de fond de photographe rouge velours, projecteurs de studio, flacons de shampoing doré « CRINIÈRE » en pyramide sur une console. Lumière : lumière naturelle de jour, ombres nettes. Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite, costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière, à gauche de l'image : tient à deux pattes une photo instantanée retournée face contre lui, grand sourire fier, crinière impeccable. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à droite de l'image : debout près d'un berceau doré drapé d'un voile blanc, mains jointes, sourire timide plein d'espoir. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur le chevalet, un grand cadre doré vide gravé « L'HÉRITIER ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 1 FIN (dernière image du plan, quelques secondes plus tard) : plan rapproché, de la tête à la poitrine, caméra à hauteur des yeux. Décor : grand salon doré d'un manoir, marbre blanc et rideaux dorés, statues de lions à crinière de chaque côté de la cheminée, chevalet portant un grand cadre doré vide gravé « L'HÉRITIER », toile de fond de photographe rouge velours, projecteurs de studio, flacons de shampoing doré « CRINIÈRE » en pyramide sur une console. Lumière : lumière naturelle de jour, ombres nettes. Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite, costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière, à gauche de l'image : bras tendu vers la porte, crinière hérissée, crocs visibles. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à droite de l'image : serre la photo contre elle devant le berceau, yeux pleins de larmes. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur le chevalet, un grand cadre doré vide gravé « L'HÉRITIER ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes qui anime l'image jointe, et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard). Animation 3D cartoon. Un seul plan continu, sans coupe.\nÀ l'image, et personne d'autre :\n- le lion à crinière dorée à gauche de l'image — voix : voix d'homme de 45 ans, grave et rugissante, qui roule les R quand il s'énerve ; plus tard rauque et brisée.\n- la louve grise à droite de l'image — voix : voix de femme de 38 ans, douce et chaude, qui tremble quand on la blesse puis devient posée et tranchante.\nQui parle, dans l'ordre : le lion à crinière dorée à gauche de l'image, puis la louve grise à droite de l'image, puis le lion à crinière dorée à gauche de l'image. Personne d'autre n'ouvre la bouche.\nCaméra : lent travelling avant vers le visage, un seul mouvement, lent et continu.\nDéroulé :\n[0-3s] Le lion à crinière dorée retourne la photo instantanée et la regarde, son sourire se fige. Bruitage : déclic d'appareil photo.\n[0.3-3.0s] Le lion à crinière dorée à gauche de l'image parle, dégoûté, de plus en plus fort : « Pas un poil doré. Tu le fais exprès ? »\n[3-6s] La louve grise fait un pas vers lui, mains jointes.\n[3.8-5.4s] La louve grise à droite de l'image parle, doux, suppliant, coupé net : « Regarde-le, il a tes yeux… »\n[5.8-9.4s] Le lion à crinière dorée à gauche de l'image parle, rugissant, définitif : « Des yeux de chien de fourrière. Toi et ta meute, dehors ! »\n[6-10s] Le lion à crinière dorée jette la photo sur le berceau et pointe la porte d'une patte. Bruitage : petit rugissement de gorge.\nAmbiance sonore : silence feutré, déclic d'appareil photo, pendule.\nRègles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage ni des mains, aucun sous-titre, aucune musique."
+    },
+    {
+      "n": 2,
+      "duree": 10,
+      "role": "developpement",
+      "titre": "Grille du manoir, la nuit · PA",
+      "dialogues": [
+        {
+          "t": "0.3-3.8",
+          "qui": "Sandrine",
+          "texte": "Tes enfants dorment dehors ce soir. Pour une histoire de poils ?"
+        },
+        {
+          "t": "4.2-7.6",
+          "qui": "Régis",
+          "texte": "Ma lignée brille. Toi, t'as juste un nez à poubelles."
+        }
+      ],
+      "replique": "Tes enfants dorment dehors ce soir. Pour une histoire de poils ? Ma lignée brille. Toi, t'as juste un nez à poubelles.",
+      "parle": "sandrine",
+      "texte_ecran": "",
+      "image": "Image 2 : plan américain, de la tête aux genoux, personnage de profil. Décor : immense grille en fer forgé doré d'un manoir, nuit bleue, réverbères allumés, allée de gravier blanc, panneau doré « PROPRIÉTÉ PRIVÉE » sur le pilier, manoir illuminé au fond. Lumière : nuit bleutée au clair de lune. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à gauche de l'image : devant la grille ouverte, un couffin couvert d'un voile au bras, une patte sur un barreau, une valise à ses pieds. Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite, costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière, à droite de l'image : debout de l'autre côté de la grille ouverte, menton levé, une télécommande dorée dans la patte. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur le pilier de la grille, un panneau doré « PROPRIÉTÉ PRIVÉE ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 2 FIN (dernière image du plan, quelques secondes plus tard) : plan américain, de la tête aux genoux, personnage de profil. Décor : immense grille en fer forgé doré d'un manoir, nuit bleue, réverbères allumés, allée de gravier blanc, panneau doré « PROPRIÉTÉ PRIVÉE » sur le pilier, manoir illuminé au fond. Lumière : nuit bleutée au clair de lune. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à gauche de l'image : les deux pattes sur les barreaux de la grille fermée, le couffin à ses pieds, regard brisé. Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite, costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière, à droite de l'image : de dos derrière la grille fermée, remonte l'allée vers le manoir illuminé. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur le pilier de la grille, un panneau doré « PROPRIÉTÉ PRIVÉE ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes qui anime l'image jointe, et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard). Animation 3D cartoon. Un seul plan continu, sans coupe.\nÀ l'image, et personne d'autre :\n- la louve grise à gauche de l'image — voix : voix de femme de 38 ans, douce et chaude, qui tremble quand on la blesse puis devient posée et tranchante.\n- le lion à crinière dorée à droite de l'image — voix : voix d'homme de 45 ans, grave et rugissante, qui roule les R quand il s'énerve ; plus tard rauque et brisée.\nQui parle, dans l'ordre : la louve grise à gauche de l'image, puis le lion à crinière dorée à droite de l'image. Personne d'autre n'ouvre la bouche.\nCaméra : caméra fixe sur pied, un seul mouvement, lent et continu.\nDéroulé :\n[0-4s] La louve grise parle, la patte serrée sur un barreau. Bruitage : vent de nuit.\n[0.3-3.8s] La louve grise à gauche de l'image parle, voix qui tremble, incrédule : « Tes enfants dorment dehors ce soir. Pour une histoire de poils ? »\n[4-7s] Le lion à crinière dorée se recoiffe la crinière d'une patte et répond sans la regarder.\n[4.2-7.6s] Le lion à crinière dorée à droite de l'image parle, hautain, glacial : « Ma lignée brille. Toi, t'as juste un nez à poubelles. »\n[7-10s] Le lion à crinière dorée appuie sur la télécommande, la grille se referme lentement entre eux. Bruitage : moteur électrique, grille qui claque.\nAmbiance sonore : vent de nuit, moteur électrique de la grille, gravier.\nRègles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage ni des mains, aucun sous-titre, aucune musique."
+    },
+    {
+      "n": 3,
+      "duree": 10,
+      "role": "developpement",
+      "titre": "Abribus sous la pluie · GP",
+      "dialogues": [
+        {
+          "t": "0.4-2.8",
+          "qui": "Lucas",
+          "texte": "Maman… c'est parce qu'on n'a pas de crinière ?"
+        },
+        {
+          "t": "3.2-7.6",
+          "qui": "Sandrine",
+          "texte": "Non, mon loup. Lui compte les poils, pas les cœurs. On va lui apprendre."
+        }
+      ],
+      "replique": "Maman… c'est parce qu'on n'a pas de crinière ? Non, mon loup. Lui compte les poils, pas les cœurs. On va lui apprendre.",
+      "parle": "lucas",
+      "texte_ecran": "",
+      "image": "Image 3 : gros plan sur le visage et le haut des épaules, caméra à hauteur des yeux. Décor : abribus vitré d'une rue de ville la nuit, pluie fine, banc en métal, deux sacs de voyage posés dessus, grande affiche jaune bien nette collée à l'intérieur de la vitre « MIELLERIE DES COMBES · CHERCHE UN NEZ · URGENT », la pluie seulement dehors, lumière orange d'un lampadaire, voitures floues au loin. Lumière : nuit, une seule lampe chaude, fortes ombres. Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire, pull rayé bleu et blanc trop grand, petit short beige, chaussettes dépareillées, à gauche de l'image : assis sur le banc mouillé, serré contre sa mère, lève les yeux vers elle, oreille tombante. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à droite de l'image : assise sur le banc, un couffin couvert d'un voile sur les genoux, regard perdu dans la pluie fine. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur la vitre de l'abribus, une affiche jaune « MIELLERIE DES COMBES · CHERCHE UN NEZ · URGENT ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 3 FIN (dernière image du plan, quelques secondes plus tard) : gros plan sur le visage et le haut des épaules, caméra à hauteur des yeux. Décor : abribus vitré d'une rue de ville la nuit, pluie fine, banc en métal, deux sacs de voyage posés dessus, grande affiche jaune bien nette collée à l'intérieur de la vitre « MIELLERIE DES COMBES · CHERCHE UN NEZ · URGENT », la pluie seulement dehors, lumière orange d'un lampadaire, voitures floues au loin. Lumière : nuit, une seule lampe chaude, fortes ombres. Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire, pull rayé bleu et blanc trop grand, petit short beige, chaussettes dépareillées, à gauche de l'image : regarde l'affiche lui aussi, bouche ouverte. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à droite de l'image : les yeux fixés sur l'affiche jaune, oreilles dressées, petit sourire décidé. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur la vitre de l'abribus, une affiche jaune « MIELLERIE DES COMBES · CHERCHE UN NEZ · URGENT ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes qui anime l'image jointe, et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard). Animation 3D cartoon. Un seul plan continu, sans coupe.\nÀ l'image, et personne d'autre :\n- le petit louveteau gris à gauche de l'image — voix : voix de petit garçon de 6 ans, aiguë et innocente.\n- la louve grise à droite de l'image — voix : voix de femme de 38 ans, douce et chaude, qui tremble quand on la blesse puis devient posée et tranchante.\nQui parle, dans l'ordre : le petit louveteau gris à gauche de l'image, puis la louve grise à droite de l'image. Personne d'autre n'ouvre la bouche.\nCaméra : lent travelling avant vers le visage, un seul mouvement, lent et continu.\nDéroulé :\n[0-3s] Le petit louveteau gris lève la tête vers sa mère et parle tout bas. Bruitage : pluie sur le toit de l'abribus.\n[0.4-2.8s] Le petit louveteau gris à gauche de l'image parle, petit, triste, innocent : « Maman… c'est parce qu'on n'a pas de crinière ? »\n[3-7s] La louve grise lui caresse l'oreille et répond doucement.\n[3.2-7.6s] La louve grise à droite de l'image parle, tendre, puis ferme : « Non, mon loup. Lui compte les poils, pas les cœurs. On va lui apprendre. »\n[7-10s] La louve grise tourne la tête vers l'affiche jaune sur la vitre, renifle l'air, ses oreilles se dressent.\nAmbiance sonore : pluie sur le toit de l'abribus, voitures lointaines.\nRègles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage ni des mains, aucun sous-titre, aucune musique."
+    },
+    {
+      "n": 4,
+      "duree": 10,
+      "role": "retournement",
+      "titre": "Atelier de la miellerie · PA",
+      "dialogues": [
+        {
+          "t": "1.8-5.8",
+          "qui": "Mathieu",
+          "texte": "Le pelage, je m'en fiche. Ton nez vient de sauver ma récolte. Tu commences demain."
+        },
+        {
+          "t": "6.1-7.7",
+          "qui": "Sandrine",
+          "texte": "Même avec mes petits ?"
+        },
+        {
+          "t": "8.0-9.7",
+          "qui": "Mathieu",
+          "texte": "Je prends toute la meute."
+        }
+      ],
+      "replique": "Le pelage, je m'en fiche. Ton nez vient de sauver ma récolte. Tu commences demain. Même avec mes petits ? Je prends toute la meute.",
+      "parle": "mathieu",
+      "texte_ecran": "",
+      "image": "Image 4 : plan américain, de la tête aux genoux, personnage de profil. Décor : atelier de miellerie à l'ancienne en bois clair, étagères pleines de pots de miel aux étiquettes faites main, grand extracteur en inox, rayons de cire dorés, lumière de fin d'après-midi par les fenêtres, ardoise « LIVRAISON DEMAIN : 10 POTS » au mur. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à gauche de l'image : penchée sur une rangée de pots de miel ouverts, yeux fermés, renifle, trois pots déjà poussés à l'écart du bout de la patte. Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire, pull rayé bleu et blanc trop grand, petit short beige, chaussettes dépareillées, au centre de l'image : le menton posé sur le bord de la table, regarde les pots. Mathieu, ours brun de 40 ans, grand et rond, pelage brun chocolat doux, bonne tête ronde, petits yeux marron rieurs et bienveillants, petites oreilles rondes, barbe un peu plus claire autour du museau, salopette en toile beige d'apiculteur sur une chemise à carreaux rouges retroussée, gants d'apiculteur glissés dans la poche, à droite de l'image : tient un des trois pots écartés, goûte du bout de la griffe, sourcils levés de surprise ; un chapeau d'apicultrice à voilette posé sur la table devant lui. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : au mur, une ardoise « LIVRAISON DEMAIN : 10 POTS ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 4 FIN (dernière image du plan, quelques secondes plus tard) : plan américain, de la tête aux genoux, personnage de profil. Décor : atelier de miellerie à l'ancienne en bois clair, étagères pleines de pots de miel aux étiquettes faites main, grand extracteur en inox, rayons de cire dorés, lumière de fin d'après-midi par les fenêtres, ardoise « LIVRAISON DEMAIN : 10 POTS » au mur. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte, à gauche de l'image : tient le chapeau à voilette contre son cœur, yeux brillants. Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire, pull rayé bleu et blanc trop grand, petit short beige, chaussettes dépareillées, au centre de l'image : debout sur la pointe des pattes, oreille tombante dressée de joie. Mathieu, ours brun de 40 ans, grand et rond, pelage brun chocolat doux, bonne tête ronde, petits yeux marron rieurs et bienveillants, petites oreilles rondes, barbe un peu plus claire autour du museau, salopette en toile beige d'apiculteur sur une chemise à carreaux rouges retroussée, gants d'apiculteur glissés dans la poche, à droite de l'image : se frotte la nuque, grand sourire timide. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : au mur, une ardoise « LIVRAISON DEMAIN : 10 POTS ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes qui anime l'image jointe, et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard). Animation 3D cartoon. Un seul plan continu, sans coupe.\nÀ l'image, et personne d'autre :\n- la louve grise à gauche de l'image — voix : voix de femme de 38 ans, douce et chaude, qui tremble quand on la blesse puis devient posée et tranchante.\n- le petit louveteau gris au centre de l'image — voix : voix de petit garçon de 6 ans, aiguë et innocente.\n- l'ours brun à droite de l'image — voix : voix d'homme de 40 ans, grave et ronde, lente et rassurante, avec un petit rire dans la gorge.\nQui parle, dans l'ordre : l'ours brun à droite de l'image, puis la louve grise à gauche de l'image, puis l'ours brun à droite de l'image. Personne d'autre n'ouvre la bouche.\nCaméra : travelling latéral qui suit le personnage, un seul mouvement, lent et continu.\nDéroulé :\n[0-2s] L'ours brun goûte le miel du bout de la griffe et grimace. Bruitage : bourdonnement doux d'abeilles.\n[1.8-5.8s] L'ours brun à droite de l'image parle, bouleversé, chaleureux : « Le pelage, je m'en fiche. Ton nez vient de sauver ma récolte. Tu commences demain. »\n[2-6s] L'ours brun repose le pot et se tourne vers la louve grise, ému.\n[6-10s] L'ours brun pousse doucement le chapeau à voilette vers la louve grise.\n[6.1-7.7s] La louve grise à gauche de l'image parle, incrédule, voix qui casse : « Même avec mes petits ? »\n[8.0-9.7s] L'ours brun à droite de l'image parle, doux, évident : « Je prends toute la meute. »\nAmbiance sonore : bourdonnement doux d'abeilles, bois qui craque.\nRègles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage ni des mains, aucun sous-titre, aucune musique."
+    },
+    {
+      "n": 5,
+      "duree": 10,
+      "role": "developpement",
+      "titre": "Terrasse de la miellerie pendant la Fête du Miel · PR",
+      "dialogues": [
+        {
+          "t": "0.4-3.6",
+          "qui": "Sandrine",
+          "texte": "Lui disait que mon nez servait à fouiller les poubelles."
+        },
+        {
+          "t": "4.0-8.0",
+          "qui": "Mathieu",
+          "texte": "Tu as de l'or dans le nez. Lui, seulement sur la tête."
+        }
+      ],
+      "replique": "Lui disait que mon nez servait à fouiller les poubelles. Tu as de l'or dans le nez. Lui, seulement sur la tête.",
+      "parle": "sandrine",
+      "texte_ecran": "UN AN PLUS TARD",
+      "image": "Image 5 : plan rapproché, de la tête à la poitrine, caméra à hauteur des yeux. Décor : grande terrasse fleurie devant une miellerie en pierre restaurée, guirlandes d'ampoules, banderole « FÊTE DU MIEL », stand de pots dorés, trophée en forme de pot d'or sur un socle, figurants animaux en tenue de fête qui trinquent, champ de lavande et ruches colorées au loin. Lumière : lumières colorées de fête, boule à facettes. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe longue en satin couleur miel doré, épaules nues, collier de petites perles ambrées, à gauche de l'image : à côté du trophée en forme de pot d'or, une patte posée sur la tête de son fils, émue. Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire, petit gilet de costume crème, nœud papillon jaune miel, chemise blanche, au centre de l'image : les deux pattes posées sur le trophée doré, oreille tombante dressée de fierté. Mathieu, ours brun de 40 ans, grand et rond, pelage brun chocolat doux, bonne tête ronde, petits yeux marron rieurs et bienveillants, petites oreilles rondes, barbe un peu plus claire autour du museau, costume crème en lin, chemise blanche ouverte, petite abeille dorée épinglée au revers, à droite de l'image : la regarde avec tendresse, mains dans les poches. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur le socle du trophée : « POT D'OR · MIELLERIE DES COMBES ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "Image 5 FIN (dernière image du plan, quelques secondes plus tard) : plan rapproché, de la tête à la poitrine, caméra à hauteur des yeux. Décor : grande terrasse fleurie devant une miellerie en pierre restaurée, guirlandes d'ampoules, banderole « FÊTE DU MIEL », stand de pots dorés, trophée en forme de pot d'or sur un socle, figurants animaux en tenue de fête qui trinquent, champ de lavande et ruches colorées au loin. Lumière : lumières colorées de fête, boule à facettes. Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front, robe longue en satin couleur miel doré, épaules nues, collier de petites perles ambrées, à gauche de l'image : main dans la patte de l'ours, rire ému. Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire, petit gilet de costume crème, nœud papillon jaune miel, chemise blanche, au centre de l'image : serre le trophée dans ses bras, grand sourire. Mathieu, ours brun de 40 ans, grand et rond, pelage brun chocolat doux, bonne tête ronde, petits yeux marron rieurs et bienveillants, petites oreilles rondes, barbe un peu plus claire autour du museau, costume crème en lin, chemise blanche ouverte, petite abeille dorée épinglée au revers, à droite de l'image : tient la patte de la louve, sourire tendre. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur le socle du trophée : « POT D'OR · MIELLERIE DES COMBES ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "grok": "Vidéo verticale 9:16 de 10 secondes qui anime l'image jointe, et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard). Animation 3D cartoon. Un seul plan continu, sans coupe.\nÀ l'image, et personne d'autre :\n- la louve grise à gauche de l'image — voix : voix de femme de 38 ans, douce et chaude, qui tremble quand on la blesse puis devient posée et tranchante.\n- le petit louveteau gris au centre de l'image — voix : voix de petit garçon de 6 ans, aiguë et innocente.\n- l'ours brun à droite de l'image — voix : voix d'homme de 40 ans, grave et ronde, lente et rassurante, avec un petit rire dans la gorge.\nQui parle, dans l'ordre : la louve grise à gauche de l'image, puis l'ours brun à droite de l'image. Personne d'autre n'ouvre la bouche.\nCaméra : panoramique qui passe d'un personnage à l'autre, un seul mouvement, lent et continu.\nDéroulé :\n[0-4s] La louve grise caresse la tête du louveteau et parle, émue. Bruitage : foule joyeuse, musique de fête lointaine.\n[0.4-3.6s] La louve grise à gauche de l'image parle, émue, un peu amère : « Lui disait que mon nez servait à fouiller les poubelles. »\n[4-8s] L'ours brun s'approche et lui prend doucement la patte libre.\n[4.0-8.0s] L'ours brun à droite de l'image parle, tendre, sûr de lui : « Tu as de l'or dans le nez. Lui, seulement sur la tête. »\n[8-10s] Ils se sourient, le louveteau rit entre eux.\nAmbiance sonore : foule joyeuse, verres qui tintent, musique de fête lointaine, abeilles.\nRègles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage ni des mains, aucun sous-titre, aucune musique."
+    },
+    {
+      "n": 6,
+      "duree": 6,
+      "role": "retournement",
+      "titre": "Rucher derrière la fête · PE",
+      "dialogues": [
+        {
+          "t": "0.3-2.2",
+          "qui": "Régis",
+          "texte": "Sans un nez, je suis fini."
+        },
+        {
+          "t": "2.6-5.4",
+          "qui": "Régis",
+          "texte": "Elle reviendra… quand il n'y aura plus de miel."
+        }
+      ],
+      "replique": "Sans un nez, je suis fini. Elle reviendra… quand il n'y aura plus de miel.",
+      "parle": "regis",
+      "texte_ecran": "",
+      "image": "Image 6 : plan d'ensemble qui montre tout le décor et les personnages en pied, personnage de profil. Décor : rangée de ruches peintes en jaune, bleu et rose au bord d'un champ de lavande au crépuscule, haie haute, guirlandes de la fête visibles au loin entre les feuilles, petites abeilles dorées qui volent. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite, le même costume doré déchiré et taché de boue, cravate desserrée, chemise noire sortie du pantalon, crinière terne et emmêlée pleine de brindilles, à gauche de l'image : accroupi derrière la haie haute près des ruches, écarte les feuilles d'une patte, épie la fête au loin, regard envieux. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : à ses pieds, un flacon de shampoing doré « CRINIÈRE » vide, barré d'une étiquette « LIQUIDATION ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes qui anime l'image jointe. Animation 3D cartoon. Un seul plan continu, sans coupe.\nÀ l'image, et personne d'autre :\n- le lion à crinière dorée à gauche de l'image — voix : voix d'homme de 45 ans, grave et rugissante, qui roule les R quand il s'énerve ; plus tard rauque et brisée.\nQui parle, dans l'ordre : le lion à crinière dorée à gauche de l'image. Personne d'autre n'ouvre la bouche.\nCaméra : zoom rapide et court sur le visage au moment de la révélation (une seule fois par épisode maximum), un seul mouvement, lent et continu.\nDéroulé :\n[0-3s] Le lion à crinière dorée écarte les feuilles et fixe la fête au loin. Bruitage : bourdonnement des ruches, rumeur de la fête.\n[0.3-2.2s] Le lion à crinière dorée à gauche de l'image parle, rauque, aigri, à voix basse : « Sans un nez, je suis fini. »\n[2.6-5.4s] Le lion à crinière dorée à gauche de l'image parle, obsédé, murmure mauvais : « Elle reviendra… quand il n'y aura plus de miel. »\n[3-6s] Le lion à crinière dorée serre les dents et se tourne vers les ruches.\nAmbiance sonore : bourdonnement des ruches, rumeur de la fête au loin.\nRègles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage ni des mains, aucun sous-titre, aucune musique."
+    },
+    {
+      "n": 7,
+      "duree": 6,
+      "role": "cliff",
+      "titre": "Rucher derrière la fête · GP",
+      "dialogues": [
+        {
+          "t": "1.2-4.8",
+          "qui": "Régis",
+          "texte": "Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux."
+        }
+      ],
+      "replique": "Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux.",
+      "parle": "regis",
+      "texte_ecran": "À SUIVRE…",
+      "image": "Image 7 : gros plan sur le visage et le haut des épaules, caméra en contre-plongée, en dessous, qui rend le personnage imposant. Décor : rangée de ruches peintes en jaune, bleu et rose au bord d'un champ de lavande au crépuscule, haie haute, guirlandes de la fête visibles au loin entre les feuilles, petites abeilles dorées qui volent. Lumière : lumière chaude et rasante de fin d'après-midi, longues ombres. Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite, le même costume doré déchiré et taché de boue, cravate desserrée, chemise noire sortie du pantalon, crinière terne et emmêlée pleine de brindilles, au centre de l'image : debout devant les ruches colorées, une bombe d'insecticide tenue basse dans la patte, rictus mauvais. STYLE : Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor. Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux. Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.  Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de référence et les images précédentes. Format vertical 9:16. Seul texte visible, écrit lisiblement et sans faute dans le décor : sur la bombe, une étiquette rouge « INSECTICIDE ». Aucun sous-titre, aucune bulle, aucun vrai logo.",
+      "image_fin": "",
+      "grok": "Vidéo verticale 9:16 de 6 secondes qui anime l'image jointe. Animation 3D cartoon. Un seul plan continu, sans coupe.\nÀ l'image, et personne d'autre :\n- le lion à crinière dorée au centre de l'image — voix : voix d'homme de 45 ans, grave et rugissante, qui roule les R quand il s'énerve ; plus tard rauque et brisée.\nQui parle, dans l'ordre : le lion à crinière dorée au centre de l'image. Personne d'autre n'ouvre la bouche.\nCaméra : lent travelling avant vers le visage, un seul mouvement, lent et continu.\nDéroulé :\n[0-3s] Le lion à crinière dorée lève lentement la bombe à hauteur de son visage et parle en regardant les ruches.\n[1.2-4.8s] Le lion à crinière dorée au centre de l'image parle, rage froide, ricanement : « Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux. »\n[3-6s] Le lion à crinière dorée secoue la bombe, sourire mauvais. Bruitage : cliquetis de la bille dans la bombe.\nAmbiance sonore : bourdonnement des ruches, rumeur de la fête au loin.\nRègles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage ni des mains, aucun sous-titre, aucune musique."
+    }
+  ],
+  "titre_couverture": "Il a chassé ses petits gris",
+  "publication": "Il voulait un héritier à crinière dorée… alors il a mis sa femme et ses louveteaux gris à la rue 💔 Un an plus tard, il revient. #partie1\n\n#partie1 #histoire #famille #injustice #animation",
+  "commentaire": "Partie 2 : il faut qu'il paie comment ? 🐝 Les ruches / 🦁 La crinière",
+  "texte_accroche": "Il voulait un héritier à crinière.",
+  "hooks_alternatifs": [
+    "Trois petits, et pas un poil doré : il les a jetés dehors.",
+    "Il a refermé la grille sur ses propres enfants.",
+    "Elle avait le meilleur nez de la vallée. Il l'appelait « nez à poubelles »."
+  ],
+  "question_milieu": {
+    "plan": 5,
+    "texte": "Tu l'aurais repris, toi, après ça ? 🐺"
+  },
+  "duree_totale": 62,
+  "adaptation": {
+    "source": "7637545193796799758",
+    "vues": 3400000,
+    "lien": "https://www.tiktok.com/@angry.meal/video/7637545193796799758",
+    "transposition": "Partie 1 : maternité → séance du portrait de l'héritier au manoir ; perron sous la pluie → grille dorée qui se referme ; bureau du vignoble → atelier de la miellerie et test des pots au flair ; villa à fontaine → Fête du Miel et trophée du Pot d'or ; poison de vigne → bombe d'insecticide devant les ruches.",
+    "ameliorations": [
+      "Force cachée visible : Sandrine trouve au flair les pots gâtés que Mathieu allait vendre (plan 4)",
+      "Annonce « CHERCHE UN NEZ » plantée sur la vitre de l'abribus avant l'embauche (plan 3)",
+      "Callback : « Toi et ta meute, dehors » (plan 1) devient « Je prends toute la meute » (plan 4)",
+      "Ruine du père causée par son obsession : ses shampoings pour crinière ne se vendent plus, il lui faut un nez (plan 6)",
+      "Cliff sur la menace au lieu de deux plans de 0,7 s illisibles"
+    ],
+    "coupees": [],
+    "lignes": [
+      {
+        "n": 1,
+        "qui": "Régis",
+        "texte": "Pas un poil doré. Tu le fais exprès ?",
+        "original": "Another green one? I demanded a purple heir to lead my empire!",
+        "qui_original": "pere",
+        "r": "r1"
+      },
+      {
+        "n": 1,
+        "qui": "Sandrine",
+        "texte": "Regarde-le, il a tes yeux…",
+        "original": "He's your son! He's-",
+        "qui_original": "mere",
+        "r": "r2"
+      },
+      {
+        "n": 1,
+        "qui": "Régis",
+        "texte": "Des yeux de chien de fourrière. Toi et ta meute, dehors !",
+        "original": "He is a weed! You are all garbage! Get out of my sight!",
+        "qui_original": "pere",
+        "r": "r3"
+      },
+      {
+        "n": 2,
+        "qui": "Sandrine",
+        "texte": "Tes enfants dorment dehors ce soir. Pour une histoire de poils ?",
+        "original": "You are abandoning your own flesh and blood over a color?",
+        "qui_original": "mere",
+        "r": "r4"
+      },
+      {
+        "n": 2,
+        "qui": "Régis",
+        "texte": "Ma lignée brille. Toi, t'as juste un nez à poubelles.",
+        "original": "My blood is royal purple. Yours is just sour.",
+        "qui_original": "pere",
+        "r": "r5"
+      },
+      {
+        "n": 3,
+        "qui": "Lucas",
+        "texte": "Maman… c'est parce qu'on n'a pas de crinière ?",
+        "original": "Mommy, is it because we are green?",
+        "qui_original": "enfants",
+        "r": "r6"
+      },
+      {
+        "n": 3,
+        "qui": "Sandrine",
+        "texte": "Non, mon loup. Lui compte les poils, pas les cœurs. On va lui apprendre.",
+        "original": "No, my darling. It's because he is blind. But we will show him.",
+        "qui_original": "mere",
+        "r": "r7"
+      },
+      {
+        "n": 4,
+        "qui": "Mathieu",
+        "texte": "Le pelage, je m'en fiche. Ton nez vient de sauver ma récolte. Tu commences demain.",
+        "original": "The color of the skin doesn't matter. It's the sweetness of the soul. Welcome to the team.",
+        "qui_original": "cerise",
+        "r": "r8"
+      },
+      {
+        "n": 4,
+        "qui": "Sandrine",
+        "texte": "Même avec mes petits ?",
+        "original": "You're giving us a chance?",
+        "qui_original": "mere",
+        "r": "r9"
+      },
+      {
+        "n": 4,
+        "qui": "Mathieu",
+        "texte": "Je prends toute la meute.",
+        "original": "I'm giving you a future.",
+        "qui_original": "cerise",
+        "r": "r10"
+      },
+      {
+        "n": 5,
+        "qui": "Sandrine",
+        "texte": "Lui disait que mon nez servait à fouiller les poubelles.",
+        "original": "To think I once believed I was worthless.",
+        "qui_original": "mere",
+        "r": "r11"
+      },
+      {
+        "n": 5,
+        "qui": "Mathieu",
+        "texte": "Tu as de l'or dans le nez. Lui, seulement sur la tête.",
+        "original": "You were always a diamond, my love. He was just a stone.",
+        "qui_original": "cerise",
+        "r": "r12"
+      },
+      {
+        "n": 6,
+        "qui": "Régis",
+        "texte": "Sans un nez, je suis fini.",
+        "original": "My vineyard is drying up, I need a partner.",
+        "qui_original": "pere",
+        "r": "r13"
+      },
+      {
+        "n": 6,
+        "qui": "Régis",
+        "texte": "Elle reviendra… quand il n'y aura plus de miel.",
+        "original": "I need her.",
+        "qui_original": "pere",
+        "r": "r14"
+      },
+      {
+        "n": 7,
+        "qui": "Régis",
+        "texte": "Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux.",
+        "original": "If I can't have a purple legacy, no one will have a green one!",
+        "qui_original": "pere",
+        "r": "r15"
+      }
+    ]
+  }
+}

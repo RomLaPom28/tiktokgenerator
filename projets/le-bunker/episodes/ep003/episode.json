@@ -1,0 +1,905 @@
+{
+  "numero": 3,
+  "titre": "Six mois de foot",
+  "format": "évènement public",
+  "accroche_type": "flash-forward",
+  "cliff_type": "choix impossible",
+  "centre": "romain",
+  "texte_accroche": "Il vous bat… en dormant.",
+  "question_milieu": {
+    "plan": 8,
+    "texte": "Ils peuvent encore gagner, à ton avis ? 🤔"
+  },
+  "vote_question": "Romain doit-il lâcher Victor pour jouer avec Léo ?",
+  "fils_avances": [
+    "passe",
+    "damien_coloc",
+    "romain_victor"
+  ],
+  "revele": [],
+  "reprend": "Suite directe de l'épisode 2 (Damien, sauvé, s'installe dans la 4B). Plan 1 = flash-forward à la 45e, compréhensible sans les épisodes précédents ; plan 2 « CE MATIN » reprend Damien qui pose son sac.",
+  "moteur": {
+    "desir": "gagner le dernier match pour que les onze soient qualifiés",
+    "injustice": "Romain les bat en dormant sur la pelouse, Victor les traite de figurants devant tout le Bunker, Damien vole le lit de Léo",
+    "antagoniste": "Victor, fils de milliardaire snob ; Romain, génie indifférent ; Damien, coéquipier ingrat",
+    "enjeu_chiffre": "6 mois de foot, 0 défaite ; perdre = 11 éliminés ; 0-2, 2-2, 3-2",
+    "force_cachee": "Léo voit que Romain amortit toujours vers sa droite et arrive avant le ballon",
+    "payoff": "Léo vole le ballon au génie réveillé, fait la passe décisive, et renvoie à Victor son mot « figurants »",
+    "callback": "figurants",
+    "kicker": "Damien insulte Léo malgré la passe ; Romain, surpris pour la première fois, veut Léo avec lui, Victor blêmit"
+  },
+  "hooks_alternatifs": [
+    "Il joue au foot depuis six mois. Il n'a jamais perdu.",
+    "Il fait la sieste en plein match… et on perd deux-zéro.",
+    "Si on perd, on rentre tous. Et lui, il dort."
+  ],
+  "recettes_utilisees": [
+    "Sous-estimé à force cachée",
+    "Moteur d'histoire : payoff par la phrase du méchant (callback)",
+    "Gros chiffre lisible à l'écran (6 mois, 0 défaite, score)",
+    "Témoin choqué après chaque réplique-choc",
+    "Lisibilité : règle en une phrase + cartes de temps et de score"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "role": "accroche",
+      "duree": 6,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "face",
+      "camera": "crash_zoom",
+      "comprendre": "En plein match, un joueur adverse dort sur la pelouse, et son équipe mène quand même 2-0 : l'humiliation totale.",
+      "persos": [
+        {
+          "id": "victor",
+          "place": "gauche",
+          "jeu": "accroupi dans l'herbe, sourire supérieur, une patte posée sur la tête du paresseux endormi"
+        },
+        {
+          "id": "romain",
+          "place": "droite",
+          "jeu": "allongé sur le dos dans l'herbe, la tête posée sur un ballon comme un oreiller, yeux fermés, console de jeu sur le ventre"
+        }
+      ],
+      "detail_image": "derrière eux, les gradins de béton noir pleins de jeunes attaquants animaux qui rient en les pointant du doigt",
+      "texte_decor": "au fond, en haut, le cube d'écrans orange affiche : « 4B 0 – 2 CHAMBRE 2 · 45' »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lévrier tapote la tête du paresseux qui dort",
+          "son": "ronflement doux, foule qui rit"
+        },
+        {
+          "t": "3-6",
+          "action": "le lévrier lève les yeux vers la caméra avec un sourire en coin",
+          "son": "sifflets moqueurs"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-3.0",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "snob, amusé",
+          "texte": "Six mois de foot. Et il vous bat en dormant."
+        },
+        {
+          "t": "3.3-5.8",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid, essoufflé",
+          "texte": "Alors réveille-le. Qu'il voie sa défaite.",
+          "hors_champ": true
+        }
+      ],
+      "texte_ecran": "45e · PERDRE = TOUS ÉLIMINÉS"
+    },
+    {
+      "n": 2,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "neon",
+      "cadrage": "PT",
+      "angle": "profil",
+      "camera": "epaule",
+      "comprendre": "Le matin, Damien, le nouveau, s'impose dans la chambre de Léo et le méprise.",
+      "persos": [
+        {
+          "id": "damien",
+          "place": "gauche",
+          "jeu": "tient un gros sac de sport au-dessus du lit du bas, sourire plein de dents, dent en or"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "debout à côté du lit, bras croisés, oreilles plaquées"
+        }
+      ],
+      "detail_image": "derrière eux, la porte blindée noire marquée « 4B » et une rangée de lits superposés métalliques",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le crocodile laisse tomber son sac sur le lit du bas",
+          "son": "sac qui tombe lourdement"
+        },
+        {
+          "t": "3-6",
+          "action": "le renard fait un pas vers lui, face à face",
+          "son": "néons qui grésillent"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "damien",
+          "fonction": "menace",
+          "emotion": "gouailleur, gros sourire",
+          "texte": "Ton lit ? Maintenant, c'est le mien."
+        },
+        {
+          "t": "2.6-5.0",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "sec",
+          "texte": "Prends le lit. Mais sur le terrain, tu passes."
+        },
+        {
+          "t": "5.1-5.9",
+          "parle": "damien",
+          "fonction": "attaque",
+          "emotion": "rire qui claque",
+          "texte": "Jamais, le passeur."
+        }
+      ],
+      "texte_ecran": "CE MATIN · DAMIEN, LE NOUVEAU"
+    },
+    {
+      "n": 3,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "tele",
+      "cadrage": "GP",
+      "angle": "face",
+      "camera": "zoom_dramatique",
+      "comprendre": "La règle : c'est le dernier match, s'ils gagnent ils sont qualifiés, s'ils perdent ils sont tous éliminés.",
+      "persos": [
+        {
+          "id": "bertrand",
+          "place": "ecran",
+          "jeu": "en gros plan sur l'écran mural du dortoir, bol de nouilles fumant à la main, regard vide derrière ses lunettes rondes"
+        }
+      ],
+      "detail_image": "autour de l'écran, le cadre métallique noir et le chrono géant orange accroché au-dessus",
+      "texte_decor": "en bas de l'écran mural, en lettres orange : « DERNIER MATCH · PERDRE = TOUS ÉLIMINÉS »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le corbeau remonte ses lunettes d'une plume"
+        },
+        {
+          "t": "3-6",
+          "action": "il aspire une nouille sans quitter la caméra des yeux",
+          "son": "aspiration de nouille amplifiée"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-1.9",
+          "parle": "bertrand",
+          "fonction": "revelation",
+          "emotion": "monocorde, glacial",
+          "texte": "Dernier match de la sélection."
+        },
+        {
+          "t": "2.1-4.6",
+          "parle": "bertrand",
+          "fonction": "menace",
+          "emotion": "murmure lent",
+          "texte": "Gagnez, qualifiés. Perdez, les onze rentrent chez eux."
+        },
+        {
+          "t": "4.8-5.8",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu, paniqué",
+          "texte": "Contre qui ?!",
+          "hors_champ": true
+        }
+      ],
+      "texte_ecran": "GAGNER = QUALIFIÉS · PERDRE = DEHORS"
+    },
+    {
+      "n": 4,
+      "role": "retournement",
+      "duree": 6,
+      "lieu": "dortoir_bunker",
+      "lumiere": "tele",
+      "cadrage": "PR",
+      "angle": "contre_plongee",
+      "camera": "travelling_avant",
+      "comprendre": "L'adversaire est un génie : Romain joue au foot depuis seulement six mois et n'a jamais perdu.",
+      "persos": [
+        {
+          "id": "romain",
+          "place": "ecran",
+          "jeu": "affiché sur l'écran mural, allongé sur un banc, console de jeu à la main, il bâille"
+        },
+        {
+          "id": "jules",
+          "place": "gauche",
+          "jeu": "suspendu la tête en bas à un lit superposé devant l'écran, queue en point d'interrogation"
+        }
+      ],
+      "detail_image": "un autre coin du dortoir : la trappe au plafond et des serviettes pendues aux montants des lits",
+      "texte_decor": "sur l'écran mural, en lettres orange : « ROMAIN · 6 MOIS DE FOOT · 0 DÉFAITE »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "sur l'écran, le paresseux bâille longuement",
+          "son": "bâillement amplifié"
+        },
+        {
+          "t": "3-6",
+          "action": "le petit singe, la tête en bas, ouvre grand la bouche"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "bertrand",
+          "fonction": "revelation",
+          "emotion": "monocorde",
+          "texte": "En face, Romain. Six mois de foot. Zéro défaite.",
+          "hors_champ": true
+        },
+        {
+          "t": "2.9-5.6",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "part dans les aigus",
+          "texte": "Six mois ?! Moi, ça fait quinze ans !"
+        }
+      ],
+      "texte_ecran": "ROMAIN · LE GÉNIE"
+    },
+    {
+      "n": 5,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "tunnel_bunker",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "face",
+      "camera": "panoramique",
+      "comprendre": "Juste avant le match, Victor, déjà qualifié, méprise l'équipe de Léo ; Romain ne les regarde même pas.",
+      "persos": [
+        {
+          "id": "victor",
+          "place": "gauche",
+          "jeu": "élancé, remet son long pelage violet en arrière, sourire de fils riche"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "face à lui, poings serrés, bout blanc de la queue qui frémit"
+        },
+        {
+          "id": "romain",
+          "place": "fond",
+          "jeu": "adossé au mur du tunnel derrière le lévrier, joue à sa console sans lever les yeux"
+        }
+      ],
+      "detail_image": "au bout du tunnel, la lumière blanche aveuglante de l'arène",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lévrier se penche vers le renard avec un sourire méprisant",
+          "son": "grondement lointain de la foule"
+        },
+        {
+          "t": "3-6",
+          "action": "le paresseux bâille sans lever les yeux de sa console",
+          "son": "bips de console"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "snob, détaché",
+          "texte": "Déjà qualifiés. Ce soir, on joue pour s'amuser."
+        },
+        {
+          "t": "2.6-4.3",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid",
+          "texte": "Alors amusez-vous bien à perdre."
+        },
+        {
+          "t": "4.5-5.9",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "rire par le nez",
+          "texte": "Regarde, mon trésor. Des figurants."
+        }
+      ],
+      "texte_ecran": "20 H · VICTOR, FILS DE MILLIARDAIRE"
+    },
+    {
+      "n": 6,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PA",
+      "angle": "contre_plongee",
+      "camera": "ralenti",
+      "comprendre": "Dès le coup d'envoi, Romain arrête un ballon impossible sans courir et marque : 0-1.",
+      "persos": [
+        {
+          "id": "romain",
+          "place": "centre",
+          "jeu": "debout, l'air endormi, une jambe levée, un ballon juste au-dessus de son pied"
+        },
+        {
+          "id": "jules",
+          "place": "droite",
+          "jeu": "à quelques mètres, bouche grande ouverte, yeux exorbités"
+        }
+      ],
+      "detail_image": "derrière le paresseux, le but aux filets orange et un gardien animal en combinaison noire",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le ballon tombe sur le pied du paresseux et s'arrête net, comme collé",
+          "son": "bruit mat très doux"
+        },
+        {
+          "t": "3-6",
+          "action": "le paresseux frappe mollement, le ballon file au fond des filets",
+          "son": "filet qui tremble puis clameur"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "jules",
+          "fonction": "reaction",
+          "emotion": "aigu, choqué",
+          "texte": "Il l'a arrêté… sans même courir ?!"
+        },
+        {
+          "t": "3.6-5.6",
+          "parle": "romain",
+          "fonction": "riposte",
+          "emotion": "lent, endormi, soupire",
+          "texte": "Courir ? Trop relou…"
+        }
+      ],
+      "texte_ecran": "COUP D'ENVOI · 0-1"
+    },
+    {
+      "n": 7,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "plongee",
+      "camera": "secousse",
+      "comprendre": "Victor dribble Damien, marque le 0-2 et l'humilie.",
+      "persos": [
+        {
+          "id": "victor",
+          "place": "droite",
+          "jeu": "debout au-dessus, sourire supérieur, regarde sa montre dorée"
+        },
+        {
+          "id": "damien",
+          "place": "gauche",
+          "jeu": "assis par terre sur la pelouse, furieux, mâchoire grande ouverte"
+        }
+      ],
+      "detail_image": "derrière eux, la tribune vitrée en hauteur et des projecteurs blancs",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lévrier regarde sa montre au-dessus du crocodile tombé",
+          "son": "rires des gradins"
+        },
+        {
+          "t": "3-6",
+          "action": "le crocodile frappe la pelouse du poing",
+          "son": "choc sourd"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "élégant, méprisant",
+          "texte": "Tu tires fort. Moi, je tire juste."
+        },
+        {
+          "t": "2.7-4.4",
+          "parle": "damien",
+          "fonction": "riposte",
+          "emotion": "hurle",
+          "texte": "Coup de chance, le caniche !"
+        },
+        {
+          "t": "4.6-5.9",
+          "parle": "victor",
+          "fonction": "attaque",
+          "emotion": "sourire en coin",
+          "texte": "Le caniche mène deux-zéro."
+        }
+      ],
+      "texte_ecran": "30e · 0-2"
+    },
+    {
+      "n": 8,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "GP",
+      "angle": "face",
+      "camera": "fixe",
+      "comprendre": "Retour à la 45e : Romain dort, Victor se moque, mais Léo, lui, ne lâche pas.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "centre",
+          "jeu": "en sueur, mâchoire serrée, ses yeux ambrés se plissent"
+        }
+      ],
+      "detail_image": "derrière lui, flou, le paresseux endormi dans l'herbe et les gradins de béton noir",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard fixe le paresseux endormi",
+          "son": "foule qui ricane"
+        },
+        {
+          "t": "3-6",
+          "action": "ses yeux deviennent orange vif",
+          "son": "note grave"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "victor",
+          "fonction": "menace",
+          "emotion": "rire par le nez",
+          "texte": "Le réveiller ? Pour des figurants ?",
+          "hors_champ": true
+        },
+        {
+          "t": "2.7-5.0",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "glacial",
+          "texte": "Dors bien. Les figurants arrivent."
+        }
+      ],
+      "texte_ecran": "MI-TEMPS · 0-2"
+    },
+    {
+      "n": 9,
+      "role": "retournement",
+      "duree": 6,
+      "lieu": "vestiaire_z",
+      "lumiere": "nuit_lampe",
+      "cadrage": "PT",
+      "angle": "profil",
+      "camera": "epaule",
+      "comprendre": "À la mi-temps, Léo a repéré la faille de Romain : il amortit toujours du même côté.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "debout devant un casier, se tape la tempe du doigt, sûr de lui"
+        },
+        {
+          "id": "damien",
+          "place": "droite",
+          "jeu": "assis sur le banc, bras croisés, sceptique"
+        }
+      ],
+      "detail_image": "derrière eux, l'écran mural fissuré et les casiers cabossés marqués d'un grand « Z » orange",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard se penche vers le crocodile",
+          "son": "ampoule qui grésille"
+        },
+        {
+          "t": "3-6",
+          "action": "le crocodile relève lentement la tête",
+          "son": "goutte d'eau"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.4",
+          "parle": "leo",
+          "fonction": "revelation",
+          "emotion": "calme, tranchant",
+          "texte": "Il amortit tout… mais toujours vers sa droite."
+        },
+        {
+          "t": "2.6-4.0",
+          "parle": "damien",
+          "fonction": "attaque",
+          "emotion": "méprisant",
+          "texte": "Et alors, le passeur ?"
+        },
+        {
+          "t": "4.2-5.9",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid",
+          "texte": "Alors j'y serai avant le ballon."
+        }
+      ],
+      "texte_ecran": "LÉO A VU QUELQUE CHOSE"
+    },
+    {
+      "n": 10,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PA",
+      "angle": "face",
+      "camera": "travelling_lateral",
+      "comprendre": "Grâce au plan de Léo, la 4B est revenue à 2-2 : Victor panique et réveille Romain.",
+      "persos": [
+        {
+          "id": "victor",
+          "place": "gauche",
+          "jeu": "à genoux dans l'herbe, secoue l'épaule du paresseux, plus aucun sourire"
+        },
+        {
+          "id": "romain",
+          "place": "centre",
+          "jeu": "allongé dans l'herbe, ouvre un œil"
+        },
+        {
+          "id": "damien",
+          "place": "fond",
+          "jeu": "au loin, bras levés vers les gradins, gueule grande ouverte"
+        }
+      ],
+      "detail_image": "derrière eux, le rond central et les gradins qui se lèvent",
+      "texte_decor": "en haut, le cube d'écrans orange : « 4B 2 – 2 CHAMBRE 2 · 80' »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lévrier secoue le paresseux",
+          "son": "clameur de la foule"
+        },
+        {
+          "t": "3-6",
+          "action": "le paresseux se redresse lentement sur un coude",
+          "son": "bâillement"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.6",
+          "parle": "victor",
+          "fonction": "aveu",
+          "emotion": "voix qui tremble",
+          "texte": "Romain… réveille-toi. S'il te plaît."
+        },
+        {
+          "t": "3.0-5.2",
+          "parle": "romain",
+          "fonction": "promesse",
+          "emotion": "lent, soupire",
+          "texte": "Relou… Bon. J'arrive."
+        }
+      ],
+      "texte_ecran": "80e · 2-2"
+    },
+    {
+      "n": 11,
+      "role": "climax",
+      "duree": 10,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PE",
+      "angle": "profil",
+      "camera": "ralenti",
+      "comprendre": "Romain, réveillé et sérieux, va contrôler le ballon, mais Léo arrive avant lui et le lui prend.",
+      "persos": [
+        {
+          "id": "romain",
+          "place": "gauche",
+          "jeu": "concentré pour la première fois, yeux grands ouverts, jambe levée vers un ballon juste au-dessus de lui"
+        },
+        {
+          "id": "leo",
+          "place": "droite",
+          "jeu": "lancé en glissade vers le même point, yeux orange vif"
+        }
+      ],
+      "detail_image": "derrière eux, les gradins debout et le cube d'écrans orange suspendu",
+      "fin": {
+        "persos": [
+          {
+            "id": "romain",
+            "place": "gauche",
+            "jeu": "assis par terre, bouche ouverte, sans ballon"
+          },
+          {
+            "id": "leo",
+            "place": "droite",
+            "jeu": "debout, le ballon au pied, bout blanc de la queue qui frémit"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le paresseux lève la jambe vers le ballon",
+          "son": "souffle"
+        },
+        {
+          "t": "3-6",
+          "action": "le renard glisse et prend le ballon juste avant lui",
+          "son": "glissade sur l'herbe"
+        },
+        {
+          "t": "6-10",
+          "action": "le paresseux tombe assis, stupéfait",
+          "son": "foule qui explose"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.0",
+          "parle": "romain",
+          "fonction": "menace",
+          "emotion": "sérieux, voix basse",
+          "texte": "Celui-là, il est à moi."
+        },
+        {
+          "t": "3.2-5.6",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "glacial",
+          "texte": "Celui-là, je l'ai vu avant toi."
+        },
+        {
+          "t": "6.8-8.4",
+          "parle": "romain",
+          "fonction": "reaction",
+          "emotion": "sidéré",
+          "texte": "…Quoi ? Impossible."
+        }
+      ],
+      "texte_ecran": "90e"
+    },
+    {
+      "n": 12,
+      "role": "developpement",
+      "duree": 10,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PT",
+      "angle": "face",
+      "camera": "choc",
+      "comprendre": "Léo fait la passe à Damien, qui marque le but de la victoire… et insulte Léo au lieu de le remercier.",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "ballon au pied, lève la tête vers le crocodile"
+        },
+        {
+          "id": "damien",
+          "place": "droite",
+          "jeu": "démarqué face au but, bras levé, hurle"
+        }
+      ],
+      "detail_image": "devant eux, le but aux filets orange et un gardien animal en combinaison noire",
+      "fin": {
+        "persos": [
+          {
+            "id": "leo",
+            "place": "gauche",
+            "jeu": "bras le long du corps, regard froid"
+          },
+          {
+            "id": "damien",
+            "place": "droite",
+            "jeu": "se retourne vers le renard, doigt pointé, sourire méprisant, dent en or"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard fait une passe au crocodile",
+          "son": "passe sèche"
+        },
+        {
+          "t": "3-6",
+          "action": "le crocodile frappe en pleine lucarne",
+          "son": "frappe puis filet qui claque"
+        },
+        {
+          "t": "6-10",
+          "action": "le crocodile se retourne et pointe le renard du doigt",
+          "son": "clameur"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.1-2.0",
+          "parle": "damien",
+          "fonction": "attaque",
+          "emotion": "hurle",
+          "texte": "Passe-la, le passeur ! À moi !"
+        },
+        {
+          "t": "2.2-3.0",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "calme",
+          "texte": "Prends-la."
+        },
+        {
+          "t": "3.3-6.4",
+          "parle": "damien",
+          "fonction": "attaque",
+          "emotion": "rugit puis méprisant",
+          "texte": "Lucarne ! Mon but. Pas le tien, plot de chantier."
+        },
+        {
+          "t": "7.7-9.6",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid",
+          "texte": "Ma passe. Ton but. De rien."
+        }
+      ],
+      "texte_ecran": "90e · 3-2"
+    },
+    {
+      "n": 13,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PR",
+      "angle": "contre_plongee",
+      "camera": "crash_zoom",
+      "comprendre": "La 4B gagne 3-2 et se qualifie ; Léo renvoie à Victor son mot « figurants ».",
+      "persos": [
+        {
+          "id": "leo",
+          "place": "gauche",
+          "jeu": "passe devant le lévrier sans s'arrêter, regard froid"
+        },
+        {
+          "id": "victor",
+          "place": "droite",
+          "jeu": "figé, pelage en bataille, bouche ouverte"
+        }
+      ],
+      "texte_decor": "au fond, le cube d'écrans orange : « 4B 3 – 2 CHAMBRE 2 · QUALIFIÉE »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le renard passe devant le lévrier sans le regarder",
+          "son": "clameur qui explose"
+        },
+        {
+          "t": "3-6",
+          "action": "le lévrier se retourne vers l'écran, incrédule"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.5",
+          "parle": "leo",
+          "fonction": "riposte",
+          "emotion": "froid, sans s'arrêter",
+          "texte": "Les figurants… se sont bien amusés."
+        },
+        {
+          "t": "2.8-5.2",
+          "parle": "victor",
+          "fonction": "reaction",
+          "emotion": "voix qui casse",
+          "texte": "Trois-deux… contre des figurants ?"
+        }
+      ],
+      "texte_ecran": "4B QUALIFIÉE 🔥"
+    },
+    {
+      "n": 14,
+      "role": "cliff",
+      "duree": 6,
+      "lieu": "arene_bunker",
+      "lumiere": "neon",
+      "cadrage": "PA",
+      "angle": "face",
+      "camera": "travelling_avant",
+      "comprendre": "Romain, surpris pour la première fois de sa vie, veut jouer avec Léo ; Victor a peur de le perdre.",
+      "persos": [
+        {
+          "id": "romain",
+          "place": "gauche",
+          "jeu": "assis dans l'herbe, regarde le renard au loin et sourit pour la première fois"
+        },
+        {
+          "id": "victor",
+          "place": "droite",
+          "jeu": "debout à côté de lui, sourire qui s'efface, blême"
+        },
+        {
+          "id": "leo",
+          "place": "fond",
+          "jeu": "au loin, de dos, rejoint ses coéquipiers"
+        }
+      ],
+      "detail_image": "derrière eux, l'autre moitié de l'arène, gradins qui se vident sous les projecteurs",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le paresseux pointe le renard du doigt en souriant",
+          "son": "foule qui s'éloigne"
+        },
+        {
+          "t": "3-6",
+          "action": "le lévrier baisse les yeux vers lui, la mâchoire serrée",
+          "son": "note grave"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.1-2.9",
+          "parle": "romain",
+          "fonction": "revelation",
+          "emotion": "lent, sourire",
+          "texte": "Lui… il est pas relou. Je le veux avec moi."
+        },
+        {
+          "t": "3.1-5.6",
+          "parle": "victor",
+          "fonction": "riposte",
+          "emotion": "blême, voix serrée",
+          "texte": "Avec toi ? Ton équipe… c'est moi."
+        }
+      ],
+      "texte_ecran": "PARTIE 4 ?"
+    }
+  ],
+  "resume": "45e minute : Romain, génie qui joue depuis six mois, dort sur la pelouse et son équipe mène 2-0. Le matin, Damien a volé le lit de Léo ; le corbeau a annoncé le dernier match : gagner = qualifiés, perdre = tous éliminés. Dans le tunnel, Victor les traite de figurants. Romain marque sans courir, Victor humilie Damien. À la mi-temps, Léo repère la faille de Romain : 2-2. Victor réveille Romain, mais Léo lui prend le ballon et fait la passe à Damien, qui marque et l'insulte. 3-2, qualifiés. Romain, surpris pour la première fois, veut Léo avec lui ; Victor blêmit.",
+  "fin": "Romain, assis dans l'herbe : « Lui… il est pas relou. Je le veux avec moi. » Victor : « Ton équipe… c'est moi. »",
+  "titre_couverture": "Il nous bat en dormant",
+  "legende": "Partie 3 · Il joue au foot depuis six mois, il n'a jamais perdu… et il fait la sieste en plein match 😳",
+  "hashtags": [
+    "#foot",
+    "#animation",
+    "#serie",
+    "#lebunker",
+    "#ia",
+    "#partie3"
+  ],
+  "commentaire_epingle": "Romain doit lâcher Victor pour jouer avec Léo ? ✅ Oui, Léo l'a réveillé / ❌ Non, Victor l'a fait venir",
+  "texte_ecran_final": "PARTIE 4 ?"
+}

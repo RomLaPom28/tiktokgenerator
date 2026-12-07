@@ -1,0 +1,88 @@
+{
+  "empreinte": "ef19519b101b",
+  "date": "2026-12-07",
+  "independant": true,
+  "grille": {
+    "hook": {
+      "note": "valide",
+      "constat": "Plan 1, image de début : lion à crinière dorée tout sourire, photo retournée contre lui, louve grise près d'un berceau voilé, cadre doré vide « L'HÉRITIER », texte « IL VOULAIT UN HÉRITIER DORÉ ». Sans le son, on lit qui veut quoi (un héritier doré) face à qui (une femme grise). À 0,3 s « Pas un poil doré. Tu le fais exprès ? » ferme la question. Aucun spoil : le sourire se fige pendant le plan.",
+      "correction": ""
+    },
+    "raison_rester": {
+      "note": "valide",
+      "constat": "À 10 s la famille est chassée (« Toi et ta meute, dehors ! »), à 20 s la grille se referme sur une mère et un couffin, à 25 s Lucas demande « c'est parce qu'on n'a pas de crinière ? » et l'affiche « CHERCHE UN NEZ » ouvre une issue. L'injustice installe tôt l'attente « il va le regretter ».",
+      "correction": ""
+    },
+    "desir": {
+      "note": "valide",
+      "constat": "Sandrine veut un avenir pour ses petits, visible à l'écran : « Tes enfants dorment dehors ce soir » (plan 2), « On va lui apprendre » (plan 3), « Même avec mes petits ? » (plan 4).",
+      "correction": ""
+    },
+    "conflit": {
+      "note": "valide",
+      "constat": "Préjugé de lignée posé en trois répliques au plan 1 (doré contre gris), concrétisé par la grille qui se referme au plan 2. Aucune ambiguïté sur qui est contre qui, et Régis agit pour une raison à lui (sa lignée, son empire « Crinière »).",
+      "correction": ""
+    },
+    "enjeux_montent": {
+      "note": "valide",
+      "constat": "Rue (20 s) → embauche et accueil de la meute (40 s) → Pot d'or (50 s) → le père ruiné menace les ruches, donc tout ce qu'elle a reconstruit (62 s). Chaque palier ajoute quelque chose à perdre.",
+      "correction": ""
+    },
+    "motivations": {
+      "note": "valide",
+      "constat": "Le mobile de Régis est désormais lié : « Sans un nez, je suis fini. » puis « Elle reviendra… quand il n'y aura plus de miel. » (plan 6) font du sabotage un moyen de la récupérer, et la menace du plan 7 y ajoute la rancune. Mathieu veut sauver sa récolte (ardoise « LIVRAISON DEMAIN : 10 POTS »), Lucas veut comprendre. Seule fragilité : la compréhension de « nez » = parfums de ses shampoings repose sur le flacon « LIQUIDATION » du plan 6 (voir risques).",
+      "correction": ""
+    },
+    "retournements": {
+      "note": "valide",
+      "constat": "Plan 4 : le flair transforme une mère à la rue en employée indispensable, et la meute est accueillie (changement de statut et de lieu). Plan 6 : Régis revient en rôdeur ruiné et rouvre la menace. Les deux ont des conséquences visibles.",
+      "correction": ""
+    },
+    "dialogues": {
+      "note": "a_ameliorer",
+      "constat": "Plan 4 : « Le pelage, je m'en fiche. » répond à une crainte que personne n'a exprimée devant Mathieu (Sandrine n'a rien dit avant 1,8 s). En même temps, l'exploit du flair n'est porté que par des gestes fins (pots poussés, grimace) : la réplique gaspille sa place sur un thème au lieu de rendre l'exploit lisible. Le reste fonctionne : « nez à poubelles » est planté au plan 2, donc r11 au plan 5 est un vrai callback qui sert la chute de Mathieu.",
+      "correction": "Plan 4, r8 : remplacer « Le pelage, je m'en fiche. Ton nez vient de sauver ma récolte. » par « Les yeux fermés, tu as trouvé les trois pourris. Tu commences demain. » : l'exploit du flair devient lisible sans le son, et le contraste avec Régis reste porté par « Je prends toute la meute »."
+    },
+    "scenes_visuelles": {
+      "note": "valide",
+      "constat": "Images fortes et lisibles : cadre vide « L'HÉRITIER » (plan 1), grille dorée qui se referme lentement entre eux (plan 2), affiche jaune sous la pluie et reniflement (plan 3), pots écartés au flair et chapeau à voilette poussé vers elle (plan 4), lion en costume doré déchiré derrière la haie (plan 6), bombe « INSECTICIDE » face aux ruches (plan 7).",
+      "correction": ""
+    },
+    "climax": {
+      "note": "valide",
+      "constat": "Plan 5 : Lucas en tenue de fête, les deux pattes sur le trophée, Sandrine la patte sur sa tête, Mathieu qui lui prend la patte : la meute est au centre du triomphe et « Tu as de l'or dans le nez. Lui, seulement sur la tête. » paie le « nez à poubelles » du plan 2. Pour une partie 1, la vraie confrontation avec Régis est volontairement repoussée. Détail : le bébé du couffin (plans 2-3) n'apparaît plus à la fête, sans gravité.",
+      "correction": ""
+    },
+    "fin": {
+      "note": "valide",
+      "constat": "Plan 7 : bombe secouée face aux ruches, « Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux. » rappelle le hook et coupe avant l'acte : menace claire, envie de voir la partie 2, et le commentaire épinglé (« il faut qu'il paie comment ? ») appelle la réaction.",
+      "correction": ""
+    }
+  },
+  "faiblesses": [
+    {
+      "type": "deja_vu",
+      "gravite": "a_ameliorer",
+      "plans": [1, 2],
+      "constat": "Moteur saturé (revanche_humiliation, déjà utilisé par prodige-34-ans) : après le plan 2, le spectateur devine « elle réussit, il revient ruiné ». C'est le mécanisme gardé exprès de la source (3,4 M vues) et l'angle neuf (le nez méprisé) est maintenant planté à 14 s, mais il n'est pas visible dès la première seconde.",
+      "correction": "Garder le hook (il est fort) et l'assumer dans choix_creatifs (« mécanisme de la source gardé, angle neuf planté au plan 2 »). Pour tester l'angle plus tôt, prendre hooks_alternatifs[2] (« Il l'appelait « nez à poubelles » ») comme légende ou texte de couverture plutôt que de toucher au plan 1."
+    }
+  ],
+  "points_forts": [
+    "Hook lisible sans le son (plan 1) : cadre vide « L'HÉRITIER » + « IL VOULAIT UN HÉRITIER DORÉ » + photo qu'on retourne et sourire qui se fige : le préjugé est compris en une seconde, sans spoil dans l'image de début.",
+    "Plan 2 : « Toi, t'as juste un nez à poubelles » plante la force cachée au moment même de l'humiliation, et la grille qui se referme lentement montre l'injustice au lieu de l'expliquer.",
+    "Plan 3 : « Maman… c'est parce qu'on n'a pas de crinière ? » est la réplique la plus forte, suivie d'un plant visuel (affiche « CHERCHE UN NEZ » + reniflement) qui prépare le plan 4 sans le vendre.",
+    "Double callback qui paie : « Toi et ta meute, dehors ! » (plan 1) → « Je prends toute la meute. » (plan 4) ; « nez à poubelles » (plan 2) → « de l'or dans le nez, lui seulement sur la tête » (plan 5).",
+    "Kicker du plan 7 qui boucle sur le hook (« héritier doré » → « miel doré ») et coupe avant l'acte, avec un mobile désormais relié au plan 6."
+  ],
+  "risques_production": [
+    "Plan 4 : lieux.json (atelier_miellerie) contient toujours l'ardoise « RÉCOLTE : 3 POTS SUR 10 BONS », recopiée mot pour mot dans le prompt image à côté de « Seul texte visible : LIVRAISON DEMAIN : 10 POTS » : deux textes contradictoires, ChatGPT risque d'écrire l'ancien. Remplacer dans lieux.json par « ardoise « LIVRAISON DEMAIN : 10 POTS » au mur ».",
+    "Plan 6 : PE + zoom, le flacon « CRINIÈRE » barré « LIQUIDATION » à ses pieds sera minuscule ; c'est pourtant lui qui dit pourquoi il lui faut « un nez ». Le mettre dans sa patte libre, étiquette face caméra, ou passer en PA.",
+    "Plan 3 : cadrage GP sur deux visages + affiche à lire sur la vitre mouillée : l'affiche risque de sortir du cadre ou d'être floue. Image de début en PR, affiche nette entre les deux têtes, pluie seulement derrière la vitre.",
+    "Plan 2 : couffin voilé tenu par la mère pendant la dispute : conforme seulement si aucun bébé n'est visible ; préciser « couffin fermé, voile rabattu, aucun bébé visible » dans le prompt.",
+    "Plan 4 : trois personnages, un pot tenu et goûté du bout de la griffe, chapeau poussé sur la table : petits objets, Grok peut confondre les pots. Seul Mathieu bouge ; garder les trois pots écartés bien séparés dans l'image de début.",
+    "Plan 7 : étiquette « INSECTICIDE » sur une bombe secouée près du visage : texte qui bouge = déformé ; ne compter dessus que dans l'image de début."
+  ],
+  "verdict": "solide",
+  "resume": "Plus grande force : une injustice comprise en images (cadre « L'HÉRITIER » vide, grille qui se referme) et deux callbacks qui paient (« la meute », « nez à poubelles » → « or dans le nez »). Plus gros risque : la lisibilité de détails qui portent le sens (exploit du flair au plan 4, flacon « LIQUIDATION » au plan 6) et l'ancienne ardoise restée dans lieux.json."
+}

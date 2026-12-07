@@ -13,3 +13,7 @@ __pycache__/
 
 # Claude local
 .claude/settings.local.json
+
+# Analyse à l aveugle : paquets (images lourdes) et verrou du garde
+aveugle/paquets/
+aveugle/ACTIF

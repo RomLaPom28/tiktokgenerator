@@ -1,0 +1,52 @@
+[
+  {
+    "numero": 1,
+    "titre": "Pas un poil doré",
+    "format": "chute et renaissance",
+    "accroche_type": "injustice",
+    "cliff_type": "menace",
+    "centre": "sandrine",
+    "lieu_principal": "salon_heritier",
+    "lieux": [
+      "abribus",
+      "atelier_miellerie",
+      "porte_manoir",
+      "rucher",
+      "salon_heritier",
+      "terrasse_miellerie"
+    ],
+    "fils_avances": [
+      "lignee_doree",
+      "flair_sandrine",
+      "ruine_regis"
+    ],
+    "revele": [
+      "flair_sandrine"
+    ],
+    "temps_parole": {
+      "regis": 5,
+      "sandrine": 6,
+      "mathieu": 3,
+      "lucas": 1
+    },
+    "repliques": [
+      "Montre-moi mon lion.",
+      "Il s'appelle Lucas.",
+      "Ça ? Ça n'a même pas de crinière.",
+      "C'est ton fils, Régis.",
+      "Mon fils aurait été doré. Dehors, toi, ton chiot et ton nez de chien.",
+      "Gris comme moi… Tant mieux.",
+      "Un nez, hein ? Vas-y.",
+      "Celui-là. Il a tourné.",
+      "Personne l'avait senti. Tu commences demain.",
+      "J'ai un petit…",
+      "Alors on sera trois.",
+      "Doré !",
+      "Son premier mot.",
+      "C'était moi, le doré.",
+      "Pas d'héritier doré ? Alors pas de miel doré."
+    ],
+    "resume": "Au manoir, Régis tient une petite couronne d'or pour son héritier. Sandrine lui présente Lucas : un louveteau tout gris. La couronne tombe. « Ça n'a même pas de crinière. » Il les met dehors, la porte dorée se ferme sous la pluie. À l'abribus, Sandrine sèche l'oreille de Lucas — « Gris comme moi. Tant mieux. » — et sent une affiche : une miellerie cherche un nez. Chez Mathieu, l'ours apiculteur, elle trouve les yeux fermés le pot de miel gâté : il l'embauche, « Alors on sera trois ». Un an plus tard, leur miel gagne le Pot d'or et Lucas dit son premier mot : « Doré ! » Derrière la haie, Régis ruiné lève une bombe d'insecticide vers les ruches.",
+    "fin": "Régis, devant les ruches, lève une bombe d'insecticide : « Pas d'héritier doré ? Alors pas de miel doré. »"
+  }
+]

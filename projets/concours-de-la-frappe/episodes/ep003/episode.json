@@ -1,0 +1,737 @@
+{
+  "numero": 3,
+  "titre": "La finale",
+  "format": "révélation en cascade",
+  "accroche_type": "cri",
+  "cliff_type": "fin ouverte au vote",
+  "centre": "maxime",
+  "texte_accroche": "Son ballon de finale est en béton",
+  "question_milieu": {
+    "plan": 5,
+    "texte": "Il bat les 238 ? 🐭 oui / 🦏 non"
+  },
+  "vote_question": "Quel concours ensuite ?",
+  "moteur": {
+    "desir": "Tom veut gagner les 10 M€ de la finale pour quitter le chantier.",
+    "injustice": "Maxime a fait remplacer son ballon par un ballon en béton de 20 kilos et se moque du « maigre » et de son « caillou ».",
+    "antagoniste": "Maxime, rhinocéros champion invaincu qui triche.",
+    "enjeu_chiffre": "10 000 000 € ; 238 km/h à battre ; record du radar 250 ; ballon de 20 kilos ; 412 km/h.",
+    "force_cachee": "Tom tape le ballon en béton « normal » : il explose, le radar affiche ERREUR puis 412 km/h.",
+    "payoff": "Maxime se trahit lui-même (« avec un ballon en béton ?! ») et Léa lui renvoie la question : disqualifié. Le « maigre » gagne.",
+    "callback": "maigre",
+    "kicker": "Fini le chantier… et une affiche « Concours du gardien · 20 000 000 € »."
+  },
+  "fils_avances": [
+    "ballon_beton",
+    "radar_limite",
+    "moqueurs",
+    "maxime_comprend"
+  ],
+  "revele": [],
+  "reprend": "Reprend « Mets celui en béton » de la partie 2. Vote non tranché : Léa prévient Tom, dès la 1re réplique.",
+  "resume": "Léa prévient Tom : son ballon de finale est en béton. Maxime frappe à 238 km/h. Tom tape le ballon en béton « normal » : il explose, radar ERREUR puis 412 km/h. Maxime se trahit (« avec un ballon en béton ?! »), Léa le confond, il est disqualifié. Au chantier, Tom et Jules : « Fini le chantier, frérot ! », puis une affiche : Concours du gardien, 20 M€.",
+  "fin": "Au chantier, Tom et Jules découvrent l'affiche « Concours du gardien · 20 000 000 € » : « Wesh… vingt millions ? »",
+  "recettes_utilisees": [
+    "Partie N+1 = payoff de la fin de N dans les 5 premières secondes",
+    "Le méchant puni par sa propre arme (il se trahit)",
+    "Boucle finale sur la vie d'avant (fini le chantier)",
+    "Présentateur-arbitre avec micro",
+    "Gros chiffre lisible à l'écran",
+    "Héros en décalage comique",
+    "Demander au public le prochain concours"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "role": "accroche",
+      "duree": 6,
+      "lieu": "couloir_stade",
+      "lumiere": "neon",
+      "cadrage": "GP",
+      "angle": "face",
+      "camera": "epaule",
+      "persos": [
+        {
+          "id": "lea",
+          "jeu": "accourt essoufflée, aile tendue vers Tom, lunettes de travers, yeux paniqués"
+        },
+        {
+          "id": "tom",
+          "jeu": "croque un sandwich, tourne la tête vers elle, l'air paisible"
+        },
+        {
+          "id": "jules",
+          "jeu": "derrière Tom, gros sandwich à la patte, sourcils levés"
+        }
+      ],
+      "texte_decor": "affiche au mur : « GRANDE FINALE · 10 000 000 € »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "Léa déboule en courant dans le couloir",
+          "camera": "epaule",
+          "son": "pas précipités, talons qui claquent"
+        },
+        {
+          "t": "3-6",
+          "action": "Jules s'étouffe avec son sandwich, Tom continue de mâcher tranquillement",
+          "camera": "whip_pan",
+          "son": "toux étranglée"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.9",
+          "parle": "lea",
+          "emotion": "paniquée, essoufflée",
+          "texte": "Tom ! Ton ballon de la finale est en béton !",
+          "fonction": "revelation"
+        },
+        {
+          "t": "3.0-4.5",
+          "parle": "tom",
+          "emotion": "tranquille, bouche pleine",
+          "texte": "Ah. C'est lourd, le béton ?",
+          "fonction": "reaction"
+        },
+        {
+          "t": "4.6-5.8",
+          "parle": "jules",
+          "emotion": "s'étrangle",
+          "texte": "Frérot, vingt kilos !",
+          "fonction": "reaction"
+        }
+      ],
+      "texte_ecran": "BALLON EN BÉTON 😱"
+    },
+    {
+      "n": 2,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "stade_frappe",
+      "lumiere": "fete",
+      "cadrage": "PE",
+      "angle": "plongee",
+      "camera": "plongee_drone",
+      "persos": [
+        {
+          "id": "christophe",
+          "jeu": "au centre de l'arène, micro doré levé au ciel"
+        },
+        {
+          "id": "maxime",
+          "jeu": "immense, se penche vers Tom avec un sourire mauvais"
+        },
+        {
+          "id": "tom",
+          "jeu": "minuscule, finit son sandwich, pas impressionné"
+        }
+      ],
+      "texte_decor": "écran géant : « GRANDE FINALE · TOM CONTRE MAXIME · 10 000 000 € »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "plongée sur l'arène pleine, Christophe lève le micro",
+          "camera": "plongee_drone",
+          "son": "foule en délire"
+        },
+        {
+          "t": "3-6",
+          "action": "Maxime se penche vers Tom",
+          "camera": "crash_zoom",
+          "son": "souffle de naseaux"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "parle": "christophe",
+          "emotion": "tonitruant",
+          "texte": "Grande finale ! Dix millions en jeu !",
+          "fonction": "revelation"
+        },
+        {
+          "t": "2.4-4.2",
+          "parle": "maxime",
+          "emotion": "glacial",
+          "texte": "Plus d'excuse ce soir, le maigre.",
+          "fonction": "attaque"
+        },
+        {
+          "t": "4.4-5.8",
+          "parle": "tom",
+          "emotion": "tranquille",
+          "texte": "J'en ai jamais eu.",
+          "fonction": "riposte"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "stade_frappe",
+      "lumiere": "fete",
+      "cadrage": "PA",
+      "angle": "contre_plongee",
+      "camera": "ralenti",
+      "persos": [
+        {
+          "id": "maxime",
+          "jeu": "devant un ballon blanc normal, prend un élan énorme, jambe tirée loin en arrière, regard de tueur"
+        },
+        {
+          "id": "christophe",
+          "jeu": "sur le côté, micro serré contre lui, retient son souffle"
+        }
+      ],
+      "detail_image": "le radar géant au-dessus du but est éteint",
+      "fin": {
+        "cadrage": "GP",
+        "texte_decor": "radar géant : « 238 KM/H » en vert",
+        "persos": [
+          {
+            "id": "maxime",
+            "jeu": "pied reposé, bras levés vers la foule, sourire triomphant"
+          },
+          {
+            "id": "christophe",
+            "jeu": "hurle dans son micro, yeux exorbités"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "Maxime prend son élan, la foule retient son souffle",
+          "son": "silence tendu"
+        },
+        {
+          "t": "3-5",
+          "action": "Maxime frappe de toutes ses forces",
+          "camera": "ralenti",
+          "son": "BOUM, filet qui claque"
+        },
+        {
+          "t": "5-7",
+          "action": "le radar s'allume et affiche 238",
+          "camera": "crash_zoom",
+          "son": "bip du radar"
+        },
+        {
+          "t": "7-10",
+          "action": "Maxime lève les bras, la foule explose",
+          "camera": "secousse",
+          "son": "foule en délire"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-1.9",
+          "parle": "maxime",
+          "emotion": "menaçant",
+          "texte": "Regarde bien, le maigre.",
+          "fonction": "attaque"
+        },
+        {
+          "t": "2.2-3.4",
+          "parle": "christophe",
+          "emotion": "souffle coupé",
+          "texte": "Quelle frappe !",
+          "fonction": "reaction"
+        },
+        {
+          "t": "3.6-5.0",
+          "parle": "christophe",
+          "emotion": "tendu",
+          "texte": "Le radar s'allume…",
+          "fonction": "reaction"
+        },
+        {
+          "t": "5.2-7.4",
+          "parle": "christophe",
+          "emotion": "hurle",
+          "texte": "238 km/h ! Presque le record !",
+          "fonction": "revelation"
+        },
+        {
+          "t": "7.8-9.6",
+          "parle": "maxime",
+          "emotion": "triomphant",
+          "texte": "À toi, le maigre.",
+          "fonction": "menace"
+        }
+      ],
+      "texte_ecran": "238 KM/H"
+    },
+    {
+      "n": 4,
+      "role": "developpement",
+      "duree": 6,
+      "lieu": "banc_candidats",
+      "lumiere": "fete",
+      "cadrage": "GP",
+      "angle": "debullee",
+      "camera": "fixe",
+      "persos": [
+        {
+          "id": "maxime",
+          "jeu": "penché sur Tom, tapote du doigt le ballon gris posé sur le banc, sourire mauvais"
+        },
+        {
+          "id": "tom",
+          "jeu": "assis, la patte posée sur le ballon gris, tranquille"
+        }
+      ],
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "Maxime tapote le ballon gris, il sonne comme une pierre",
+          "son": "« tonk tonk » de pierre"
+        },
+        {
+          "t": "3-6",
+          "action": "Tom sourit, Maxime éclate de rire",
+          "camera": "crash_zoom",
+          "son": "rire grave"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "parle": "maxime",
+          "emotion": "moqueur",
+          "texte": "238. Avec ton caillou, tu fais 50.",
+          "fonction": "attaque"
+        },
+        {
+          "t": "2.4-3.4",
+          "parle": "tom",
+          "emotion": "tranquille",
+          "texte": "On parie ?",
+          "fonction": "riposte"
+        },
+        {
+          "t": "3.6-5.6",
+          "parle": "maxime",
+          "emotion": "rit",
+          "texte": "Ha ! Je parie tout.",
+          "fonction": "reaction"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": "temoin",
+      "duree": 6,
+      "lieu": "zone_tir",
+      "lumiere": "fete",
+      "cadrage": "PR",
+      "angle": "face",
+      "camera": "travelling_avant",
+      "persos": [
+        {
+          "id": "tom",
+          "jeu": "porte sous le bras un ballon gris trop gros pour lui, s'approche tranquillement de la ligne dorée"
+        },
+        {
+          "id": "jules",
+          "jeu": "derrière le grillage de la tribune, sandwich à la patte, inquiet"
+        }
+      ],
+      "detail_image": "le radar géant au-dessus du but est éteint",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "Tom pose le ballon gris sur la ligne, le sol se fissure dessous",
+          "camera": "secousse",
+          "son": "BOUM sourd, craquement"
+        },
+        {
+          "t": "3-6",
+          "action": "la foule retient son souffle, Jules se mord les doigts",
+          "camera": "whip_pan",
+          "son": "silence total"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "1.0-2.6",
+          "parle": "jules",
+          "emotion": "choqué",
+          "texte": "Frérot, le sol a craqué !",
+          "fonction": "attaque"
+        },
+        {
+          "t": "2.8-4.4",
+          "parle": "tom",
+          "emotion": "tranquille",
+          "texte": "C'est rien. Il est juste lourd.",
+          "fonction": "riposte"
+        },
+        {
+          "t": "4.6-5.8",
+          "parle": "jules",
+          "emotion": "hurle",
+          "texte": "Vas-y, frérot !",
+          "fonction": "reaction"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "developpement",
+      "duree": 10,
+      "lieu": "stade_frappe",
+      "lumiere": "fete",
+      "cadrage": "PT",
+      "angle": "dos",
+      "camera": "travelling_lateral",
+      "persos": [
+        {
+          "id": "tom",
+          "jeu": "de dos, minuscule, face au ballon gris, recule d'un tout petit pas, aucun élan"
+        },
+        {
+          "id": "christophe",
+          "jeu": "sur le côté, micro tendu, yeux plissés"
+        }
+      ],
+      "texte_decor": "radar géant au-dessus du but : « À BATTRE : 238 KM/H »",
+      "fin": {
+        "cadrage": "GP",
+        "texte_decor": "radar géant : « ERREUR » en rouge clignotant",
+        "detail_image": "derrière, le filet du but est déchiré et plein de morceaux de béton gris",
+        "persos": [
+          {
+            "id": "tom",
+            "jeu": "pied reposé, se gratte l'oreille, l'air de rien"
+          },
+          {
+            "id": "christophe",
+            "jeu": "bouche grande ouverte, micro qui lui tombe des pattes"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "silence total, Tom recule d'un tout petit pas",
+          "son": "une mouche qui vole"
+        },
+        {
+          "t": "3-5",
+          "action": "Tom touche le ballon du bout du pied",
+          "camera": "ralenti",
+          "son": "BOUM énorme"
+        },
+        {
+          "t": "5-7",
+          "action": "le ballon explose en morceaux dans le filet qui se déchire",
+          "camera": "secousse",
+          "son": "fracas de béton"
+        },
+        {
+          "t": "7-10",
+          "action": "le radar grésille et affiche ERREUR",
+          "camera": "crash_zoom",
+          "son": "alarme qui sonne"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-1.9",
+          "parle": "christophe",
+          "emotion": "chuchote",
+          "texte": "Silence dans le stade…",
+          "fonction": "reaction"
+        },
+        {
+          "t": "2.1-3.4",
+          "parle": "tom",
+          "emotion": "tranquille",
+          "texte": "Je tape normal, cette fois.",
+          "fonction": "promesse"
+        },
+        {
+          "t": "4.8-6.2",
+          "parle": "christophe",
+          "emotion": "sidéré",
+          "texte": "Le ballon… a explosé ?!",
+          "fonction": "reaction"
+        },
+        {
+          "t": "7.2-8.6",
+          "parle": "christophe",
+          "emotion": "hurle",
+          "texte": "ERREUR ?!",
+          "fonction": "reaction"
+        }
+      ],
+      "texte_ecran": "ERREUR ?!"
+    },
+    {
+      "n": 7,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "stade_frappe",
+      "lumiere": "fete",
+      "cadrage": "PE",
+      "angle": "dos",
+      "camera": "crash_zoom",
+      "persos": [
+        {
+          "id": "christophe",
+          "jeu": "de dos, micro à la main, fixe le radar qui grésille"
+        },
+        {
+          "id": "maxime",
+          "jeu": "de dos à côté de lui, se tient la tête à deux mains"
+        },
+        {
+          "id": "tom",
+          "jeu": "minuscule entre eux, de dos, les pattes dans les poches"
+        }
+      ],
+      "texte_decor": "radar géant : « ERREUR » en rouge",
+      "fin": {
+        "cadrage": "GP",
+        "texte_decor": "radar géant : « 412 KM/H » en lettres de feu",
+        "persos": [
+          {
+            "id": "maxime",
+            "jeu": "face à nous, mâchoire tombée, larmes qui montent"
+          },
+          {
+            "id": "tom",
+            "jeu": "à côté de lui, petit sourire tranquille"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le radar grésille puis se rallume",
+          "son": "bip bip bip"
+        },
+        {
+          "t": "3-5",
+          "action": "les chiffres défilent à toute vitesse",
+          "camera": "crash_zoom",
+          "son": "roulement de tambour"
+        },
+        {
+          "t": "5-7",
+          "action": "le radar s'arrête sur 412, la foule hurle",
+          "camera": "zoom_dramatique",
+          "son": "explosion de la foule"
+        },
+        {
+          "t": "7-10",
+          "action": "Maxime se retourne, effondré, Tom sourit",
+          "camera": "travelling_avant"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-1.9",
+          "parle": "christophe",
+          "emotion": "tendu",
+          "texte": "Le radar redémarre…",
+          "fonction": "reaction"
+        },
+        {
+          "t": "2.2-3.8",
+          "parle": "maxime",
+          "emotion": "panique",
+          "texte": "C'est impossible…",
+          "fonction": "reaction"
+        },
+        {
+          "t": "5.2-6.8",
+          "parle": "christophe",
+          "emotion": "hurle",
+          "texte": "Quatre cent douze… km/h ?!",
+          "fonction": "revelation"
+        },
+        {
+          "t": "7.0-8.6",
+          "parle": "maxime",
+          "emotion": "crie sans réfléchir",
+          "texte": "Avec un ballon en béton ?!",
+          "fonction": "aveu"
+        }
+      ],
+      "texte_ecran": "412 KM/H"
+    },
+    {
+      "n": 8,
+      "role": "climax",
+      "duree": 6,
+      "lieu": "stade_frappe",
+      "lumiere": "fete",
+      "cadrage": "TGP",
+      "angle": "face",
+      "camera": "whip_pan",
+      "persos": [
+        {
+          "id": "maxime",
+          "jeu": "visage en sueur, yeux exorbités, comprend ce qu'il vient de dire"
+        },
+        {
+          "id": "lea",
+          "jeu": "en amorce, brandit un morceau de béton gris, regard sévère par-dessus ses lunettes"
+        },
+        {
+          "id": "christophe",
+          "jeu": "derrière, siffle dans son sifflet doré"
+        }
+      ],
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "Léa brandit le morceau de béton sous le nez de Maxime",
+          "camera": "whip_pan",
+          "son": "« ohhh » de la foule"
+        },
+        {
+          "t": "3-6",
+          "action": "Christophe siffle, Maxime s'effondre à genoux",
+          "camera": "secousse",
+          "son": "coup de sifflet"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.2-2.2",
+          "parle": "lea",
+          "emotion": "glaciale",
+          "texte": "Comment tu sais qu'il est en béton ?",
+          "fonction": "attaque"
+        },
+        {
+          "t": "2.4-3.4",
+          "parle": "maxime",
+          "emotion": "bafouille",
+          "texte": "Je… euh…",
+          "fonction": "riposte"
+        },
+        {
+          "t": "3.6-5.0",
+          "parle": "christophe",
+          "emotion": "solennel",
+          "texte": "Maxime, disqualifié !",
+          "fonction": "revelation"
+        }
+      ],
+      "texte_ecran": "DISQUALIFIÉ"
+    },
+    {
+      "n": 9,
+      "role": "cliff",
+      "duree": 10,
+      "lieu": "chantier",
+      "lumiere": "fin_journee",
+      "cadrage": "PA",
+      "angle": "face",
+      "camera": "travelling_arriere",
+      "persos": [
+        {
+          "id": "tom",
+          "jeu": "au milieu du chantier, tient un chèque géant deux fois plus grand que lui"
+        },
+        {
+          "id": "jules",
+          "jeu": "à côté, larmes de joie, casque de chantier à la main"
+        }
+      ],
+      "texte_decor": "chèque géant : « 10 000 000 € · TOM »",
+      "fin": {
+        "cadrage": "PE",
+        "texte_decor": "affiche neuve collée sur la palissade du chantier : « CONCOURS DU GARDIEN · 20 000 000 € »",
+        "persos": [
+          {
+            "id": "tom",
+            "jeu": "se retourne vers la palissade, oreilles dressées"
+          },
+          {
+            "id": "jules",
+            "jeu": "se retourne aussi, bouche grande ouverte"
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "les ouvriers applaudissent Tom et Jules",
+          "son": "applaudissements, bétonnière"
+        },
+        {
+          "t": "3-5",
+          "action": "Jules lance son casque en l'air",
+          "camera": "whip_pan",
+          "son": "whoosh"
+        },
+        {
+          "t": "5-7",
+          "action": "Tom lance le sien, trop fort : le casque disparaît dans le ciel",
+          "camera": "ralenti",
+          "son": "« piouuu » puis « ding » très loin"
+        },
+        {
+          "t": "7-10",
+          "action": "ils se retournent vers une affiche neuve sur la palissade",
+          "camera": "travelling_arriere",
+          "son": "petit « ding »"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-2.3",
+          "parle": "jules",
+          "emotion": "en larmes de joie",
+          "texte": "Dix millions, frérot. Dix millions !",
+          "fonction": "reaction"
+        },
+        {
+          "t": "2.5-4.3",
+          "parle": "tom",
+          "emotion": "sincèrement naïf",
+          "texte": "On retourne bosser lundi ?",
+          "fonction": "reaction"
+        },
+        {
+          "t": "4.5-6.3",
+          "parle": "jules",
+          "emotion": "lance son casque",
+          "texte": "Fini le chantier, frérot !",
+          "fonction": "riposte"
+        },
+        {
+          "t": "7.4-8.8",
+          "parle": "tom",
+          "emotion": "les yeux ronds",
+          "texte": "Wesh… vingt millions ?",
+          "fonction": "revelation"
+        }
+      ],
+      "texte_ecran": "QUEL CONCOURS ENSUITE ?"
+    }
+  ],
+  "titre_couverture": "412 KM/H AVEC UN BALLON EN BÉTON",
+  "legende": "La finale à 10 millions… avec un ballon en béton de 20 kilos 😳 Partie 3 (fin)",
+  "hashtags": [
+    "#partie3",
+    "#foot",
+    "#concours",
+    "#histoire",
+    "#animation",
+    "#ia"
+  ],
+  "commentaire_epingle": "Quel concours ensuite ? 🧤 gardien / ⚽ jongles",
+  "hooks_alternatifs": [
+    "Ton ballon de finale pèse 20 kilos. Il est en béton.",
+    "Il va taper la finale à 10 millions avec un ballon en béton.",
+    "Le champion a triché. Le petit s'en fiche."
+  ]
+}

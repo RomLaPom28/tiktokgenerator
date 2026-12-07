@@ -1,0 +1,2 @@
+﻿code,id,analyste,grille,validation,duree_s,hook_types,structure,fin,sequences,dialogues,personnages,mecaniques,fichier
+V01,local-01,claude-opus-5-5,3.0.0,a_valider,6.04,provocation|promesse_recompense|conflit_immediat,aucune_claire,coupure_brutale,4,3,4,epreuve_verdict|proposition:enjeu_en_banderole|coupure_avant_payoff,3.0.0__claude-opus-5-5__2026-12-06.json

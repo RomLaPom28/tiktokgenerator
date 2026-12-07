@@ -1,0 +1,106 @@
+{
+  "source": {
+    "id": "7637545193796799758",
+    "lien": "https://www.tiktok.com/@angry.meal/video/7637545193796799758",
+    "compte": "angry.meal",
+    "vues": 3400000,
+    "taux_likes": 6.11,
+    "duree": 100.6,
+    "plans": 18,
+    "langue": "anglais",
+    "stats": "relevées sur le lien le 2026-12-07 (3,4 M vues, 207 600 likes, 809 commentaires, 18 100 partages)"
+  },
+  "personnages": [
+    {"id": "pere", "nom_source": "(le père, sans prénom)", "animal_ou_fruit": "raisin violet", "role": "mechant", "look": "homme à tête de grappe de raisin violet foncé, costume violet trois pièces ; en fin de vidéo costume violet déchiré et taché, pancarte en carton", "voix": "grave, méprisante, hurlée ; puis suppliante et brisée", "caractere": "obsédé par sa lignée violette, rejette femme et enfants pour leur couleur, finit ruiné", "nb_repliques": 9, "plans": [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 15]},
+    {"id": "mere", "nom_source": "(la mère, sans prénom)", "animal_ou_fruit": "raisin vert", "role": "heros", "look": "femme à tête de grappe de raisin vert clair, robe lavande salie au début, puis robe de soirée verte satinée et tailleur vert", "voix": "douce, blessée puis assurée et cinglante", "caractere": "mère courage rejetée, se croit sans valeur, devient la star d'un vignoble", "nb_repliques": 8, "plans": [1, 2, 3, 4, 8, 9, 11, 13, 14, 16]},
+    {"id": "enfants", "nom_source": "(les enfants, sans prénom)", "animal_ou_fruit": "raisins verts", "role": "allie", "look": "deux petits raisins verts + un bébé emmailloté ; en fin, uniformes d'école chic", "voix": "voix d'enfant naïve", "caractere": "innocents, voix de la vérité (question sur la couleur, dénonciation du père, « mon nouveau papa »)", "nb_repliques": 3, "plans": [1, 2, 3, 8, 13]},
+    {"id": "cerise", "nom_source": "(le propriétaire du vignoble, sans prénom)", "animal_ou_fruit": "cerise rouge", "role": "allie", "look": "homme à tête de cerise rouge brillante avec queue et feuille, costume blanc, cravate rouge", "voix": "chaleureuse, protectrice", "caractere": "riche propriétaire bienveillant, ne juge pas la couleur, embauche puis épouse la mère", "nb_repliques": 5, "plans": [3, 4, 5, 10, 11, 13, 14, 16, 17, 18]},
+    {"id": "vigile", "nom_source": "(le vigile)", "animal_ou_fruit": "ananas", "role": "temoin", "look": "homme-ananas en costume noir, lunettes noires, oreillette", "voix": "sèche", "caractere": "sécurité de la fête, attrape le père et le jette à la poubelle", "nb_repliques": 1, "plans": [8, 10, 11, 12]}
+  ],
+  "decors": [
+    {"id": "maternite", "desc": "chambre de maternité luxueuse, cadre « Welcome Little One », bouquet de fleurs", "plans": [1], "textes_lisibles": ["Welcome Little One"]},
+    {"id": "perron", "desc": "perron en marbre d'un palais, pluie, boue, valises violettes jetées, feuilles vertes au sol", "plans": [2], "textes_lisibles": []},
+    {"id": "bureau_vignoble", "desc": "bureau vitré en hauteur sur une ville, logo du vignoble, contrat et clés tendus", "plans": [3], "textes_lisibles": ["nom du vignoble", "CONTRACT"]},
+    {"id": "jardin_villa", "desc": "villa luxueuse, fontaine, enfants qui jouent dans l'eau, voiture de sport", "plans": [4], "textes_lisibles": []},
+    {"id": "fete_vignoble", "desc": "fête des vendanges dans le vignoble, statue, guirlandes, foule de raisins violets en smoking, pancarte de prix « Grand Harvest Award »", "plans": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "textes_lisibles": ["Grand Harvest Award", "étiquette du flacon de poison"]},
+    {"id": "rue", "desc": "trottoir devant une affiche géante lumineuse du nouveau couple, père assis avec pancarte de mendiant", "plans": [15], "textes_lisibles": ["WILL WORK FOR JUICE", "slogan de l'affiche"]},
+    {"id": "terrasse_fontaine", "desc": "terrasse de la villa devant une fontaine, en plein jour", "plans": [16, 17, 18], "textes_lisibles": []}
+  ],
+  "noms_a_eviter": ["Red Cherry", "Red Cherry Vineyard", "Vine-Bane", "Grand Harvest Award", "Welcome Little One", "Will work for juice"],
+  "repliques": [
+    {"r": "r1", "t": "0.0-3.7", "plan": 1, "qui": "pere", "fonction": "attaque", "texte": "Another green one? I demanded a purple heir to lead my empire!"},
+    {"r": "r2", "t": "3.8-4.8", "plan": 1, "qui": "mere", "fonction": "riposte", "texte": "He's your son! He's-"},
+    {"r": "r3", "t": "4.8-7.6", "plan": 1, "qui": "pere", "fonction": "menace", "texte": "He is a weed! You are all garbage! Get out of my sight!"},
+    {"r": "r4", "t": "9.8-13.3", "plan": 2, "qui": "mere", "fonction": "riposte", "texte": "You are abandoning your own flesh and blood over a color?"},
+    {"r": "r5", "t": "13.7-16.4", "plan": 2, "qui": "pere", "fonction": "attaque", "texte": "My blood is royal purple. Yours is just sour."},
+    {"r": "r6", "t": "19.1-20.9", "plan": 3, "qui": "enfants", "fonction": "info", "texte": "Mommy, is it because we are green?"},
+    {"r": "r7", "t": "21.7-25.9", "plan": 3, "qui": "mere", "fonction": "promesse", "texte": "No, my darling. It's because he is blind. But we will show him."},
+    {"r": "r8", "t": "28.0-32.0", "plan": 3, "qui": "cerise", "fonction": "revelation", "texte": "The color of the skin doesn't matter. It's the sweetness of the soul. Welcome to the team."},
+    {"r": "r9", "t": "32.8-34.2", "plan": 3, "qui": "mere", "fonction": "reaction", "texte": "You're giving us a chance?"},
+    {"r": "r10", "t": "34.8-36.2", "plan": 3, "qui": "cerise", "fonction": "promesse", "texte": "I'm giving you a future."},
+    {"r": "r11", "t": "37.2-39.5", "plan": 4, "qui": "mere", "fonction": "aveu", "texte": "To think I once believed I was worthless."},
+    {"r": "r12", "t": "40.0-43.2", "plan": 4, "qui": "cerise", "fonction": "riposte", "texte": "You were always a diamond, my love. He was just a stone."},
+    {"r": "r13", "t": "45.3-47.9", "plan": 4, "qui": "pere", "fonction": "aveu", "texte": "My vineyard is drying up, I need a partner."},
+    {"r": "r14", "t": "48.7-50.0", "plan": 4, "qui": "pere", "fonction": "aveu", "texte": "I need her."},
+    {"r": "r15", "t": "53.7-57.0", "plan": 7, "qui": "pere", "fonction": "menace", "texte": "If I can't have a purple legacy, no one will have a green one!"},
+    {"r": "r16", "t": "57.1-59.5", "plan": 8, "qui": "enfants", "fonction": "revelation", "texte": "Look, Mommy! The mean purple man is back!"},
+    {"r": "r17", "t": "60.5-62.6", "plan": 9, "qui": "mere", "fonction": "attaque", "texte": "How dare you ruin our celebration!"},
+    {"r": "r18", "t": "63.2-64.5", "plan": 10, "qui": "cerise", "fonction": "attaque", "texte": "Disgraceful! Get him out!"},
+    {"r": "r19", "t": "65.2-69.0", "plan": 11, "qui": "pere", "fonction": "aveu", "texte": "Please! I was wrong! Look at how strong the boys are! Let me back in!"},
+    {"r": "r20", "t": "69.7-72.7", "plan": 11, "qui": "mere", "fonction": "riposte", "texte": "You didn't want green when they were hungry. Don't seek green now that I'm rich."},
+    {"r": "r21", "t": "73.9-75.8", "plan": 12, "qui": "pere", "fonction": "reaction", "texte": "I'm the king! I'm the purple king!"},
+    {"r": "r22", "t": "77.5-79.6", "plan": 12, "qui": "vigile", "fonction": "attaque", "texte": "You're just a rot in the bin now."},
+    {"r": "r23", "t": "81.9-82.6", "plan": 13, "qui": "enfants", "fonction": "info", "texte": "My new daddy."},
+    {"r": "r24", "t": "83.0-84.9", "plan": 14, "qui": "mere", "fonction": "reaction", "texte": "He loves you too, my little emerald."},
+    {"r": "r25", "t": "87.3-90.7", "plan": 15, "qui": "pere", "fonction": "aveu", "texte": "I wanted a purple sun, but I ended up with a gray life."},
+    {"r": "r26", "t": "92.2-95.6", "plan": 16, "qui": "mere", "fonction": "revelation", "texte": "I'm pregnant again, and this time it's a purple-red hybrid."},
+    {"r": "r27", "t": "95.6-98.5", "plan": 17, "qui": "cerise", "fonction": "reaction", "texte": "He would have hated how beautiful it is."}
+  ],
+  "temps_forts": [
+    {"t": 0.0, "type": "accroche", "quoi": "le père découvre le nouveau-né vert dans le lit de maternité et hurle : il voulait un héritier violet"},
+    {"t": 4.8, "type": "injustice", "quoi": "il traite son fils de mauvaise herbe et chasse toute la famille"},
+    {"t": 10.1, "type": "humiliation", "quoi": "mère et enfants dans la boue au pied du palais, valises jetées ; « mon sang est royal, le tien est aigre »"},
+    {"t": 19.1, "type": "injustice", "quoi": "l'enfant demande si c'est parce qu'ils sont verts (émotion maximale)"},
+    {"t": 28.0, "type": "retournement", "quoi": "un riche propriétaire de vignoble l'embauche : la couleur ne compte pas"},
+    {"t": 37.0, "type": "payoff", "quoi": "la famille vit dans le luxe ; « tu as toujours été un diamant, lui n'était qu'une pierre »"},
+    {"t": 45.3, "type": "revelation", "quoi": "le père, ruiné, épie la fête : son vignoble meurt, il a besoin d'elle"},
+    {"t": 53.7, "type": "cliff", "quoi": "il sort un flacon de poison : si sa lignée meurt, la leur aussi"},
+    {"t": 57.1, "type": "retournement", "quoi": "l'enfant le repère, le vigile l'attrape"},
+    {"t": 65.2, "type": "humiliation", "quoi": "à genoux, il supplie ; elle : « tu ne voulais pas du vert quand ils avaient faim »"},
+    {"t": 73.9, "type": "payoff", "quoi": "il hurle qu'il est le roi pendant qu'on le jette dans une poubelle"},
+    {"t": 80.8, "type": "payoff", "quoi": "« mon nouveau papa » : famille réunie autour de la cerise"},
+    {"t": 86.7, "type": "payoff", "quoi": "le père mendie sous l'affiche géante du nouveau couple"},
+    {"t": 92.2, "type": "retournement", "quoi": "kicker : elle attend un bébé violet-rouge, la couleur qu'il voulait, mais pas de lui"}
+  ],
+  "moteur": {
+    "desir": "la mère veut offrir un avenir à ses enfants rejetés",
+    "injustice": "le père chasse femme et enfants parce qu'ils n'ont pas la couleur de sa lignée",
+    "antagoniste": "le père violet, obsédé par son héritier royal",
+    "enjeu": "survivre à la rue avec trois enfants, puis protéger le succès retrouvé",
+    "force_cachee": "la valeur de la mère, que seul le nouvel homme voit (la douceur, pas la couleur)",
+    "payoff": "elle devient riche et aimée ; le père ruiné, jeté à la poubelle, mendie sous leur affiche",
+    "kicker": "le nouveau bébé aura la couleur qu'il voulait, mais il ne sera pas à lui"
+  },
+  "pourquoi": [
+    "0.0 s : hook-cri immédiat, injustice lisible sans contexte (un père qui rejette un nouveau-né pour sa couleur)",
+    "19.1 s : la question de l'enfant (« c'est parce qu'on est verts ? ») transforme la colère en émotion pure : pic de partage",
+    "28.0 s : retournement rapide vers un sauveur bienveillant, le spectateur est récompensé avant d'avoir le temps de zapper",
+    "53.7 s : relance au milieu (le méchant revient avec du poison) qui relance l'attente de la punition",
+    "65.2-79.6 s : punition en trois coups (supplique refusée, phrase-boomerang, poubelle) puis kicker ironique à 92 s qui donne envie de commenter"
+  ],
+  "faiblesses": [
+    "0.0-50 s : aucune explication de la ruine du père ; on l'accepte mais elle arrive par magie",
+    "51.9-53.3 s : deux plans de 0,7 s presque illisibles (statue, flacon)",
+    "86.7-100.6 s : la fin s'étire en trois mini-scènes après le vrai payoff (poubelle), le rythme retombe",
+    "r24 : la réplique de la mère à l'enfant est attribuée de façon ambiguë (qui « l'aime aussi » ?)"
+  ],
+  "ameliorations": [
+    "Planter la ruine du père par sa propre obsession (son commerce tourne autour de la lignée) au lieu de la laisser inexpliquée",
+    "Donner à la mère une compétence précise que le père méprisait et qui fait le succès du nouveau couple (force cachée visible)",
+    "Callback : l'insulte du début (« dehors, toute ta meute ») retournée par le sauveur (« je prends toute la meute »)",
+    "Fusionner les deux plans de 0,7 s en un plan lisible où le père épie, pour une relance claire au milieu",
+    "Couper en deux parties avec un vrai cliff sur la menace du père (la source dépasse 95 s)",
+    "Kicker final relié à l'objet du père (la couleur dorée qu'il voulait vient d'ailleurs)"
+  ],
+  "format": {"duree": 100.6, "mots_s": 2.45, "plan_moyen": 5.59, "parties_conseillees": 2}
+}

@@ -1,0 +1,583 @@
+{
+ "cree_le": "2026-12-06T22:20:17Z",
+ "parametres": {
+  "methode": "consensus",
+  "age_min": 7.0,
+  "fenetre": 45,
+  "min_comparables": 8,
+  "fraicheur": 14,
+  "haut": 2.0,
+  "bas": 0.5,
+  "part": 0.3333333333333333,
+  "z": 1.0,
+  "taille": 24,
+  "niche": null,
+  "comptes": [
+   "cine_fruit1",
+   "fruitstory433",
+   "onlyfrubidi_off",
+   "nahreally.films",
+   "7vizory7",
+   "ldtfuit",
+   "squishh92",
+   "skibifruit3d"
+  ],
+  "nouvelles": false,
+  "graine": 1
+ },
+ "demande": 24,
+ "obtenu": 24,
+ "disponibles_par_compte": {
+  "7vizory7": {
+   "forte": 10,
+   "intermediaire": 12,
+   "faible": 14
+  },
+  "cine_fruit1": {
+   "forte": 14,
+   "intermediaire": 26,
+   "faible": 12
+  },
+  "fruitstory433": {
+   "forte": 21,
+   "intermediaire": 33,
+   "faible": 15
+  },
+  "ldtfuit": {
+   "forte": 38,
+   "intermediaire": 37,
+   "faible": 42
+  },
+  "nahreally.films": {
+   "forte": 11,
+   "intermediaire": 13,
+   "faible": 11
+  },
+  "onlyfrubidi_off": {
+   "forte": 4,
+   "intermediaire": 2,
+   "faible": 4
+  },
+  "skibifruit3d": {
+   "forte": 38,
+   "intermediaire": 41,
+   "faible": 45
+  },
+  "squishh92": {
+   "forte": 17,
+   "intermediaire": 20,
+   "faible": 17
+  }
+ },
+ "videos": [
+  {
+   "trio": 1,
+   "id": "7618337293828492558",
+   "compte": "nahreally.films",
+   "url": "https://www.tiktok.com/@nahreally.films/video/7618337293828492558",
+   "publie_le": "2026-03-17T21:19:51Z",
+   "duree_s": 60,
+   "categorie": "forte",
+   "accord": 3,
+   "methodes": {
+    "rang": "forte",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 20200000,
+   "ratio": 776.92,
+   "rang": 1.0,
+   "comparables": 33,
+   "releve_le": "2026-12-06T22:02:51Z"
+  },
+  {
+   "trio": 1,
+   "id": "7613489784970939678",
+   "compte": "nahreally.films",
+   "url": "https://www.tiktok.com/@nahreally.films/video/7613489784970939678",
+   "publie_le": "2026-03-04T19:49:05Z",
+   "duree_s": 60,
+   "categorie": "intermediaire",
+   "accord": 3,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "intermediaire",
+    "ecart": "intermediaire"
+   },
+   "vues": 26500,
+   "ratio": 1.02,
+   "rang": 0.52,
+   "comparables": 33,
+   "releve_le": "2026-12-06T22:02:51Z"
+  },
+  {
+   "trio": 1,
+   "id": "7602798450924735757",
+   "compte": "nahreally.films",
+   "url": "https://www.tiktok.com/@nahreally.films/video/7602798450924735757",
+   "publie_le": "2026-02-04T00:21:32Z",
+   "duree_s": 61,
+   "categorie": "faible",
+   "accord": 2,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "faible",
+    "ecart": "intermediaire"
+   },
+   "vues": 5793,
+   "ratio": 0.27,
+   "rang": 0.14,
+   "comparables": 29,
+   "releve_le": "2026-12-06T22:02:51Z"
+  },
+  {
+   "trio": 2,
+   "id": "7636759091737546006",
+   "compte": "7vizory7",
+   "url": "https://www.tiktok.com/@7vizory7/video/7636759091737546006",
+   "publie_le": "2026-05-06T12:45:41Z",
+   "duree_s": 95,
+   "categorie": "forte",
+   "accord": 3,
+   "methodes": {
+    "rang": "forte",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 582000,
+   "ratio": 6.14,
+   "rang": 0.84,
+   "comparables": 25,
+   "releve_le": "2026-12-03T22:42:35Z"
+  },
+  {
+   "trio": 2,
+   "id": "7626140306467015958",
+   "compte": "7vizory7",
+   "url": "https://www.tiktok.com/@7vizory7/video/7626140306467015958",
+   "publie_le": "2026-04-07T21:59:20Z",
+   "duree_s": 67,
+   "categorie": "intermediaire",
+   "accord": 3,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "intermediaire",
+    "ecart": "intermediaire"
+   },
+   "vues": 57000,
+   "ratio": 0.58,
+   "rang": 0.45,
+   "comparables": 22,
+   "releve_le": "2026-12-03T22:42:35Z"
+  },
+  {
+   "trio": 2,
+   "id": "7620464510406692098",
+   "compte": "7vizory7",
+   "url": "https://www.tiktok.com/@7vizory7/video/7620464510406692098",
+   "publie_le": "2026-03-23T14:54:24Z",
+   "duree_s": 85,
+   "categorie": "faible",
+   "accord": 3,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "faible",
+    "ecart": "faible"
+   },
+   "vues": 18000,
+   "ratio": 0.19,
+   "rang": 0.05,
+   "comparables": 21,
+   "releve_le": "2026-12-03T22:42:35Z"
+  },
+  {
+   "trio": 3,
+   "id": "7628677097145273623",
+   "compte": "onlyfrubidi_off",
+   "url": "https://www.tiktok.com/@onlyfrubidi_off/video/7628677097145273623",
+   "publie_le": "2026-04-14T18:03:24Z",
+   "duree_s": 84,
+   "categorie": "intermediaire",
+   "accord": 2,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "forte",
+    "ecart": "intermediaire"
+   },
+   "vues": 345700,
+   "ratio": 2.08,
+   "rang": 0.56,
+   "comparables": 9,
+   "releve_le": "2026-12-03T22:45:33Z"
+  },
+  {
+   "trio": 3,
+   "id": "7627935003682344214",
+   "compte": "onlyfrubidi_off",
+   "url": "https://www.tiktok.com/@onlyfrubidi_off/video/7627935003682344214",
+   "publie_le": "2026-04-12T18:03:43Z",
+   "duree_s": 60,
+   "categorie": "forte",
+   "accord": 2,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 1100000,
+   "ratio": 6.61,
+   "rang": 0.67,
+   "comparables": 9,
+   "releve_le": "2026-12-03T22:45:33Z"
+  },
+  {
+   "trio": 3,
+   "id": "7627563725796707586",
+   "compte": "onlyfrubidi_off",
+   "url": "https://www.tiktok.com/@onlyfrubidi_off/video/7627563725796707586",
+   "publie_le": "2026-04-11T18:02:58Z",
+   "duree_s": 61,
+   "categorie": "faible",
+   "accord": 2,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "faible",
+    "ecart": "intermediaire"
+   },
+   "vues": 69800,
+   "ratio": 0.2,
+   "rang": 0.11,
+   "comparables": 9,
+   "releve_le": "2026-12-03T22:45:33Z"
+  },
+  {
+   "trio": 4,
+   "id": "7647945680329231648",
+   "compte": "skibifruit3d",
+   "url": "https://www.tiktok.com/@skibifruit3d/video/7647945680329231648",
+   "publie_le": "2026-06-05T16:15:19Z",
+   "duree_s": 64,
+   "categorie": "forte",
+   "accord": 3,
+   "methodes": {
+    "rang": "forte",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 2800000,
+   "ratio": 14.75,
+   "rang": 0.96,
+   "comparables": 56,
+   "releve_le": "2026-12-03T22:46:16Z"
+  },
+  {
+   "trio": 4,
+   "id": "7661694759051808032",
+   "compte": "skibifruit3d",
+   "url": "https://www.tiktok.com/@skibifruit3d/video/7661694759051808032",
+   "publie_le": "2026-07-13T09:30:00Z",
+   "duree_s": 75,
+   "categorie": "intermediaire",
+   "accord": 3,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "intermediaire",
+    "ecart": "intermediaire"
+   },
+   "vues": 148600,
+   "ratio": 0.63,
+   "rang": 0.44,
+   "comparables": 55,
+   "releve_le": "2026-12-03T22:46:16Z"
+  },
+  {
+   "trio": 4,
+   "id": "7642266161882680608",
+   "compte": "skibifruit3d",
+   "url": "https://www.tiktok.com/@skibifruit3d/video/7642266161882680608",
+   "publie_le": "2026-05-21T08:55:55Z",
+   "duree_s": 61,
+   "categorie": "faible",
+   "accord": 3,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "faible",
+    "ecart": "faible"
+   },
+   "vues": 30000,
+   "ratio": 0.15,
+   "rang": 0.18,
+   "comparables": 45,
+   "releve_le": "2026-12-03T22:46:16Z"
+  },
+  {
+   "trio": 5,
+   "id": "7702430609221733664",
+   "compte": "squishh92",
+   "url": "https://www.tiktok.com/@squishh92/video/7702430609221733664",
+   "publie_le": "2026-10-30T12:04:40Z",
+   "duree_s": 66,
+   "categorie": "forte",
+   "accord": 3,
+   "methodes": {
+    "rang": "forte",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 750900,
+   "ratio": 30.77,
+   "rang": 0.91,
+   "comparables": 43,
+   "releve_le": "2026-12-03T22:46:31Z"
+  },
+  {
+   "trio": 5,
+   "id": "7705738682040339745",
+   "compte": "squishh92",
+   "url": "https://www.tiktok.com/@squishh92/video/7705738682040339745",
+   "publie_le": "2026-11-08T10:01:43Z",
+   "duree_s": 65,
+   "categorie": "intermediaire",
+   "accord": 3,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "intermediaire",
+    "ecart": "intermediaire"
+   },
+   "vues": 52500,
+   "ratio": 1.7,
+   "rang": 0.58,
+   "comparables": 52,
+   "releve_le": "2026-12-03T22:46:31Z"
+  },
+  {
+   "trio": 5,
+   "id": "7704301023430479137",
+   "compte": "squishh92",
+   "url": "https://www.tiktok.com/@squishh92/video/7704301023430479137",
+   "publie_le": "2026-11-04T13:02:51Z",
+   "duree_s": 64,
+   "categorie": "faible",
+   "accord": 2,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "faible",
+    "ecart": "intermediaire"
+   },
+   "vues": 15500,
+   "ratio": 0.41,
+   "rang": 0.28,
+   "comparables": 46,
+   "releve_le": "2026-12-03T22:46:31Z"
+  },
+  {
+   "trio": 6,
+   "id": "7695333570973420833",
+   "compte": "ldtfuit",
+   "url": "https://www.tiktok.com/@ldtfuit/video/7695333570973420833",
+   "publie_le": "2026-10-11T09:04:33Z",
+   "duree_s": 86,
+   "categorie": "intermediaire",
+   "accord": 3,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "intermediaire",
+    "ecart": "intermediaire"
+   },
+   "vues": 61600,
+   "ratio": 0.71,
+   "rang": 0.46,
+   "comparables": 97,
+   "releve_le": "2026-12-03T22:45:11Z"
+  },
+  {
+   "trio": 6,
+   "id": "7694643287495413025",
+   "compte": "ldtfuit",
+   "url": "https://www.tiktok.com/@ldtfuit/video/7694643287495413025",
+   "publie_le": "2026-10-09T12:25:55Z",
+   "duree_s": 126,
+   "categorie": "forte",
+   "accord": 3,
+   "methodes": {
+    "rang": "forte",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 1300000,
+   "ratio": 16.23,
+   "rang": 0.95,
+   "comparables": 89,
+   "releve_le": "2026-12-03T22:45:11Z"
+  },
+  {
+   "trio": 6,
+   "id": "7681187700971441441",
+   "compte": "ldtfuit",
+   "url": "https://www.tiktok.com/@ldtfuit/video/7681187700971441441",
+   "publie_le": "2026-09-03T06:11:25Z",
+   "duree_s": 107,
+   "categorie": "faible",
+   "accord": 3,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "faible",
+    "ecart": "faible"
+   },
+   "vues": 5109,
+   "ratio": 0.09,
+   "rang": 0.07,
+   "comparables": 57,
+   "releve_le": "2026-12-03T22:45:11Z"
+  },
+  {
+   "trio": 7,
+   "id": "7711418937031920928",
+   "compte": "cine_fruit1",
+   "url": "https://www.tiktok.com/@cine_fruit1/video/7711418937031920928",
+   "publie_le": "2026-11-23T17:24:03Z",
+   "duree_s": 84,
+   "categorie": "faible",
+   "accord": 2,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "intermediaire",
+    "ecart": "faible"
+   },
+   "vues": 121600,
+   "ratio": 0.52,
+   "rang": 0.1,
+   "comparables": 20,
+   "releve_le": "2026-12-03T22:42:53Z"
+  },
+  {
+   "trio": 7,
+   "id": "7711805246980263201",
+   "compte": "cine_fruit1",
+   "url": "https://www.tiktok.com/@cine_fruit1/video/7711805246980263201",
+   "publie_le": "2026-11-24T18:23:03Z",
+   "duree_s": 80,
+   "categorie": "forte",
+   "accord": 3,
+   "methodes": {
+    "rang": "forte",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 2000000,
+   "ratio": 9.21,
+   "rang": 1.0,
+   "comparables": 18,
+   "releve_le": "2026-12-03T22:42:53Z"
+  },
+  {
+   "trio": 7,
+   "id": "7711049135612300576",
+   "compte": "cine_fruit1",
+   "url": "https://www.tiktok.com/@cine_fruit1/video/7711049135612300576",
+   "publie_le": "2026-11-22T17:28:58Z",
+   "duree_s": 83,
+   "categorie": "intermediaire",
+   "accord": 2,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "intermediaire",
+    "ecart": "intermediaire"
+   },
+   "vues": 175700,
+   "ratio": 0.64,
+   "rang": 0.17,
+   "comparables": 24,
+   "releve_le": "2026-12-03T22:42:53Z"
+  },
+  {
+   "trio": 8,
+   "id": "7706575690669264160",
+   "compte": "fruitstory433",
+   "url": "https://www.tiktok.com/@fruitstory433/video/7706575690669264160",
+   "publie_le": "2026-11-10T16:09:43Z",
+   "duree_s": 74,
+   "categorie": "faible",
+   "accord": 2,
+   "methodes": {
+    "rang": "faible",
+    "mediane": "faible",
+    "ecart": "intermediaire"
+   },
+   "vues": 11800,
+   "ratio": 0.24,
+   "rang": 0.19,
+   "comparables": 48,
+   "releve_le": "2026-12-06T22:03:11Z"
+  },
+  {
+   "trio": 8,
+   "id": "7712568276575849761",
+   "compte": "fruitstory433",
+   "url": "https://www.tiktok.com/@fruitstory433/video/7712568276575849761",
+   "publie_le": "2026-11-26T19:44:00Z",
+   "duree_s": 64,
+   "categorie": "forte",
+   "accord": 3,
+   "methodes": {
+    "rang": "forte",
+    "mediane": "forte",
+    "ecart": "forte"
+   },
+   "vues": 123500,
+   "ratio": 6.84,
+   "rang": 0.72,
+   "comparables": 18,
+   "releve_le": "2026-12-06T22:03:11Z"
+  },
+  {
+   "trio": 8,
+   "id": "7703633872478620960",
+   "compte": "fruitstory433",
+   "url": "https://www.tiktok.com/@fruitstory433/video/7703633872478620960",
+   "publie_le": "2026-11-02T17:53:56Z",
+   "duree_s": 66,
+   "categorie": "intermediaire",
+   "accord": 3,
+   "methodes": {
+    "rang": "intermediaire",
+    "mediane": "intermediaire",
+    "ecart": "intermediaire"
+   },
+   "vues": 93000,
+   "ratio": 1.39,
+   "rang": 0.55,
+   "comparables": 49,
+   "releve_le": "2026-12-06T22:03:11Z"
+  },
+  {
+   "trio": null,
+   "id": "7699060684147002657",
+   "compte": "fruitbook4",
+   "url": "https://www.tiktok.com/@fruitbook4/video/7699060684147002657",
+   "publie_le": "2026-10-21T10:07:41Z",
+   "duree_s": 58,
+   "categorie": "hors_comparaison"
+  },
+  {
+   "trio": null,
+   "id": "7676838978183580960",
+   "compte": "ds.sdv",
+   "url": "https://www.tiktok.com/@ds.sdv/video/7676838978183580960",
+   "publie_le": "2026-08-22T12:56:05Z",
+   "duree_s": 67,
+   "categorie": "hors_comparaison"
+  },
+  {
+   "trio": null,
+   "id": "7695393741816761633",
+   "compte": "clip.drama.ia",
+   "url": "https://www.tiktok.com/@clip.drama.ia/video/7695393741816761633",
+   "publie_le": "2026-10-11T12:58:02Z",
+   "duree_s": 116,
+   "categorie": "hors_comparaison"
+  }
+ ],
+ "nom": "pilote",
+ "remplacements": []
+}

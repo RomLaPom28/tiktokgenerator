@@ -1,0 +1,4 @@
+﻿code,id_video,mecanique,t,role,confiance,ordre,validation,preuve
+V01,local-01,epreuve_verdict,"[0.0, 3.8]",secondaire,moyenne,1,a_valider,"Banderole « FINALE RÉGIONALE U19 · ACCESSION NATIONALE » dès 0.0 s et « Ce soir, on monte en national. » à 1.96 s : question binaire (monter ou non) posée avec un critère observable ; verdict absent de la vidéo."
+V01,local-01,proposition:enjeu_en_banderole,"[0.0, 3.8]",secondaire,haute,2,a_valider,h00.0s.jpg : « FINALE RÉGIONALE U19 · ACCESSION NATIONALE » ; h01.5s.jpg : seul « ACCESSION NATIONALE » reste visible ; 3.08-3.4 s : « en national. ».
+V01,local-01,coupure_avant_payoff,"[4.76, 6.04]",principale,moyenne,3,a_valider,"« Léo, je suis... » prononcé dans les 1.3 dernières secondes, phrase sans complément, vidéo terminée 0.06 s après."

@@ -1,0 +1,41 @@
+{
+  "_lisez_moi": "desc = recopiée mot pour mot dans chaque prompt image ; son = ambiance des prompts Grok.",
+  "lieux": [
+    {
+      "id": "salon_portrait",
+      "nom": "Salon du manoir, séance du portrait officiel",
+      "desc": "grand salon doré d'un manoir, marbre blanc et rideaux dorés, statues de lions à crinière de chaque côté de la cheminée, chevalet portant un grand cadre doré vide gravé « L'HÉRITIER », toile de fond de photographe rouge velours, projecteurs de studio, flacons de shampoing doré « CRINIÈRE » en pyramide sur une console",
+      "son": "silence feutré, déclic d'appareil photo, pendule"
+    },
+    {
+      "id": "grille_manoir",
+      "nom": "Grille du manoir, la nuit",
+      "desc": "immense grille en fer forgé doré d'un manoir, nuit bleue, réverbères allumés, allée de gravier blanc, panneau doré « PROPRIÉTÉ PRIVÉE » sur le pilier, manoir illuminé au fond",
+      "son": "vent de nuit, moteur électrique de la grille, gravier"
+    },
+    {
+      "id": "abribus",
+      "nom": "Abribus sous la pluie",
+      "desc": "abribus vitré d'une rue de ville la nuit, pluie fine, banc en métal, deux sacs de voyage posés dessus, grande affiche jaune bien nette collée à l'intérieur de la vitre « MIELLERIE DES COMBES · CHERCHE UN NEZ · URGENT », la pluie seulement dehors, lumière orange d'un lampadaire, voitures floues au loin",
+      "son": "pluie sur le toit de l'abribus, voitures lointaines"
+    },
+    {
+      "id": "atelier_miellerie",
+      "nom": "Atelier de la miellerie",
+      "desc": "atelier de miellerie à l'ancienne en bois clair, étagères pleines de pots de miel aux étiquettes faites main, grand extracteur en inox, rayons de cire dorés, lumière de fin d'après-midi par les fenêtres, ardoise « LIVRAISON DEMAIN : 10 POTS » au mur",
+      "son": "bourdonnement doux d'abeilles, bois qui craque"
+    },
+    {
+      "id": "terrasse_miellerie",
+      "nom": "Terrasse de la miellerie pendant la Fête du Miel",
+      "desc": "grande terrasse fleurie devant une miellerie en pierre restaurée, guirlandes d'ampoules, banderole « FÊTE DU MIEL », stand de pots dorés, trophée en forme de pot d'or sur un socle, figurants animaux en tenue de fête qui trinquent, champ de lavande et ruches colorées au loin",
+      "son": "foule joyeuse, verres qui tintent, musique de fête lointaine, abeilles"
+    },
+    {
+      "id": "rucher",
+      "nom": "Rucher derrière la fête",
+      "desc": "rangée de ruches peintes en jaune, bleu et rose au bord d'un champ de lavande au crépuscule, haie haute, guirlandes de la fête visibles au loin entre les feuilles, petites abeilles dorées qui volent",
+      "son": "bourdonnement des ruches, rumeur de la fête au loin"
+    }
+  ]
+}

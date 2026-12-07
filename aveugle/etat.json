@@ -1,0 +1,135 @@
+{
+ "V01": {
+  "statut": "importee",
+  "maj": "2026-12-06T23:19:37+01:00",
+  "vignettes": 9,
+  "duree_s": 6.0,
+  "erreurs": 0,
+  "avertissements": 0,
+  "fichier": "aveugle/locales/local-01/grille/3.0.0__claude-opus-5-5__2026-12-06.json"
+ },
+ "V02": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V03": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V04": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V05": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V06": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V07": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V08": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V09": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V10": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V11": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V12": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V13": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V14": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V15": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V16": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V17": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V18": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V19": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V20": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V21": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V22": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V23": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V24": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V25": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V26": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V27": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V28": {
+  "statut": "selectionnee",
+  "maj": "2026-12-06T23:20:17+01:00"
+ },
+ "V29": {
+  "statut": "analysee",
+  "maj": "2026-12-06T23:35:10+01:00",
+  "vignettes": 85,
+  "duree_s": 70.4,
+  "erreurs": 0,
+  "avertissements": 3
+ },
+ "V30": {
+  "statut": "analysee",
+  "maj": "2026-12-06T23:35:10+01:00",
+  "vignettes": 94,
+  "duree_s": 70.4,
+  "erreurs": 0,
+  "avertissements": 6
+ }
+}

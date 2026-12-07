@@ -1,0 +1,32 @@
+{
+  "id": "la-meute-grise",
+  "type": "serie",
+  "titre": "La Meute grise",
+  "sujet": "Régis, lion roi des shampoings pour crinière, attendait un héritier à crinière d'or. Sa femme Sandrine, une louve, met au monde Lucas, un louveteau tout gris : il les met dehors sous la pluie. Sandrine répond à l'annonce d'un ours apiculteur qui cherche un nez ; son flair sauve la miellerie et, un an plus tard, leur miel gagne le Pot d'or. Ruiné, Régis revient… avec une bombe d'insecticide.",
+  "concept": "adaptation /adapter-video d'un drame familial anglais (père qui rejette ses enfants pour leur couleur, mère sauvée par un homme bon, retour du père ruiné, punition et kicker ironique) transposé chez les lions et les loups, dans une miellerie familiale",
+  "moteur_narratif": "revanche_humiliation",
+  "angle_neuf": "le préjugé de lignée (crinière dorée contre pelage gris) et une force cachée concrète : le flair que le père méprisait fait la fortune de la mère",
+  "domaine": "entreprise_familiale",
+  "adaptation": {
+    "source": "7637545193796799758",
+    "lien": "https://www.tiktok.com/@angry.meal/video/7637545193796799758",
+    "vues": 3400000,
+    "stats": "relevées sur le lien le 2026-12-07 (3,4 M vues, 207 600 likes, 809 commentaires, 18 100 partages)",
+    "transposition": "Raisin violet → lion à crinière dorée, raisin vert → louve grise et louveteaux ; vignoble → miellerie d'un ours apiculteur ; contrat et clés → test des pots au flair ; diamant/pierre → or dans le nez / or sur la tête ; poison de vigne → bombe d'insecticide près des ruches ; prix des vendanges → Pot d'or de la Fête du Miel ; bébé violet-rouge → ourson doré comme le miel.",
+    "repliques": "r1-r15",
+    "coupees": [
+      "r4"
+    ],
+    "ameliorations": [
+      "v2 : hook visuel en 7,5 s (couronne d'or, bébé gris bien visible, couronne qui tombe)",
+      "Talent olfactif lisible sans le son : volutes de parfum, pot gâté écarté les yeux fermés, grimace de l'ours",
+      "Un seul enfant, Lucas, nouveau-né puis 1 an : premier mot « Doré ! » au Pot d'or",
+      "Callback « Dehors, toi et ton chiot » → « Alors on sera trois »",
+      "Triomphe avec public, cliff sur la menace avec visage abîmé et bombe d'insecticide"
+    ],
+    "mode": "adapter-video",
+    "choix_auto": "Transposition 1 (miellerie) retenue : le préjugé de lignée passe tel quel (crinière dorée contre pelage gris), la mère gagne grâce à une compétence que le père méprisait, 6 décors simples pour Grok, et elle reprend l'idée lion + louve de l'utilisateur. Source de 100,6 s : série en 2 parties (r1-r15 / r16-r27).",
+    "version": "v2 du 2026-12-07 (v1 archivée dans archives/ep001-v1)"
+  },
+  "cree": "2026-12-07"
+}

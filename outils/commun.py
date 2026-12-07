@@ -20,6 +20,18 @@ MUSIQUE = STUDIO / "musique"
 FONT_BOLD = "C:/Windows/Fonts/ariblk.ttf"
 
 
+def police(taille, gras=True):
+    """Police TrueType : Arial sous Windows, DejaVu sous Linux, sinon police par défaut."""
+    from PIL import ImageFont
+    for f in (("C:/Windows/Fonts/arialbd.ttf" if gras else "C:/Windows/Fonts/arial.ttf"),
+              "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "DejaVuSans-Bold.ttf"):
+        try:
+            return ImageFont.truetype(f, taille)
+        except OSError:
+            continue
+    return ImageFont.load_default()
+
+
 def run(cmd, **kw):
     """Lance une commande, renvoie stdout+stderr, lève une erreur lisible si échec."""
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", **kw)
@@ -83,13 +95,20 @@ def whisper(audio, langue=None, prompt=None):
         except Exception as e:  # noqa: BLE001
             print(f"(GPU indisponible pour whisper : {str(e)[:120]} -> CPU)")
             _modele = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, info = _modele.transcribe(str(audio), language=langue, word_timestamps=True,
+    src = str(audio)
+    if src.endswith(".wav"):  # wav 16 kHz mono : lecture directe (évite un conflit de version PyAV)
+        import wave
+        import numpy as np
+        with wave.open(src, "rb") as wv:
+            src = np.frombuffer(wv.readframes(wv.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+    segs, info = _modele.transcribe(src, language=langue, word_timestamps=True,
                                     initial_prompt=prompt, vad_filter=True)
     mots, phrases = [], []
     for s in segs:
         phrases.append({"debut": round(s.start, 2), "fin": round(s.end, 2), "texte": s.text.strip()})
         for w in (s.words or []):
-            mots.append({"debut": round(w.start, 2), "fin": round(w.end, 2), "mot": w.word.strip()})
+            mots.append({"debut": round(w.start, 2), "fin": round(w.end, 2), "mot": w.word.strip(),
+                         "p": round(w.probability, 2)})  # fiabilité du mot (0-1) : sous 0,5 = signalé incertain
     return {"langue": info.language, "phrases": phrases, "mots": mots}
 
 
@@ -119,6 +138,33 @@ def parleurs(p):
         if d.get("parle") and d["parle"] not in vus:
             vus.append(d["parle"])
     return vus
+
+
+def bornes(t):
+    """« 0.3-1.8 » → (0.3, 1.8) ; « 2 » → (2.0, 2.0) ; (None, None) si illisible."""
+    a, _, z = str(t).partition("-")
+    try:
+        return float(a), float(z or a)
+    except ValueError:
+        return None, None
+
+
+def timeline(p):
+    """Actions [{t, action, son?}] ; convertit l'ancien format (un seul champ mouvement)."""
+    return p.get("timeline") or [{"t": f"0-{duree_plan(p)}", "action": p.get("mouvement", "")}]
+
+
+def image_plan(p, fin=False):
+    """Contenu résolu de l'image de début ou de fin : {cadrage, angle, persos, detail_image, texte_decor}.
+    L'image de fin n'écrit que ce qui change : cadrage, angle, personnages, tenues et texte du décor viennent
+    sinon du début (pas detail_image, qui décrit un instant précis)."""
+    src = (p.get("fin") or {}) if fin else p
+    tenues = {x["id"]: x.get("tenue") for x in p["persos"]}
+    return {"cadrage": src.get("cadrage", p["cadrage"]),
+            "angle": src.get("angle", p.get("angle", "face")),
+            "persos": [dict(x, tenue=x.get("tenue", tenues.get(x["id"]))) for x in src.get("persos", p["persos"])],
+            "detail_image": src.get("detail_image"),
+            "texte_decor": src.get("texte_decor") or p.get("texte_decor")}
 
 
 def compat_plan(p):

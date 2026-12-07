@@ -1,0 +1,600 @@
+{
+  "numero": 1,
+  "titre": "Pas un poil doré",
+  "format": "chute et renaissance",
+  "accroche_type": "injustice",
+  "cliff_type": "menace",
+  "centre": "sandrine",
+  "controle": 2,
+  "adaptation": {
+    "source": "7637545193796799758",
+    "lien": "https://www.tiktok.com/@angry.meal/video/7637545193796799758",
+    "vues": 3400000,
+    "repliques": "r1-r15",
+    "coupees": [],
+    "transposition": "Partie 1 : maternité → séance du portrait de l'héritier au manoir ; perron sous la pluie → grille dorée qui se referme ; bureau du vignoble → atelier de la miellerie et test des pots au flair ; villa à fontaine → Fête du Miel et trophée du Pot d'or ; poison de vigne → bombe d'insecticide devant les ruches.",
+    "ameliorations": [
+      "Force cachée visible : Sandrine trouve au flair les pots gâtés que Mathieu allait vendre (plan 4)",
+      "Annonce « CHERCHE UN NEZ » plantée sur la vitre de l'abribus avant l'embauche (plan 3)",
+      "Callback : « Toi et ta meute, dehors » (plan 1) devient « Je prends toute la meute » (plan 4)",
+      "Ruine du père causée par son obsession : ses shampoings pour crinière ne se vendent plus, il lui faut un nez (plan 6)",
+      "Cliff sur la menace au lieu de deux plans de 0,7 s illisibles"
+    ]
+  },
+  "moteur": {
+    "desir": "Sandrine veut offrir un avenir à ses trois louveteaux",
+    "conflit": "Régis chasse sa femme et ses petits parce qu'ils sont gris au lieu d'avoir une crinière dorée",
+    "antagoniste": "Régis, lion patron des shampoings « Crinière », obsédé par sa lignée dorée",
+    "enjeu": "survivre à la rue avec trois petits, puis protéger la miellerie qu'elle a sauvée",
+    "force_cachee": "le flair de Sandrine, que Régis traitait de « nez à poubelles » (plan 2)",
+    "payoff": "un an plus tard, le Pot d'or de la Fête du Miel ; Régis ruiné doit l'épier de derrière une haie",
+    "callback": "« Toi et ta meute, dehors » → « Je prends toute la meute »",
+    "kicker": "« Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux. »"
+  },
+  "texte_accroche": "Il voulait un héritier à crinière.",
+  "question_milieu": {
+    "plan": 5,
+    "texte": "Tu l'aurais repris, toi, après ça ? 🐺"
+  },
+  "vote_question": "Sandrine doit-elle pardonner à Régis s'il revient ?",
+  "fils_avances": [
+    "lignee_doree",
+    "flair_sandrine",
+    "ruine_regis"
+  ],
+  "revele": [
+    "flair_sandrine"
+  ],
+  "reprend": "",
+  "resume": "Au manoir, Régis attend son héritier à crinière : le troisième louveteau de Sandrine est gris. Il chasse toute la meute et referme la grille sur eux. Sous la pluie, à l'abribus, Lucas demande si c'est parce qu'ils n'ont pas de crinière ; Sandrine voit l'annonce « cherche un nez » de la miellerie. Chez Mathieu, l'ours apiculteur, elle trouve au flair les pots gâtés : il l'embauche et prend toute la meute. Un an plus tard, à la Fête du Miel, leur miel gagne le Pot d'or. Derrière la haie, Régis ruiné les épie : il lui faut son nez… et il secoue une bombe d'insecticide devant les ruches.",
+  "fin": "Régis, devant les ruches, secoue une bombe d'insecticide : « Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux. »",
+  "mecaniques_utilisees": [
+    "humiliation_injuste",
+    "renversement_statut",
+    "ironie_dramatique",
+    "coupure_avant_payoff"
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "role": "accroche",
+      "duree": 10,
+      "lieu": "salon_portrait",
+      "lumiere": "jour",
+      "cadrage": "PR",
+      "angle": "face",
+      "camera": "travelling_avant",
+      "comprendre": "Un lion riche attendait un fils à crinière dorée ; sur la première photo du nouveau-né, le petit est un louveteau gris : il chasse sa femme et ses enfants.",
+      "persos": [
+        {
+          "id": "regis",
+          "place": "gauche",
+          "jeu": "tient à deux pattes une photo instantanée retournée face contre lui, grand sourire fier, crinière impeccable"
+        },
+        {
+          "id": "sandrine",
+          "place": "droite",
+          "jeu": "debout près d'un berceau doré drapé d'un voile blanc, mains jointes, sourire timide plein d'espoir"
+        }
+      ],
+      "texte_decor": "sur le chevalet, un grand cadre doré vide gravé « L'HÉRITIER »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lion à crinière dorée retourne la photo instantanée et la regarde, son sourire se fige",
+          "son": "déclic d'appareil photo"
+        },
+        {
+          "t": "3-6",
+          "action": "la louve grise fait un pas vers lui, mains jointes"
+        },
+        {
+          "t": "6-10",
+          "action": "le lion à crinière dorée jette la photo sur le berceau et pointe la porte d'une patte",
+          "son": "petit rugissement de gorge"
+        }
+      ],
+      "fin": {
+        "persos": [
+          {
+            "id": "regis",
+            "place": "gauche",
+            "jeu": "bras tendu vers la porte, crinière hérissée, crocs visibles"
+          },
+          {
+            "id": "sandrine",
+            "place": "droite",
+            "jeu": "serre la photo contre elle devant le berceau, yeux pleins de larmes"
+          }
+        ]
+      },
+      "dialogues": [
+        {
+          "t": "0.3-3.0",
+          "parle": "regis",
+          "fonction": "attaque",
+          "emotion": "dégoûté, de plus en plus fort",
+          "texte": "Pas un poil doré. Tu le fais exprès ?",
+          "source": [
+            "r1"
+          ]
+        },
+        {
+          "t": "3.8-5.4",
+          "parle": "sandrine",
+          "fonction": "riposte",
+          "emotion": "doux, suppliant, coupé net",
+          "texte": "Regarde-le, il a tes yeux…",
+          "source": [
+            "r2"
+          ]
+        },
+        {
+          "t": "5.8-9.4",
+          "parle": "regis",
+          "fonction": "menace",
+          "emotion": "rugissant, définitif",
+          "texte": "Des yeux de chien de fourrière. Toi et ta meute, dehors !",
+          "source": [
+            "r3"
+          ]
+        }
+      ],
+      "texte_ecran": "IL VOULAIT UN HÉRITIER DORÉ"
+    },
+    {
+      "n": 2,
+      "role": "developpement",
+      "duree": 10,
+      "lieu": "grille_manoir",
+      "lumiere": "nuit_lune",
+      "cadrage": "PA",
+      "angle": "profil",
+      "camera": "fixe",
+      "comprendre": "En pleine nuit, il met sa femme et ses petits dehors et referme la grille du manoir, parce qu'ils sont gris.",
+      "persos": [
+        {
+          "id": "sandrine",
+          "place": "gauche",
+          "jeu": "devant la grille ouverte, un couffin couvert d'un voile au bras, une patte sur un barreau, une valise à ses pieds"
+        },
+        {
+          "id": "regis",
+          "place": "droite",
+          "jeu": "debout de l'autre côté de la grille ouverte, menton levé, une télécommande dorée dans la patte"
+        }
+      ],
+      "texte_decor": "sur le pilier de la grille, un panneau doré « PROPRIÉTÉ PRIVÉE »",
+      "timeline": [
+        {
+          "t": "0-4",
+          "action": "la louve grise parle, la patte serrée sur un barreau",
+          "son": "vent de nuit"
+        },
+        {
+          "t": "4-7",
+          "action": "le lion à crinière dorée se recoiffe la crinière d'une patte et répond sans la regarder"
+        },
+        {
+          "t": "7-10",
+          "action": "le lion à crinière dorée appuie sur la télécommande, la grille se referme lentement entre eux",
+          "son": "moteur électrique, grille qui claque"
+        }
+      ],
+      "fin": {
+        "persos": [
+          {
+            "id": "sandrine",
+            "place": "gauche",
+            "jeu": "les deux pattes sur les barreaux de la grille fermée, le couffin à ses pieds, regard brisé"
+          },
+          {
+            "id": "regis",
+            "place": "droite",
+            "jeu": "de dos derrière la grille fermée, remonte l'allée vers le manoir illuminé"
+          }
+        ]
+      },
+      "dialogues": [
+        {
+          "t": "0.3-3.8",
+          "parle": "sandrine",
+          "fonction": "riposte",
+          "emotion": "voix qui tremble, incrédule",
+          "texte": "Tes enfants dorment dehors ce soir. Pour une histoire de poils ?",
+          "source": [
+            "r4"
+          ]
+        },
+        {
+          "t": "4.2-7.6",
+          "parle": "regis",
+          "fonction": "attaque",
+          "emotion": "hautain, glacial",
+          "texte": "Ma lignée brille. Toi, t'as juste un nez à poubelles.",
+          "source": [
+            "r5"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "developpement",
+      "duree": 10,
+      "lieu": "abribus",
+      "lumiere": "nuit_lampe",
+      "cadrage": "GP",
+      "angle": "face",
+      "camera": "travelling_avant",
+      "comprendre": "À la rue, son fils lui demande si c'est leur faute ; elle le rassure et remarque une annonce : une miellerie cherche quelqu'un qui a du nez.",
+      "persos": [
+        {
+          "id": "lucas",
+          "place": "gauche",
+          "jeu": "assis sur le banc mouillé, serré contre sa mère, lève les yeux vers elle, oreille tombante"
+        },
+        {
+          "id": "sandrine",
+          "place": "droite",
+          "jeu": "assise sur le banc, un couffin couvert d'un voile sur les genoux, regard perdu dans la pluie fine"
+        }
+      ],
+      "texte_decor": "sur la vitre de l'abribus, une affiche jaune « MIELLERIE DES COMBES · CHERCHE UN NEZ · URGENT »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le petit louveteau gris lève la tête vers sa mère et parle tout bas",
+          "son": "pluie sur le toit de l'abribus"
+        },
+        {
+          "t": "3-7",
+          "action": "la louve grise lui caresse l'oreille et répond doucement"
+        },
+        {
+          "t": "7-10",
+          "action": "la louve grise tourne la tête vers l'affiche jaune sur la vitre, renifle l'air, ses oreilles se dressent"
+        }
+      ],
+      "fin": {
+        "persos": [
+          {
+            "id": "lucas",
+            "place": "gauche",
+            "jeu": "regarde l'affiche lui aussi, bouche ouverte"
+          },
+          {
+            "id": "sandrine",
+            "place": "droite",
+            "jeu": "les yeux fixés sur l'affiche jaune, oreilles dressées, petit sourire décidé"
+          }
+        ]
+      },
+      "dialogues": [
+        {
+          "t": "0.4-2.8",
+          "parle": "lucas",
+          "fonction": "reaction",
+          "emotion": "petit, triste, innocent",
+          "texte": "Maman… c'est parce qu'on n'a pas de crinière ?",
+          "source": [
+            "r6"
+          ]
+        },
+        {
+          "t": "3.2-7.6",
+          "parle": "sandrine",
+          "fonction": "promesse",
+          "emotion": "tendre, puis ferme",
+          "texte": "Non, mon loup. Lui compte les poils, pas les cœurs. On va lui apprendre.",
+          "source": [
+            "r7"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "role": "retournement",
+      "duree": 10,
+      "lieu": "atelier_miellerie",
+      "lumiere": "fin_journee",
+      "cadrage": "PA",
+      "angle": "profil",
+      "camera": "travelling_lateral",
+      "comprendre": "L'ours apiculteur la teste : elle repère au flair les pots gâtés qu'il allait vendre. Il l'embauche, et accueille aussi ses enfants.",
+      "persos": [
+        {
+          "id": "sandrine",
+          "place": "gauche",
+          "jeu": "penchée sur une rangée de pots de miel ouverts, yeux fermés, renifle, trois pots déjà poussés à l'écart du bout de la patte"
+        },
+        {
+          "id": "lucas",
+          "place": "centre",
+          "jeu": "le menton posé sur le bord de la table, regarde les pots"
+        },
+        {
+          "id": "mathieu",
+          "place": "droite",
+          "jeu": "tient un des trois pots écartés, goûte du bout de la griffe, sourcils levés de surprise ; un chapeau d'apicultrice à voilette posé sur la table devant lui"
+        }
+      ],
+      "texte_decor": "au mur, une ardoise « LIVRAISON DEMAIN : 10 POTS »",
+      "timeline": [
+        {
+          "t": "0-2",
+          "action": "l'ours brun goûte le miel du bout de la griffe et grimace",
+          "son": "bourdonnement doux d'abeilles"
+        },
+        {
+          "t": "2-6",
+          "action": "l'ours brun repose le pot et se tourne vers la louve grise, ému"
+        },
+        {
+          "t": "6-10",
+          "action": "l'ours brun pousse doucement le chapeau à voilette vers la louve grise"
+        }
+      ],
+      "fin": {
+        "persos": [
+          {
+            "id": "sandrine",
+            "place": "gauche",
+            "jeu": "tient le chapeau à voilette contre son cœur, yeux brillants"
+          },
+          {
+            "id": "lucas",
+            "place": "centre",
+            "jeu": "debout sur la pointe des pattes, oreille tombante dressée de joie"
+          },
+          {
+            "id": "mathieu",
+            "place": "droite",
+            "jeu": "se frotte la nuque, grand sourire timide"
+          }
+        ]
+      },
+      "dialogues": [
+        {
+          "t": "1.8-5.8",
+          "parle": "mathieu",
+          "fonction": "revelation",
+          "emotion": "bouleversé, chaleureux",
+          "texte": "Le pelage, je m'en fiche. Ton nez vient de sauver ma récolte. Tu commences demain.",
+          "source": [
+            "r8"
+          ]
+        },
+        {
+          "t": "6.1-7.7",
+          "parle": "sandrine",
+          "fonction": "reaction",
+          "emotion": "incrédule, voix qui casse",
+          "texte": "Même avec mes petits ?",
+          "source": [
+            "r9"
+          ]
+        },
+        {
+          "t": "8.0-9.7",
+          "parle": "mathieu",
+          "fonction": "promesse",
+          "emotion": "doux, évident",
+          "texte": "Je prends toute la meute.",
+          "source": [
+            "r10"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": "developpement",
+      "duree": 10,
+      "lieu": "terrasse_miellerie",
+      "lumiere": "fete",
+      "cadrage": "PR",
+      "angle": "face",
+      "camera": "panoramique",
+      "comprendre": "Un an plus tard, leur miel gagne le grand prix de la Fête du Miel ; les petits sont heureux et l'ours aime Sandrine.",
+      "persos": [
+        {
+          "id": "sandrine",
+          "tenue": "fete",
+          "place": "gauche",
+          "jeu": "à côté du trophée en forme de pot d'or, une patte posée sur la tête de son fils, émue"
+        },
+        {
+          "id": "lucas",
+          "tenue": "fete",
+          "place": "centre",
+          "jeu": "les deux pattes posées sur le trophée doré, oreille tombante dressée de fierté"
+        },
+        {
+          "id": "mathieu",
+          "tenue": "fete",
+          "place": "droite",
+          "jeu": "la regarde avec tendresse, mains dans les poches"
+        }
+      ],
+      "texte_decor": "sur le socle du trophée : « POT D'OR · MIELLERIE DES COMBES »",
+      "timeline": [
+        {
+          "t": "0-4",
+          "action": "la louve grise caresse la tête du louveteau et parle, émue",
+          "son": "foule joyeuse, musique de fête lointaine"
+        },
+        {
+          "t": "4-8",
+          "action": "l'ours brun s'approche et lui prend doucement la patte libre"
+        },
+        {
+          "t": "8-10",
+          "action": "ils se sourient, le louveteau rit entre eux"
+        }
+      ],
+      "fin": {
+        "persos": [
+          {
+            "id": "sandrine",
+            "tenue": "fete",
+            "place": "gauche",
+            "jeu": "main dans la patte de l'ours, rire ému"
+          },
+          {
+            "id": "lucas",
+            "tenue": "fete",
+            "place": "centre",
+            "jeu": "serre le trophée dans ses bras, grand sourire"
+          },
+          {
+            "id": "mathieu",
+            "tenue": "fete",
+            "place": "droite",
+            "jeu": "tient la patte de la louve, sourire tendre"
+          }
+        ]
+      },
+      "dialogues": [
+        {
+          "t": "0.4-3.6",
+          "parle": "sandrine",
+          "fonction": "aveu",
+          "emotion": "émue, un peu amère",
+          "texte": "Lui disait que mon nez servait à fouiller les poubelles.",
+          "source": [
+            "r11"
+          ]
+        },
+        {
+          "t": "4.0-8.0",
+          "parle": "mathieu",
+          "fonction": "riposte",
+          "emotion": "tendre, sûr de lui",
+          "texte": "Tu as de l'or dans le nez. Lui, seulement sur la tête.",
+          "source": [
+            "r12"
+          ]
+        }
+      ],
+      "texte_ecran": "UN AN PLUS TARD"
+    },
+    {
+      "n": 6,
+      "role": "retournement",
+      "duree": 6,
+      "lieu": "rucher",
+      "lumiere": "fin_journee",
+      "cadrage": "PE",
+      "angle": "profil",
+      "camera": "zoom_dramatique",
+      "comprendre": "Le lion est revenu, ruiné ; caché derrière la haie, il épie la fête : sa marque coule et il veut récupérer le flair de son ex-femme.",
+      "persos": [
+        {
+          "id": "regis",
+          "tenue": "ruine",
+          "place": "gauche",
+          "jeu": "accroupi derrière la haie haute près des ruches, écarte les feuilles d'une patte, épie la fête au loin, regard envieux"
+        }
+      ],
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lion à crinière dorée écarte les feuilles et fixe la fête au loin",
+          "son": "bourdonnement des ruches, rumeur de la fête"
+        },
+        {
+          "t": "3-6",
+          "action": "le lion à crinière dorée serre les dents et se tourne vers les ruches"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "0.3-2.2",
+          "parle": "regis",
+          "fonction": "aveu",
+          "emotion": "rauque, aigri, à voix basse",
+          "texte": "Sans un nez, je suis fini.",
+          "source": [
+            "r13"
+          ]
+        },
+        {
+          "t": "2.6-5.4",
+          "parle": "regis",
+          "fonction": "aveu",
+          "emotion": "obsédé, murmure mauvais",
+          "texte": "Elle reviendra… quand il n'y aura plus de miel.",
+          "source": [
+            "r14"
+          ]
+        }
+      ],
+      "texte_decor": "à ses pieds, un flacon de shampoing doré « CRINIÈRE » vide, barré d'une étiquette « LIQUIDATION »"
+    },
+    {
+      "n": 7,
+      "role": "cliff",
+      "duree": 6,
+      "lieu": "rucher",
+      "lumiere": "fin_journee",
+      "cadrage": "GP",
+      "angle": "contre_plongee",
+      "camera": "travelling_avant",
+      "comprendre": "Il sort une bombe d'insecticide devant les ruches : s'il ne peut pas l'avoir, il détruira leur miel.",
+      "persos": [
+        {
+          "id": "regis",
+          "tenue": "ruine",
+          "place": "centre",
+          "jeu": "debout devant les ruches colorées, une bombe d'insecticide tenue basse dans la patte, rictus mauvais"
+        }
+      ],
+      "texte_decor": "sur la bombe, une étiquette rouge « INSECTICIDE »",
+      "timeline": [
+        {
+          "t": "0-3",
+          "action": "le lion à crinière dorée lève lentement la bombe à hauteur de son visage et parle en regardant les ruches"
+        },
+        {
+          "t": "3-6",
+          "action": "le lion à crinière dorée secoue la bombe, sourire mauvais",
+          "son": "cliquetis de la bille dans la bombe"
+        }
+      ],
+      "dialogues": [
+        {
+          "t": "1.2-4.8",
+          "parle": "regis",
+          "fonction": "menace",
+          "emotion": "rage froide, ricanement",
+          "texte": "Pas d'héritier doré pour moi ? Alors pas de miel doré pour eux.",
+          "source": [
+            "r15"
+          ]
+        }
+      ],
+      "texte_ecran": "À SUIVRE…"
+    }
+  ],
+  "titre_couverture": "Il a chassé ses petits gris",
+  "legende": "Il voulait un héritier à crinière dorée… alors il a mis sa femme et ses louveteaux gris à la rue 💔 Un an plus tard, il revient. #partie1",
+  "hashtags": [
+    "#partie1",
+    "#histoire",
+    "#famille",
+    "#injustice",
+    "#animation"
+  ],
+  "commentaire_epingle": "Partie 2 : il faut qu'il paie comment ? 🐝 Les ruches / 🦁 La crinière",
+  "hooks_alternatifs": [
+    "Trois petits, et pas un poil doré : il les a jetés dehors.",
+    "Il a refermé la grille sur ses propres enfants.",
+    "Elle avait le meilleur nez de la vallée. Il l'appelait « nez à poubelles »."
+  ],
+  "choix_creatifs": {
+    "retournements_positions": "Partie 1 de 7 plans : les retournements sont aux plans 4 et 6, le plan 7 est le cliff ; la suite des retournements est dans la partie 2.",
+    "enfants_disputes": "Conformité : aucun enfant ni bébé à l'image dans les disputes (plans 1-2) ; le nouveau-né passe par une photo instantanée, puis un couffin voilé."
+  }
+}
