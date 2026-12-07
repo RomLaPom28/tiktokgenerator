@@ -1,0 +1,101 @@
+{
+  "empreinte": "ecb50c992d9e",
+  "date": "2026-12-07",
+  "independant": true,
+  "grille": {
+    "hook": {
+      "note": "valide",
+      "constat": "Plan 1 (0-2,6 s au montage) : lion rayonnant tout près de la caméra, minuscule couronne d'or au premier plan, cadre vide « L'HÉRITIER », texte « IL VOULAIT UN LION DORÉ » (5 mots, lisible en 2,6 s) et « Montre-moi mon lion. ». Le « voulait » au passé promet la déception ; à 2,6 s le bébé tout gris remplit l'image, à 5,6 s la couronne tombe. Qui veut quoi est clair à 0 s, contre qui à 3 s, sans le son. Image de début sans spoil.",
+      "correction": ""
+    },
+    "raison_rester": {
+      "note": "valide",
+      "constat": "Une question nouvelle à chaque palier : rejet (8,9-20,3 s, « Ça n'a même pas de crinière », « Dehors, toi, ton chiot et ton nez de chien »), porte qui se ferme sous la pluie (20,3 s), issue (nez qui frémit à 28 s, affiche « CHERCHE UN NEZ » à 30,8 s), épreuve (33,3 s : va-t-elle réussir ?), peur d'être refusée avec le bébé (45 s), triomphe (49,5 s), menace (59,5 s). Le spectateur sait vite que « elle va réussir » : il reste pour le comment, et le comment est concret.",
+      "correction": ""
+    },
+    "desir": {
+      "note": "valide",
+      "constat": "Sandrine veut faire vivre Lucas, montré plus que dit : elle le protège de l'épaule (plan 5), le serre sous la pluie (plan 6), « Gris comme moi… Tant mieux. » (plan 7), « J'ai un petit… » (plan 10), trophée et premier mot (plan 12).",
+      "correction": ""
+    },
+    "conflit": {
+      "note": "valide",
+      "constat": "Préjugé de lignée posé en images (couronne, cadre « L'HÉRITIER », bébé gris, couronne qui tombe) puis en deux répliques (plans 4-5). Régis agit pour une raison à lui (sa lignée), et le mépris du « nez de chien » ajouté au plan 5 donne à l'histoire son pivot : c'est précisément ce qu'il méprise qui la sauve. Rien ne se règle en une phrase.",
+      "correction": ""
+    },
+    "enjeux_montent": {
+      "note": "valide",
+      "constat": "Rue avec un nouveau-né (plan 6) → épreuve qui peut échouer (plan 9) → peur d'être refusée à cause du bébé (plan 10) → Pot d'or devant toute la vallée (plans 11-12) → tout ce qu'elle a reconstruit menacé (plan 13). Le milieu est une suite de victoires, mais chacune ajoute ce que la menace finale peut détruire.",
+      "correction": ""
+    },
+    "motivations": {
+      "note": "valide",
+      "constat": "Régis : lignée (plans 1-5), puis ruine désormais visible au plan 13 (crinière terne grisonnante, costume déchiré, flacon « CRINIÈRE » barré « FAILLITE » à ses pieds, en écho à la pyramide de flacons du salon) : jalousie + déchéance suffisent à expliquer la bombe. Mathieu : sceptique puis bluffé, il a une raison d'embaucher (personne n'avait senti le pot). Sandrine : protéger Lucas. Le lien entre la faillite de Régis et la perte du nez de Sandrine (son secret) reste hors écran, voir faiblesse deja_vu.",
+      "correction": ""
+    },
+    "retournements": {
+      "note": "valide",
+      "constat": "Plan 3 (la couronne tombe) met la famille dehors ; plan 8 (l'affiche) donne une issue et un lieu ; plans 9-10 (le flair) changent son statut et son foyer ; plan 13 (Régis et la bombe) rouvre la menace. Chaque retournement change la position de quelqu'un.",
+      "correction": ""
+    },
+    "dialogues": {
+      "note": "valide",
+      "constat": "15 répliques courtes, toutes en conflit ou en émotion : « Ça ? Ça n'a même pas de crinière. », « Gris comme moi… Tant mieux. », « Un nez, hein ? Vas-y. », « Celui-là. Il a tourné. », « Alors on sera trois. ». Callback net : « Dehors, toi, ton chiot… » (plan 5) → « Alors on sera trois. » (plan 10). Seule réserve : « J'ai un petit… » annonce un bébé que l'ours voit depuis le plan 9 (faiblesse dialogue_explicatif, mineure).",
+      "correction": ""
+    },
+    "scenes_visuelles": {
+      "note": "valide",
+      "constat": "Les quatre plans muets portent tous un sens : couronne qui tombe et rebondit (plan 3, garder 0,5-3,8 s garde l'impact), porte qui se referme et bande de lumière qui rétrécit (plan 6), affiche « CHERCHE UN NEZ » (plan 8), foule et trophée (plan 11). Le test du flair (plan 9) se lit sans le son : yeux fermés, volute verdâtre, pot écarté, grimace de l'ours.",
+      "correction": ""
+    },
+    "climax": {
+      "note": "valide",
+      "constat": "Plans 11-12 : Pot d'or devant la foule, puis le louveteau gris pose les pattes sur le trophée et dit « Doré ! ». C'est l'ironie que le hook promettait (le fils « pas doré » touche l'or que sa mère a gagné avec le « nez de chien »), et la renaissance est payée avant la menace.",
+      "correction": ""
+    },
+    "fin": {
+      "note": "valide",
+      "constat": "Plan 13 : coupe avant l'acte, bombe levée devant la ruche, kicker qui boucle sur le hook (« Pas d'héritier doré ? Alors pas de miel doré. »), « À SUIVRE… ». Le commentaire épinglé pose une vraie question pour la partie 2. « C'était moi, le doré. » se comprend mieux maintenant que la faillite et la crinière qui grisonne sont visibles.",
+      "correction": ""
+    }
+  },
+  "faiblesses": [
+    {
+      "type": "deja_vu",
+      "gravite": "a_ameliorer",
+      "plans": [13],
+      "constat": "Moteur saturé (revanche_humiliation, comme prodige-34-ans), gardé exprès de la source. L'angle neuf est maintenant visible (lignée dorée contre gris dès le hook, « nez de chien » méprisé au plan 5 puis payé au plan 9), donc je contredis en partie l'indice automatique. Reste prévisible : « il revient ruiné ». Sa faillite n'est pas reliée à ce qu'il a chassé, alors que son secret (sans nez, ses shampoings coulent) ferait de sa chute une conséquence directe, pas une punition.",
+      "correction": "Plan 13 : sur le flacon à ses pieds, étiquette lisible « CRINIÈRE · NOUVEAU PARFUM » sous le tampon « FAILLITE », pour que le spectateur relie parfum raté et nez chassé. Sinon, garder cette révélation pour la partie 2 et le noter dans choix_creatifs."
+    },
+    {
+      "type": "dialogue_explicatif",
+      "gravite": "a_ameliorer",
+      "plans": [10],
+      "constat": "« J'ai un petit… » : le bébé dort dans l'écharpe contre sa poitrine, face à l'ours, depuis le début du plan 9. La réplique annonce ce qu'il voit déjà ; l'émotion (peur d'être refusée) passe, la logique moins.",
+      "correction": "Plan 10 : remplacer « J'ai un petit… » par « Avec lui ? » (elle baisse les yeux vers le bébé). Le callback « Alors on sera trois. » fonctionne toujours."
+    },
+    {
+      "type": "trop_complexe_grok",
+      "gravite": "a_ameliorer",
+      "plans": [9, 10, 11],
+      "constat": "Plan 9 : volutes de parfum stylisées + pot sombre écarté puis goûté du bout de la griffe = petit objet manipulé par deux personnages. Plan 10 : le bébé qui agrippe le doigt de l'ours = contact précis avec un nouveau-né. Plan 11 : foule qui applaudit et lève les bras ensemble (indice automatique confirmé, mais en fond).",
+      "correction": "Plan 9 : garder les cinq pots bien espacés dans l'image de début, le pot du milieu nettement plus sombre ; si les volutes bougent mal, couper sur l'image de fin (grimace). Plan 10 : déjà prévu dans choix_creatifs (couper sur l'image de fin). Plan 11 : foule seulement en fond, une seule action (applaudir)."
+    }
+  ],
+  "points_forts": [
+    "Hook en 8,9 s lisible sans le son (plans 1-3) : couronne d'or et cadre « L'HÉRITIER », bébé gris en plein cadre, couronne qui tombe au ralenti et rebondit. L'injustice est vue avant d'être dite.",
+    "Plan 5 → plan 9 : « ton nez de chien » est l'insulte qui devient la force cachée ; le test du flair la paie sans explication (yeux fermés, volute verdâtre, grimace de l'ours).",
+    "Plan 7 : « Gris comme moi… Tant mieux. » retourne l'insulte en fierté en trois mots, puis le nez qui frémit amène l'affiche sans un mot.",
+    "Callback « Dehors, toi, ton chiot… » (plan 5) → « Alors on sera trois. » (plan 10), et fil de l'or tenu jusqu'au bout : couronne qui tombe → « Doré ! » → « C'était moi, le doré. » → « pas de miel doré ».",
+    "Rythme : 13 plans, 67,8 s au montage, aucun plan coupable sans perte ; chaque plan muet porte une information."
+  ],
+  "risques_production": [
+    "Plans 4-5 : règle conformite.json « aucun bébé dans une scène de dispute ». Bébé hors champ au plan 4 et couverture refermée au plan 5 : écrire « aucun bébé visible » dans les deux prompts et vérifier les clips avant montage.",
+    "Plans 1 et 3 : la couronne doit rester identique (petit objet entre deux plans) ; même description copiée, comparer les deux images. Le signal automatique « bébé » sur ces plans est un faux positif (taille de la couronne).",
+    "Plan 6 : porte qui se referme + bande de lumière qui rétrécit + pluie : Grok peut figer la porte ; l'image de début porte déjà le sens (porte ouverte, elle seule dehors).",
+    "Plan 13 : bombe levée près du visage, l'étiquette « INSECTICIDE » et le flacon « FAILLITE » se déformeront en mouvement ; ne compter sur ces textes que dans les images de début et de fin.",
+    "Plan 12 : petit louveteau qui pose les deux pattes sur le trophée tenu par la louve pendant que l'ours le porte : contact à trois ; si raté, garder l'image de fin."
+  ],
+  "verdict": "correct",
+  "resume": "Plus grande force : une injustice comprise en images en moins de 9 s, et l'insulte « nez de chien » qui devient la force qui sauve Sandrine, avec un fil de l'or qui paie jusqu'au kicker. Plus gros risque : la chute de Régis reste attendue faute de lien visible entre sa faillite et le nez qu'il a chassé, et les plans 9-10 reposent sur des gestes précis que Grok peut rater."
+}

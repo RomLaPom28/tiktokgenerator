@@ -1,0 +1,115 @@
+{
+  "_lisez_moi": "ADN = description copiée MOT POUR MOT dans chaque prompt image où le personnage apparaît. voix = copiée mot pour mot dans chaque prompt Grok. etiquette = comment Grok désigne le personnage à l'image (il ne connaît pas les prénoms).",
+  "style": "Animation 3D cartoon stylisée façon long-métrage d'animation premium (pas photoréaliste) : animaux anthropomorphes aux proportions cartoon, tête un peu grosse, grands yeux brillants et expressifs, sourcils très mobiles, expressions et poses exagérées, fourrure douce stylisée, vêtements stylisés. Couleurs saturées et chaudes, lumière dorée de miel, contre-jours dramatiques. Décors d'une ville fictive et d'une campagne fleurie remplis de figurants animaux, textes et chiffres fictifs lisibles dans le décor.",
+  "personnages": [
+    {
+      "id": "regis",
+      "nom": "Régis",
+      "animal": "lion",
+      "etiquette": "le lion à crinière dorée",
+      "adn": "Régis, lion de 45 ans, grand et massif, immense crinière dorée bouclée et brillante coiffée comme un brushing, museau large, sourcils épais, petits yeux ambrés hautains, mâchoire carrée, chevalière en or à la patte droite",
+      "tenues": {
+        "base": "costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière",
+        "ruine": "le même costume doré déchiré et taché de boue, cravate desserrée, chemise noire sortie du pantalon, crinière terne et emmêlée pleine de brindilles"
+      },
+      "voix": "voix d'homme de 45 ans, grave et rugissante, qui roule les R quand il s'énerve ; plus tard rauque et brisée",
+      "caractere": "patron des shampoings « Crinière », vaniteux, ne jure que par la lignée, méprise tout ce qui est gris",
+      "objectif": "un héritier à crinière dorée pour reprendre son empire",
+      "secret": "ses shampoings ne se vendent plus : sans un nez pour créer les parfums, sa marque coule",
+      "tics": [
+        "se recoiffe la crinière des deux pattes avant de parler",
+        "rugit un petit coup de gorge quand on le contredit",
+        "fait tourner sa chevalière en or"
+      ],
+      "replique_fetiche": "Chez nous, on naît doré.",
+      "ref": "refs/regis.png"
+    },
+    {
+      "id": "sandrine",
+      "nom": "Sandrine",
+      "animal": "louve",
+      "etiquette": "la louve grise",
+      "adn": "Sandrine, louve de 38 ans, élancée, pelage gris argenté avec le ventre crème, longues oreilles pointues, grands yeux bleu clair très expressifs, long museau fin à la truffe noire brillante, petite mèche blanche sur le front",
+      "tenues": {
+        "base": "robe de maison lavande toute simple, gilet gris en laine, collier fin avec un pendentif en forme de goutte",
+        "travail": "combinaison d'apicultrice blanche ouverte sur un t-shirt jaune miel, chapeau à voilette relevé sur la tête",
+        "fete": "robe longue en satin couleur miel doré, épaules nues, collier de petites perles ambrées"
+      },
+      "voix": "voix de femme de 38 ans, douce et chaude, qui tremble quand on la blesse puis devient posée et tranchante",
+      "caractere": "mère courage, discrète, s'est toujours crue « bonne à rien » à côté de Régis",
+      "objectif": "offrir un avenir à ses trois louveteaux",
+      "secret": "le meilleur flair de la vallée : elle sent une ruche malade à vingt mètres",
+      "tics": [
+        "renifle l'air en fermant les yeux avant de décider",
+        "remet sa mèche blanche derrière l'oreille",
+        "serre ses petits contre elle avec la queue"
+      ],
+      "replique_fetiche": "Le nez ne ment pas.",
+      "ref": "refs/sandrine.png"
+    },
+    {
+      "id": "lucas",
+      "nom": "Lucas",
+      "animal": "louveteau",
+      "etiquette": "le petit louveteau gris",
+      "adn": "Lucas, louveteau de 6 ans, tout rond, pelage gris clair duveteux, énormes yeux bleus brillants, grandes oreilles pointues trop grandes pour sa tête, une oreille qui retombe, petite truffe noire",
+      "tenues": {
+        "base": "pull rayé bleu et blanc trop grand, petit short beige, chaussettes dépareillées",
+        "fete": "petit gilet de costume crème, nœud papillon jaune miel, chemise blanche"
+      },
+      "voix": "voix de petit garçon de 6 ans, aiguë et innocente",
+      "caractere": "curieux, dit tout ce qu'il pense, adore sa mère",
+      "objectif": "comprendre pourquoi son père ne veut pas de lui",
+      "secret": "il a gardé la vieille photo de famille dans sa poche",
+      "tics": [
+        "tire sur le gilet de sa mère pour poser une question",
+        "son oreille tombante se dresse quand il est content",
+        "renifle tout comme sa mère"
+      ],
+      "replique_fetiche": "Maman, pourquoi ?",
+      "ref": "refs/lucas.png"
+    },
+    {
+      "id": "mathieu",
+      "nom": "Mathieu",
+      "animal": "ours brun",
+      "etiquette": "l'ours brun",
+      "adn": "Mathieu, ours brun de 40 ans, grand et rond, pelage brun chocolat doux, bonne tête ronde, petits yeux marron rieurs et bienveillants, petites oreilles rondes, barbe un peu plus claire autour du museau",
+      "tenues": {
+        "base": "salopette en toile beige d'apiculteur sur une chemise à carreaux rouges retroussée, gants d'apiculteur glissés dans la poche",
+        "fete": "costume crème en lin, chemise blanche ouverte, petite abeille dorée épinglée au revers"
+      },
+      "voix": "voix d'homme de 40 ans, grave et ronde, lente et rassurante, avec un petit rire dans la gorge",
+      "caractere": "apiculteur bon et simple, héritier de la miellerie de son grand-père, au bord de la faillite",
+      "objectif": "sauver les ruches de la miellerie familiale",
+      "secret": "il a mis sa maison en gage pour garder la miellerie",
+      "tics": [
+        "se frotte la nuque quand il est ému",
+        "goûte le miel du bout de la griffe",
+        "parle doucement aux abeilles"
+      ],
+      "replique_fetiche": "Ici, on juge au goût.",
+      "ref": "refs/mathieu.png"
+    },
+    {
+      "id": "franck",
+      "nom": "Franck",
+      "animal": "rhinocéros",
+      "etiquette": "le rhinocéros vigile",
+      "adn": "Franck, rhinocéros de 35 ans, énorme et carré, peau grise épaisse, grande corne sur le museau, petits yeux plissés, oreillette noire à l'oreille",
+      "tenues": {
+        "base": "costume noir de vigile trop serré aux épaules, badge « SÉCURITÉ » sur la poitrine, lunettes noires sur le front"
+      },
+      "voix": "voix d'homme de 35 ans, très grave, lente et sèche",
+      "caractere": "vigile de la Fête du Miel, peu de mots, aucune patience",
+      "objectif": "que la fête se passe sans incident",
+      "secret": "il a été renvoyé par Régis il y a dix ans",
+      "tics": [
+        "croise les bras en gonflant le torse",
+        "touche son oreillette avant d'agir"
+      ],
+      "replique_fetiche": "Dehors.",
+      "ref": "refs/franck.png"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "verifie": true,
+  "source": "dissection.md (lecture complète)",
+  "contexte": {
+    "domaine": "famille",
+    "ton": "drame",
+    "format": "unique",
+    "serie": null
+  },
+  "mecaniques": [
+    {"id": "humiliation_injuste", "variante": null, "t": 0.0, "preuve": "le père rejette le nouveau-né et chasse la famille pour sa couleur (r1-r5)"},
+    {"id": "renversement_statut", "variante": null, "t": 37.0, "preuve": "la mère rejetée vit dans le luxe, le père ruiné mendie (r11-r12, r25)"},
+    {"id": "ironie_dramatique", "variante": null, "t": 45.3, "preuve": "le spectateur voit le père épier et sortir le poison, la famille ne le sait pas (r13-r15)"},
+    {"id": "double_retournement", "variante": null, "t": 92.2, "preuve": "après la punition, le kicker : le nouveau bébé aura la couleur qu'il voulait (r26-r27)"}
+  ]
+}

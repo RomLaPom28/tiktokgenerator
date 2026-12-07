@@ -1,0 +1,1624 @@
+{
+  "langue": "en",
+  "phrases": [
+    {
+      "debut": 0.0,
+      "fin": 3.74,
+      "texte": "Another green one? I demanded a purple heir to lead my empire!"
+    },
+    {
+      "debut": 3.84,
+      "fin": 4.76,
+      "texte": "He's your son! He's-"
+    },
+    {
+      "debut": 4.76,
+      "fin": 7.58,
+      "texte": "He is a weed! You are all garbage! Get out of my sight!"
+    },
+    {
+      "debut": 9.78,
+      "fin": 13.28,
+      "texte": "You are abandoning your own flesh and blood over a color?"
+    },
+    {
+      "debut": 13.72,
+      "fin": 16.44,
+      "texte": "My blood is royal purple. Yours is just sour."
+    },
+    {
+      "debut": 19.14,
+      "fin": 20.94,
+      "texte": "Mommy, is it because we are green?"
+    },
+    {
+      "debut": 21.66,
+      "fin": 25.86,
+      "texte": "No, my darling. It's because he is blind. But we will show him."
+    },
+    {
+      "debut": 27.99,
+      "fin": 32.05,
+      "texte": "The color of the skin doesn't matter. It's the sweetness of the soul. Welcome to the team."
+    },
+    {
+      "debut": 32.75,
+      "fin": 34.17,
+      "texte": "You're giving us a chance?"
+    },
+    {
+      "debut": 34.81,
+      "fin": 36.19,
+      "texte": "I'm giving you a future."
+    },
+    {
+      "debut": 37.19,
+      "fin": 39.45,
+      "texte": "To think I once believed I was worthless."
+    },
+    {
+      "debut": 40.05,
+      "fin": 43.23,
+      "texte": "You were always a diamond, my love. He was just a stone."
+    },
+    {
+      "debut": 45.33,
+      "fin": 47.85,
+      "texte": "My vineyard drying up, I need a partner."
+    },
+    {
+      "debut": 48.69,
+      "fin": 49.95,
+      "texte": "I need her."
+    },
+    {
+      "debut": 53.71,
+      "fin": 56.97,
+      "texte": "If I can't have a purple legacy, no one will have a green one!"
+    },
+    {
+      "debut": 57.09,
+      "fin": 59.53,
+      "texte": "Look, Mommy! The mean purple man is back!"
+    },
+    {
+      "debut": 60.53,
+      "fin": 62.57,
+      "texte": "How dare you ruin our celebration!"
+    },
+    {
+      "debut": 63.21,
+      "fin": 64.47,
+      "texte": "Disgraceful! Get him out!"
+    },
+    {
+      "debut": 65.25,
+      "fin": 69.05,
+      "texte": "Please! I was wrong! Look at how strong the boys are! Let me back in!"
+    },
+    {
+      "debut": 69.73,
+      "fin": 72.73,
+      "texte": "You didn't want green when they were hungry. Don't seek green now that I'm rich."
+    },
+    {
+      "debut": 73.89,
+      "fin": 75.83,
+      "texte": "I'm the king! I'm the purple king!"
+    },
+    {
+      "debut": 77.49,
+      "fin": 79.57,
+      "texte": "You're just a rot in the bin now."
+    },
+    {
+      "debut": 81.87,
+      "fin": 82.63,
+      "texte": "My new daddy."
+    },
+    {
+      "debut": 83.01,
+      "fin": 84.93,
+      "texte": "He loves you too, my little emerald."
+    },
+    {
+      "debut": 87.29,
+      "fin": 90.69,
+      "texte": "I wanted a purple sun, but I ended up with a gray life."
+    },
+    {
+      "debut": 92.17,
+      "fin": 95.63,
+      "texte": "I'm pregnant again, and this time it's a purple-red hybrid."
+    },
+    {
+      "debut": 95.63,
+      "fin": 98.55,
+      "texte": "He would have hated how beautiful it is."
+    }
+  ],
+  "mots": [
+    {
+      "debut": 0.0,
+      "fin": 0.36,
+      "mot": "Another",
+      "p": 0.89
+    },
+    {
+      "debut": 0.36,
+      "fin": 0.72,
+      "mot": "green",
+      "p": 0.95
+    },
+    {
+      "debut": 0.72,
+      "fin": 1.02,
+      "mot": "one?",
+      "p": 1.0
+    },
+    {
+      "debut": 1.3,
+      "fin": 1.54,
+      "mot": "I",
+      "p": 0.99
+    },
+    {
+      "debut": 1.54,
+      "fin": 1.9,
+      "mot": "demanded",
+      "p": 0.97
+    },
+    {
+      "debut": 1.9,
+      "fin": 2.2,
+      "mot": "a",
+      "p": 0.99
+    },
+    {
+      "debut": 2.2,
+      "fin": 2.46,
+      "mot": "purple",
+      "p": 0.93
+    },
+    {
+      "debut": 2.46,
+      "fin": 2.6,
+      "mot": "heir",
+      "p": 0.84
+    },
+    {
+      "debut": 2.6,
+      "fin": 2.78,
+      "mot": "to",
+      "p": 0.99
+    },
+    {
+      "debut": 2.78,
+      "fin": 2.92,
+      "mot": "lead",
+      "p": 1.0
+    },
+    {
+      "debut": 2.92,
+      "fin": 3.18,
+      "mot": "my",
+      "p": 1.0
+    },
+    {
+      "debut": 3.18,
+      "fin": 3.74,
+      "mot": "empire!",
+      "p": 0.94
+    },
+    {
+      "debut": 3.84,
+      "fin": 4.1,
+      "mot": "He's",
+      "p": 0.77
+    },
+    {
+      "debut": 4.1,
+      "fin": 4.38,
+      "mot": "your",
+      "p": 0.99
+    },
+    {
+      "debut": 4.38,
+      "fin": 4.54,
+      "mot": "son!",
+      "p": 0.99
+    },
+    {
+      "debut": 4.58,
+      "fin": 4.76,
+      "mot": "He's",
+      "p": 0.93
+    },
+    {
+      "debut": 4.76,
+      "fin": 4.76,
+      "mot": "-",
+      "p": 0.23
+    },
+    {
+      "debut": 4.76,
+      "fin": 4.92,
+      "mot": "He",
+      "p": 0.74
+    },
+    {
+      "debut": 4.92,
+      "fin": 5.16,
+      "mot": "is",
+      "p": 0.81
+    },
+    {
+      "debut": 5.16,
+      "fin": 5.36,
+      "mot": "a",
+      "p": 0.99
+    },
+    {
+      "debut": 5.36,
+      "fin": 5.5,
+      "mot": "weed!",
+      "p": 0.91
+    },
+    {
+      "debut": 5.56,
+      "fin": 5.74,
+      "mot": "You",
+      "p": 0.99
+    },
+    {
+      "debut": 5.74,
+      "fin": 5.94,
+      "mot": "are",
+      "p": 0.98
+    },
+    {
+      "debut": 5.94,
+      "fin": 6.14,
+      "mot": "all",
+      "p": 0.99
+    },
+    {
+      "debut": 6.14,
+      "fin": 6.46,
+      "mot": "garbage!",
+      "p": 1.0
+    },
+    {
+      "debut": 6.54,
+      "fin": 6.74,
+      "mot": "Get",
+      "p": 0.98
+    },
+    {
+      "debut": 6.74,
+      "fin": 6.9,
+      "mot": "out",
+      "p": 0.99
+    },
+    {
+      "debut": 6.9,
+      "fin": 7.04,
+      "mot": "of",
+      "p": 0.99
+    },
+    {
+      "debut": 7.04,
+      "fin": 7.32,
+      "mot": "my",
+      "p": 1.0
+    },
+    {
+      "debut": 7.32,
+      "fin": 7.58,
+      "mot": "sight!",
+      "p": 1.0
+    },
+    {
+      "debut": 9.78,
+      "fin": 10.26,
+      "mot": "You",
+      "p": 0.89
+    },
+    {
+      "debut": 10.26,
+      "fin": 10.66,
+      "mot": "are",
+      "p": 0.98
+    },
+    {
+      "debut": 10.66,
+      "fin": 11.18,
+      "mot": "abandoning",
+      "p": 1.0
+    },
+    {
+      "debut": 11.18,
+      "fin": 11.4,
+      "mot": "your",
+      "p": 1.0
+    },
+    {
+      "debut": 11.4,
+      "fin": 11.7,
+      "mot": "own",
+      "p": 1.0
+    },
+    {
+      "debut": 11.7,
+      "fin": 11.92,
+      "mot": "flesh",
+      "p": 1.0
+    },
+    {
+      "debut": 11.92,
+      "fin": 12.2,
+      "mot": "and",
+      "p": 1.0
+    },
+    {
+      "debut": 12.2,
+      "fin": 12.4,
+      "mot": "blood",
+      "p": 1.0
+    },
+    {
+      "debut": 12.4,
+      "fin": 12.74,
+      "mot": "over",
+      "p": 0.99
+    },
+    {
+      "debut": 12.74,
+      "fin": 13.04,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 13.04,
+      "fin": 13.28,
+      "mot": "color?",
+      "p": 0.94
+    },
+    {
+      "debut": 13.72,
+      "fin": 13.98,
+      "mot": "My",
+      "p": 0.99
+    },
+    {
+      "debut": 13.98,
+      "fin": 14.22,
+      "mot": "blood",
+      "p": 1.0
+    },
+    {
+      "debut": 14.22,
+      "fin": 14.5,
+      "mot": "is",
+      "p": 1.0
+    },
+    {
+      "debut": 14.5,
+      "fin": 14.72,
+      "mot": "royal",
+      "p": 0.93
+    },
+    {
+      "debut": 14.72,
+      "fin": 15.1,
+      "mot": "purple.",
+      "p": 0.99
+    },
+    {
+      "debut": 15.18,
+      "fin": 15.48,
+      "mot": "Yours",
+      "p": 0.99
+    },
+    {
+      "debut": 15.48,
+      "fin": 15.74,
+      "mot": "is",
+      "p": 1.0
+    },
+    {
+      "debut": 15.74,
+      "fin": 16.02,
+      "mot": "just",
+      "p": 1.0
+    },
+    {
+      "debut": 16.02,
+      "fin": 16.44,
+      "mot": "sour.",
+      "p": 0.99
+    },
+    {
+      "debut": 19.14,
+      "fin": 19.42,
+      "mot": "Mommy,",
+      "p": 0.96
+    },
+    {
+      "debut": 19.62,
+      "fin": 19.84,
+      "mot": "is",
+      "p": 0.99
+    },
+    {
+      "debut": 19.84,
+      "fin": 20.0,
+      "mot": "it",
+      "p": 1.0
+    },
+    {
+      "debut": 20.0,
+      "fin": 20.22,
+      "mot": "because",
+      "p": 1.0
+    },
+    {
+      "debut": 20.22,
+      "fin": 20.4,
+      "mot": "we",
+      "p": 1.0
+    },
+    {
+      "debut": 20.4,
+      "fin": 20.6,
+      "mot": "are",
+      "p": 0.99
+    },
+    {
+      "debut": 20.6,
+      "fin": 20.94,
+      "mot": "green?",
+      "p": 1.0
+    },
+    {
+      "debut": 21.66,
+      "fin": 21.98,
+      "mot": "No,",
+      "p": 1.0
+    },
+    {
+      "debut": 22.0,
+      "fin": 22.24,
+      "mot": "my",
+      "p": 1.0
+    },
+    {
+      "debut": 22.24,
+      "fin": 22.56,
+      "mot": "darling.",
+      "p": 0.99
+    },
+    {
+      "debut": 22.84,
+      "fin": 23.12,
+      "mot": "It's",
+      "p": 0.99
+    },
+    {
+      "debut": 23.12,
+      "fin": 23.34,
+      "mot": "because",
+      "p": 1.0
+    },
+    {
+      "debut": 23.34,
+      "fin": 23.52,
+      "mot": "he",
+      "p": 1.0
+    },
+    {
+      "debut": 23.52,
+      "fin": 23.74,
+      "mot": "is",
+      "p": 0.99
+    },
+    {
+      "debut": 23.74,
+      "fin": 24.22,
+      "mot": "blind.",
+      "p": 1.0
+    },
+    {
+      "debut": 24.72,
+      "fin": 24.96,
+      "mot": "But",
+      "p": 0.99
+    },
+    {
+      "debut": 24.96,
+      "fin": 25.14,
+      "mot": "we",
+      "p": 0.98
+    },
+    {
+      "debut": 25.14,
+      "fin": 25.34,
+      "mot": "will",
+      "p": 1.0
+    },
+    {
+      "debut": 25.34,
+      "fin": 25.58,
+      "mot": "show",
+      "p": 1.0
+    },
+    {
+      "debut": 25.58,
+      "fin": 25.86,
+      "mot": "him.",
+      "p": 1.0
+    },
+    {
+      "debut": 27.99,
+      "fin": 28.13,
+      "mot": "The",
+      "p": 0.99
+    },
+    {
+      "debut": 28.13,
+      "fin": 28.35,
+      "mot": "color",
+      "p": 0.99
+    },
+    {
+      "debut": 28.35,
+      "fin": 28.49,
+      "mot": "of",
+      "p": 1.0
+    },
+    {
+      "debut": 28.49,
+      "fin": 28.69,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 28.69,
+      "fin": 28.81,
+      "mot": "skin",
+      "p": 1.0
+    },
+    {
+      "debut": 28.81,
+      "fin": 29.09,
+      "mot": "doesn't",
+      "p": 1.0
+    },
+    {
+      "debut": 29.09,
+      "fin": 29.43,
+      "mot": "matter.",
+      "p": 1.0
+    },
+    {
+      "debut": 29.77,
+      "fin": 30.09,
+      "mot": "It's",
+      "p": 0.99
+    },
+    {
+      "debut": 30.09,
+      "fin": 30.25,
+      "mot": "the",
+      "p": 1.0
+    },
+    {
+      "debut": 30.25,
+      "fin": 30.47,
+      "mot": "sweetness",
+      "p": 1.0
+    },
+    {
+      "debut": 30.47,
+      "fin": 30.69,
+      "mot": "of",
+      "p": 1.0
+    },
+    {
+      "debut": 30.69,
+      "fin": 30.89,
+      "mot": "the",
+      "p": 1.0
+    },
+    {
+      "debut": 30.89,
+      "fin": 31.07,
+      "mot": "soul.",
+      "p": 1.0
+    },
+    {
+      "debut": 31.33,
+      "fin": 31.59,
+      "mot": "Welcome",
+      "p": 1.0
+    },
+    {
+      "debut": 31.59,
+      "fin": 31.71,
+      "mot": "to",
+      "p": 1.0
+    },
+    {
+      "debut": 31.71,
+      "fin": 31.85,
+      "mot": "the",
+      "p": 1.0
+    },
+    {
+      "debut": 31.85,
+      "fin": 32.05,
+      "mot": "team.",
+      "p": 0.99
+    },
+    {
+      "debut": 32.75,
+      "fin": 33.11,
+      "mot": "You're",
+      "p": 0.86
+    },
+    {
+      "debut": 33.11,
+      "fin": 33.33,
+      "mot": "giving",
+      "p": 1.0
+    },
+    {
+      "debut": 33.33,
+      "fin": 33.59,
+      "mot": "us",
+      "p": 1.0
+    },
+    {
+      "debut": 33.59,
+      "fin": 33.77,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 33.77,
+      "fin": 34.17,
+      "mot": "chance?",
+      "p": 1.0
+    },
+    {
+      "debut": 34.81,
+      "fin": 35.01,
+      "mot": "I'm",
+      "p": 0.97
+    },
+    {
+      "debut": 35.01,
+      "fin": 35.15,
+      "mot": "giving",
+      "p": 1.0
+    },
+    {
+      "debut": 35.15,
+      "fin": 35.39,
+      "mot": "you",
+      "p": 1.0
+    },
+    {
+      "debut": 35.39,
+      "fin": 35.47,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 35.47,
+      "fin": 36.19,
+      "mot": "future.",
+      "p": 1.0
+    },
+    {
+      "debut": 37.19,
+      "fin": 37.31,
+      "mot": "To",
+      "p": 0.97
+    },
+    {
+      "debut": 37.31,
+      "fin": 37.49,
+      "mot": "think",
+      "p": 1.0
+    },
+    {
+      "debut": 37.49,
+      "fin": 37.69,
+      "mot": "I",
+      "p": 0.95
+    },
+    {
+      "debut": 37.69,
+      "fin": 37.97,
+      "mot": "once",
+      "p": 1.0
+    },
+    {
+      "debut": 37.97,
+      "fin": 38.35,
+      "mot": "believed",
+      "p": 1.0
+    },
+    {
+      "debut": 38.35,
+      "fin": 38.59,
+      "mot": "I",
+      "p": 0.97
+    },
+    {
+      "debut": 38.59,
+      "fin": 38.87,
+      "mot": "was",
+      "p": 1.0
+    },
+    {
+      "debut": 38.87,
+      "fin": 39.45,
+      "mot": "worthless.",
+      "p": 0.98
+    },
+    {
+      "debut": 40.05,
+      "fin": 40.13,
+      "mot": "You",
+      "p": 0.99
+    },
+    {
+      "debut": 40.13,
+      "fin": 40.35,
+      "mot": "were",
+      "p": 0.98
+    },
+    {
+      "debut": 40.35,
+      "fin": 40.67,
+      "mot": "always",
+      "p": 0.99
+    },
+    {
+      "debut": 40.67,
+      "fin": 40.79,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 40.79,
+      "fin": 41.11,
+      "mot": "diamond,",
+      "p": 0.98
+    },
+    {
+      "debut": 41.23,
+      "fin": 41.41,
+      "mot": "my",
+      "p": 1.0
+    },
+    {
+      "debut": 41.41,
+      "fin": 41.63,
+      "mot": "love.",
+      "p": 1.0
+    },
+    {
+      "debut": 41.99,
+      "fin": 42.11,
+      "mot": "He",
+      "p": 0.99
+    },
+    {
+      "debut": 42.11,
+      "fin": 42.37,
+      "mot": "was",
+      "p": 1.0
+    },
+    {
+      "debut": 42.37,
+      "fin": 42.69,
+      "mot": "just",
+      "p": 1.0
+    },
+    {
+      "debut": 42.69,
+      "fin": 42.93,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 42.93,
+      "fin": 43.23,
+      "mot": "stone.",
+      "p": 1.0
+    },
+    {
+      "debut": 45.33,
+      "fin": 45.71,
+      "mot": "My",
+      "p": 0.92
+    },
+    {
+      "debut": 45.71,
+      "fin": 46.13,
+      "mot": "vineyard",
+      "p": 0.95
+    },
+    {
+      "debut": 46.13,
+      "fin": 46.49,
+      "mot": "drying",
+      "p": 0.77
+    },
+    {
+      "debut": 46.49,
+      "fin": 46.77,
+      "mot": "up,",
+      "p": 1.0
+    },
+    {
+      "debut": 46.83,
+      "fin": 46.93,
+      "mot": "I",
+      "p": 1.0
+    },
+    {
+      "debut": 46.93,
+      "fin": 47.13,
+      "mot": "need",
+      "p": 1.0
+    },
+    {
+      "debut": 47.13,
+      "fin": 47.45,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 47.45,
+      "fin": 47.85,
+      "mot": "partner.",
+      "p": 0.98
+    },
+    {
+      "debut": 48.69,
+      "fin": 49.17,
+      "mot": "I",
+      "p": 1.0
+    },
+    {
+      "debut": 49.17,
+      "fin": 49.47,
+      "mot": "need",
+      "p": 1.0
+    },
+    {
+      "debut": 49.47,
+      "fin": 49.95,
+      "mot": "her.",
+      "p": 0.92
+    },
+    {
+      "debut": 53.71,
+      "fin": 53.87,
+      "mot": "If",
+      "p": 0.97
+    },
+    {
+      "debut": 53.87,
+      "fin": 54.11,
+      "mot": "I",
+      "p": 0.99
+    },
+    {
+      "debut": 54.11,
+      "fin": 54.35,
+      "mot": "can't",
+      "p": 1.0
+    },
+    {
+      "debut": 54.35,
+      "fin": 54.53,
+      "mot": "have",
+      "p": 1.0
+    },
+    {
+      "debut": 54.53,
+      "fin": 54.69,
+      "mot": "a",
+      "p": 0.99
+    },
+    {
+      "debut": 54.69,
+      "fin": 54.95,
+      "mot": "purple",
+      "p": 0.72
+    },
+    {
+      "debut": 54.95,
+      "fin": 55.41,
+      "mot": "legacy,",
+      "p": 0.99
+    },
+    {
+      "debut": 55.63,
+      "fin": 55.87,
+      "mot": "no",
+      "p": 0.97
+    },
+    {
+      "debut": 55.87,
+      "fin": 56.01,
+      "mot": "one",
+      "p": 0.98
+    },
+    {
+      "debut": 56.01,
+      "fin": 56.19,
+      "mot": "will",
+      "p": 1.0
+    },
+    {
+      "debut": 56.19,
+      "fin": 56.35,
+      "mot": "have",
+      "p": 1.0
+    },
+    {
+      "debut": 56.35,
+      "fin": 56.57,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 56.57,
+      "fin": 56.77,
+      "mot": "green",
+      "p": 1.0
+    },
+    {
+      "debut": 56.77,
+      "fin": 56.97,
+      "mot": "one!",
+      "p": 1.0
+    },
+    {
+      "debut": 57.09,
+      "fin": 57.37,
+      "mot": "Look,",
+      "p": 0.99
+    },
+    {
+      "debut": 57.51,
+      "fin": 57.71,
+      "mot": "Mommy!",
+      "p": 0.48
+    },
+    {
+      "debut": 57.87,
+      "fin": 58.09,
+      "mot": "The",
+      "p": 0.99
+    },
+    {
+      "debut": 58.09,
+      "fin": 58.33,
+      "mot": "mean",
+      "p": 0.93
+    },
+    {
+      "debut": 58.33,
+      "fin": 58.71,
+      "mot": "purple",
+      "p": 0.94
+    },
+    {
+      "debut": 58.71,
+      "fin": 58.91,
+      "mot": "man",
+      "p": 1.0
+    },
+    {
+      "debut": 58.91,
+      "fin": 59.17,
+      "mot": "is",
+      "p": 1.0
+    },
+    {
+      "debut": 59.17,
+      "fin": 59.53,
+      "mot": "back!",
+      "p": 1.0
+    },
+    {
+      "debut": 60.53,
+      "fin": 60.83,
+      "mot": "How",
+      "p": 0.97
+    },
+    {
+      "debut": 60.83,
+      "fin": 61.19,
+      "mot": "dare",
+      "p": 0.93
+    },
+    {
+      "debut": 61.19,
+      "fin": 61.43,
+      "mot": "you",
+      "p": 1.0
+    },
+    {
+      "debut": 61.43,
+      "fin": 61.65,
+      "mot": "ruin",
+      "p": 1.0
+    },
+    {
+      "debut": 61.65,
+      "fin": 61.95,
+      "mot": "our",
+      "p": 1.0
+    },
+    {
+      "debut": 61.95,
+      "fin": 62.57,
+      "mot": "celebration!",
+      "p": 1.0
+    },
+    {
+      "debut": 63.21,
+      "fin": 63.69,
+      "mot": "Disgraceful!",
+      "p": 0.96
+    },
+    {
+      "debut": 63.73,
+      "fin": 63.95,
+      "mot": "Get",
+      "p": 1.0
+    },
+    {
+      "debut": 63.95,
+      "fin": 64.17,
+      "mot": "him",
+      "p": 0.95
+    },
+    {
+      "debut": 64.17,
+      "fin": 64.47,
+      "mot": "out!",
+      "p": 1.0
+    },
+    {
+      "debut": 65.25,
+      "fin": 65.69,
+      "mot": "Please!",
+      "p": 0.24
+    },
+    {
+      "debut": 65.91,
+      "fin": 66.05,
+      "mot": "I",
+      "p": 0.99
+    },
+    {
+      "debut": 66.05,
+      "fin": 66.31,
+      "mot": "was",
+      "p": 0.99
+    },
+    {
+      "debut": 66.31,
+      "fin": 66.61,
+      "mot": "wrong!",
+      "p": 1.0
+    },
+    {
+      "debut": 66.83,
+      "fin": 66.97,
+      "mot": "Look",
+      "p": 0.99
+    },
+    {
+      "debut": 66.97,
+      "fin": 67.07,
+      "mot": "at",
+      "p": 0.96
+    },
+    {
+      "debut": 67.07,
+      "fin": 67.25,
+      "mot": "how",
+      "p": 1.0
+    },
+    {
+      "debut": 67.25,
+      "fin": 67.43,
+      "mot": "strong",
+      "p": 1.0
+    },
+    {
+      "debut": 67.43,
+      "fin": 67.61,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 67.61,
+      "fin": 67.77,
+      "mot": "boys",
+      "p": 0.99
+    },
+    {
+      "debut": 67.77,
+      "fin": 68.05,
+      "mot": "are!",
+      "p": 1.0
+    },
+    {
+      "debut": 68.07,
+      "fin": 68.21,
+      "mot": "Let",
+      "p": 0.96
+    },
+    {
+      "debut": 68.21,
+      "fin": 68.37,
+      "mot": "me",
+      "p": 1.0
+    },
+    {
+      "debut": 68.37,
+      "fin": 68.67,
+      "mot": "back",
+      "p": 0.99
+    },
+    {
+      "debut": 68.67,
+      "fin": 69.05,
+      "mot": "in!",
+      "p": 1.0
+    },
+    {
+      "debut": 69.73,
+      "fin": 69.79,
+      "mot": "You",
+      "p": 0.91
+    },
+    {
+      "debut": 69.79,
+      "fin": 69.95,
+      "mot": "didn't",
+      "p": 1.0
+    },
+    {
+      "debut": 69.95,
+      "fin": 70.13,
+      "mot": "want",
+      "p": 1.0
+    },
+    {
+      "debut": 70.13,
+      "fin": 70.33,
+      "mot": "green",
+      "p": 0.97
+    },
+    {
+      "debut": 70.33,
+      "fin": 70.45,
+      "mot": "when",
+      "p": 0.99
+    },
+    {
+      "debut": 70.45,
+      "fin": 70.61,
+      "mot": "they",
+      "p": 1.0
+    },
+    {
+      "debut": 70.61,
+      "fin": 70.75,
+      "mot": "were",
+      "p": 0.99
+    },
+    {
+      "debut": 70.75,
+      "fin": 71.01,
+      "mot": "hungry.",
+      "p": 1.0
+    },
+    {
+      "debut": 71.23,
+      "fin": 71.49,
+      "mot": "Don't",
+      "p": 1.0
+    },
+    {
+      "debut": 71.49,
+      "fin": 71.65,
+      "mot": "seek",
+      "p": 0.96
+    },
+    {
+      "debut": 71.65,
+      "fin": 71.85,
+      "mot": "green",
+      "p": 0.99
+    },
+    {
+      "debut": 71.85,
+      "fin": 72.05,
+      "mot": "now",
+      "p": 0.97
+    },
+    {
+      "debut": 72.05,
+      "fin": 72.13,
+      "mot": "that",
+      "p": 0.99
+    },
+    {
+      "debut": 72.13,
+      "fin": 72.29,
+      "mot": "I'm",
+      "p": 0.98
+    },
+    {
+      "debut": 72.29,
+      "fin": 72.73,
+      "mot": "rich.",
+      "p": 1.0
+    },
+    {
+      "debut": 73.89,
+      "fin": 74.01,
+      "mot": "I'm",
+      "p": 0.93
+    },
+    {
+      "debut": 74.01,
+      "fin": 74.27,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 74.27,
+      "fin": 74.51,
+      "mot": "king!",
+      "p": 0.72
+    },
+    {
+      "debut": 74.73,
+      "fin": 74.95,
+      "mot": "I'm",
+      "p": 1.0
+    },
+    {
+      "debut": 74.95,
+      "fin": 75.11,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 75.11,
+      "fin": 75.43,
+      "mot": "purple",
+      "p": 0.68
+    },
+    {
+      "debut": 75.43,
+      "fin": 75.83,
+      "mot": "king!",
+      "p": 0.97
+    },
+    {
+      "debut": 77.49,
+      "fin": 77.93,
+      "mot": "You're",
+      "p": 0.62
+    },
+    {
+      "debut": 77.93,
+      "fin": 78.23,
+      "mot": "just",
+      "p": 1.0
+    },
+    {
+      "debut": 78.23,
+      "fin": 78.39,
+      "mot": "a",
+      "p": 0.99
+    },
+    {
+      "debut": 78.39,
+      "fin": 78.53,
+      "mot": "rot",
+      "p": 0.96
+    },
+    {
+      "debut": 78.53,
+      "fin": 78.69,
+      "mot": "in",
+      "p": 0.99
+    },
+    {
+      "debut": 78.69,
+      "fin": 78.87,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 78.87,
+      "fin": 78.99,
+      "mot": "bin",
+      "p": 1.0
+    },
+    {
+      "debut": 78.99,
+      "fin": 79.57,
+      "mot": "now.",
+      "p": 0.95
+    },
+    {
+      "debut": 81.87,
+      "fin": 81.99,
+      "mot": "My",
+      "p": 0.94
+    },
+    {
+      "debut": 81.99,
+      "fin": 82.27,
+      "mot": "new",
+      "p": 1.0
+    },
+    {
+      "debut": 82.27,
+      "fin": 82.63,
+      "mot": "daddy.",
+      "p": 0.96
+    },
+    {
+      "debut": 83.01,
+      "fin": 83.17,
+      "mot": "He",
+      "p": 0.99
+    },
+    {
+      "debut": 83.17,
+      "fin": 83.43,
+      "mot": "loves",
+      "p": 1.0
+    },
+    {
+      "debut": 83.43,
+      "fin": 83.69,
+      "mot": "you",
+      "p": 1.0
+    },
+    {
+      "debut": 83.69,
+      "fin": 83.93,
+      "mot": "too,",
+      "p": 0.84
+    },
+    {
+      "debut": 84.01,
+      "fin": 84.17,
+      "mot": "my",
+      "p": 0.99
+    },
+    {
+      "debut": 84.17,
+      "fin": 84.43,
+      "mot": "little",
+      "p": 0.99
+    },
+    {
+      "debut": 84.43,
+      "fin": 84.93,
+      "mot": "emerald.",
+      "p": 0.87
+    },
+    {
+      "debut": 87.29,
+      "fin": 87.37,
+      "mot": "I",
+      "p": 0.98
+    },
+    {
+      "debut": 87.37,
+      "fin": 87.57,
+      "mot": "wanted",
+      "p": 0.95
+    },
+    {
+      "debut": 87.57,
+      "fin": 87.79,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 87.79,
+      "fin": 88.13,
+      "mot": "purple",
+      "p": 1.0
+    },
+    {
+      "debut": 88.13,
+      "fin": 88.49,
+      "mot": "sun,",
+      "p": 0.86
+    },
+    {
+      "debut": 88.69,
+      "fin": 89.17,
+      "mot": "but",
+      "p": 0.98
+    },
+    {
+      "debut": 89.17,
+      "fin": 89.43,
+      "mot": "I",
+      "p": 0.99
+    },
+    {
+      "debut": 89.43,
+      "fin": 89.53,
+      "mot": "ended",
+      "p": 1.0
+    },
+    {
+      "debut": 89.53,
+      "fin": 89.75,
+      "mot": "up",
+      "p": 1.0
+    },
+    {
+      "debut": 89.75,
+      "fin": 89.91,
+      "mot": "with",
+      "p": 1.0
+    },
+    {
+      "debut": 89.91,
+      "fin": 90.07,
+      "mot": "a",
+      "p": 0.99
+    },
+    {
+      "debut": 90.07,
+      "fin": 90.25,
+      "mot": "gray",
+      "p": 0.48
+    },
+    {
+      "debut": 90.25,
+      "fin": 90.69,
+      "mot": "life.",
+      "p": 1.0
+    },
+    {
+      "debut": 92.17,
+      "fin": 92.39,
+      "mot": "I'm",
+      "p": 0.99
+    },
+    {
+      "debut": 92.39,
+      "fin": 92.71,
+      "mot": "pregnant",
+      "p": 1.0
+    },
+    {
+      "debut": 92.71,
+      "fin": 93.23,
+      "mot": "again,",
+      "p": 1.0
+    },
+    {
+      "debut": 93.23,
+      "fin": 93.87,
+      "mot": "and",
+      "p": 0.99
+    },
+    {
+      "debut": 93.87,
+      "fin": 94.13,
+      "mot": "this",
+      "p": 1.0
+    },
+    {
+      "debut": 94.13,
+      "fin": 94.31,
+      "mot": "time",
+      "p": 1.0
+    },
+    {
+      "debut": 94.31,
+      "fin": 94.53,
+      "mot": "it's",
+      "p": 0.94
+    },
+    {
+      "debut": 94.53,
+      "fin": 94.59,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 94.59,
+      "fin": 94.95,
+      "mot": "purple",
+      "p": 0.99
+    },
+    {
+      "debut": 94.95,
+      "fin": 95.15,
+      "mot": "-red",
+      "p": 0.91
+    },
+    {
+      "debut": 95.15,
+      "fin": 95.63,
+      "mot": "hybrid.",
+      "p": 1.0
+    },
+    {
+      "debut": 95.63,
+      "fin": 96.35,
+      "mot": "He",
+      "p": 0.81
+    },
+    {
+      "debut": 96.35,
+      "fin": 96.57,
+      "mot": "would",
+      "p": 0.99
+    },
+    {
+      "debut": 96.57,
+      "fin": 96.75,
+      "mot": "have",
+      "p": 0.73
+    },
+    {
+      "debut": 96.75,
+      "fin": 97.11,
+      "mot": "hated",
+      "p": 0.96
+    },
+    {
+      "debut": 97.11,
+      "fin": 97.43,
+      "mot": "how",
+      "p": 0.99
+    },
+    {
+      "debut": 97.43,
+      "fin": 97.91,
+      "mot": "beautiful",
+      "p": 0.99
+    },
+    {
+      "debut": 97.91,
+      "fin": 98.19,
+      "mot": "it",
+      "p": 0.99
+    },
+    {
+      "debut": 98.19,
+      "fin": 98.55,
+      "mot": "is.",
+      "p": 0.99
+    }
+  ]
+}
