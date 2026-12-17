@@ -220,6 +220,30 @@ def indices(b, ep):
 
 
 # ---------------------------------------------------------------- détecteurs du Script Doctor
+# Action qui ne montre que la parole (« il parle », « elle lui dit ») : le plan illustre une phrase (bible/production.md, règle 2).
+PAROLE_SEULE = re.compile(r"^(\w+ ){0,6}(parle|parlent|dit|disent|repond|demande|explique|raconte|ecoute|annonce)( \w+){0,3}$")
+
+
+def plans_illustratifs(ep):
+    """Plans parlés sans action visible autre que la parole (indice ; le Script Doctor juge)."""
+    out = []
+    for p in ep["plans"]:
+        if p.get("muet") or not dialogues(p):
+            continue
+        actions = [norm(e.get("action", "")) for e in p.get("timeline") or []] + [norm(p.get("mouvement", ""))]  # ancien format
+        if not any(a and not PAROLE_SEULE.match(a) for a in actions):
+            out.append(p["n"])
+    return out
+
+
+def compositions_repetees(ep):
+    """Plans consécutifs de même composition : même lieu, même cadrage, mêmes personnages aux mêmes places."""
+    def compo(p):
+        return (p.get("lieu"), p.get("cadrage"), tuple(sorted((x.get("id"), x.get("place")) for x in p.get("persos", []))))
+    pl = ep["plans"]
+    return [b["n"] for a, b in zip(pl, pl[1:]) if compo(a) == compo(b)]
+
+
 def faiblesses_auto(b, ep, autres_projets=None):
     """Faiblesses que le code sait repérer seul. Les autres (prévisible, artificiel…) demandent une lecture."""
     plans, out = ep["plans"], []
@@ -243,6 +267,12 @@ def faiblesses_auto(b, ep, autres_projets=None):
             out.append({"type": "scene_inutile", "plans": [p["n"]], "constat": "ni dialogue ni intention muette"})
     if not dialogues(plans[0]) and not plans[0].get("muet"):
         out.append({"type": "hook_faible", "plans": [1], "constat": "plan 1 vide"})
+    ill = plans_illustratifs(ep)
+    if ill:
+        out.append({"type": "plan_illustratif", "plans": ill, "constat": "on y parle sans action, réaction ni interaction visible"})
+    rep = compositions_repetees(ep)
+    if rep:
+        out.append({"type": "composition_repetee", "plans": rep, "constat": "même lieu, même cadrage, mêmes personnages que le plan précédent"})
     out += [dict(r, type="trop_complexe_grok") for r in risques_grok(b, ep)]
     return out
 

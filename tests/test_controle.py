@@ -401,3 +401,41 @@ class Univers(BaseProjet):
         self.personnages({"casting": "dinosaures"})
         res, _ = self.verifier()
         self.assertEqual(niveaux(res, "univers_valide"), ["ÉCHEC"])
+
+
+class Production(BaseProjet):
+    """bible/production.md (17/12/2026) : appliqué aux épisodes "controle": 3, les anciens ne changent pas."""
+
+    def test_plan_10s_sans_fin_permis_en_controle_3(self):
+        q = next(x for x in self.ep["plans"] if x.get("duree") == 10   # un plan dont tous les parleurs sont au début
+                 and {d["parle"] for d in x.get("dialogues", [])} <= {p["id"] for p in x["persos"]})
+        del q["fin"]
+        self.ep["controle"] = 3
+        self.ep["duree_autorisee"] = 100  # cet ancien épisode dure ≈ 75 s : ce test ne porte pas sur la durée
+        self.ecrire()
+        res, _ = self.verifier()
+        self.assertEqual(niveaux(res, "image_fin_10s"), [])
+        self.assertIn("OK", niveaux(res, "compat_pack"))
+
+    def test_duree_au_dela_de_70s_bloque_sauf_autorisation(self):
+        self.ep["controle"] = 3
+        while sum(p.get("duree", 6) for p in self.ep["plans"]) * 0.85 <= 72:
+            self.ep["plans"].append(dict(copy.deepcopy(self.ep["plans"][-1]), n=len(self.ep["plans"]) + 1))
+        self.ecrire()
+        self.assertEqual(niveaux(self.verifier()[0], "duree_finale"), ["ÉCHEC"])
+        self.ep["duree_autorisee"] = 200
+        self.ecrire()
+        self.assertEqual(niveaux(self.verifier()[0], "duree_finale"), ["OK"])
+
+    def test_plan_qui_parle_sans_action(self):
+        p = self.ep["plans"][2]
+        p["timeline"] = [{"t": "0-6", "action": "il parle"}]
+        self.assertIn(p["n"], doctor.plans_illustratifs(self.ep))
+        types = {f["type"] for f in doctor.faiblesses_auto(bible.Bible(self.SOURCE), self.ep)}
+        self.assertIn("plan_illustratif", types)
+
+    def test_composition_repetee(self):
+        a, b = self.ep["plans"][3], self.ep["plans"][4]
+        for k in ("lieu", "cadrage", "persos"):
+            b[k] = copy.deepcopy(a[k])
+        self.assertIn(b["n"], doctor.compositions_repetees(self.ep))

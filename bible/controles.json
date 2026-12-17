@@ -21,7 +21,8 @@
     "parleur_present": {"nature": "technique", "nom": "Celui qui parle est dans l'image (ou marqué hors_champ)"},
     "mouvement_present": {"nature": "technique", "nom": "Chaque plan a une timeline ou un mouvement (sinon Grok n'a rien à animer)"},
     "durees_grok": {"nature": "technique", "nom": "Durées Grok valides", "valeurs": [6, 10]},
-    "image_fin_10s": {"nature": "technique", "nom": "Chaque plan de 10 s a une image de fin (fin)"},
+    "image_fin_10s": {"nature": "technique", "nom": "Chaque plan de 10 s a une image de fin (fin) — épisodes écrits avant le 17/12/2026 seulement", "pourquoi": "depuis bible/production.md règle 6 (épisodes controle 3) : une image par plan, la fin seulement pour un changement visuel important"},
+    "duree_finale": {"nature": "technique", "nom": "Durée finale estimée ≤ 1 min 10 (rush × facteur de montage), sauf autorisation de l'utilisateur (episode.json duree_autorisee)", "max_s": 70, "facteur_montage": 0.85, "pourquoi": "règle de production validée par l'utilisateur (bible/production.md règle 1), épisodes controle 3"},
     "timecodes": {"nature": "technique", "nom": "Timecodes lisibles et dans la durée du plan"},
     "debit_parle": {"nature": "technique", "nom": "Débit parlé tenable par Grok", "max_mots_s": 4.2},
     "debit_synchro": {"nature": "editorial", "nom": "Débit de 3,8 mots/s max (au-delà, la synchro des lèvres décroche)", "max_mots_s": 3.8},
@@ -43,7 +44,7 @@
     "adaptation_anti_copie": {"nature": "technique", "nom": "Adaptation : aucune réplique à 70 %+ identique à l'original", "max": 0.7},
     "adaptation_noms": {"nature": "technique", "nom": "Adaptation : aucun nom propre de la source"},
 
-    "plans_conseilles": {"nature": "editorial", "nom": "Nombre de plans conseillé pour ~70 s", "min": 10, "max": 16},
+    "plans_conseilles": {"nature": "editorial", "nom": "Nombre de plans conseillé pour 65-70 s", "min": 9, "max": 13},
     "premiere_replique_tot": {"nature": "editorial", "nom": "1re réplique très tôt (ou plan 1 muet volontaire)", "max_s": 0.5},
     "hook_court": {"nature": "editorial", "nom": "Réplique d'accroche courte", "max_mots": 12},
     "plan1_serre": {"nature": "editorial", "nom": "Plan 1 serré (visage, écran ou objet)"},
@@ -79,7 +80,9 @@
     "callback": {"nature": "preference", "nom": "La phrase-signature déclarée revient au payoff", "min": 2},
     "trois_parleurs": {"nature": "preference", "nom": "Au moins 3 personnages parlent", "min": 3},
     "durees_variees": {"nature": "preference", "nom": "Mélange de plans de 6 s et de 10 s", "min_10": 2, "min_6": 4},
-    "rush_total": {"nature": "preference", "nom": "Rush total (≈ 61-75 s après montage, éligible Récompenses Créateurs)", "min": 68, "max": 92},
+    "rush_total": {"nature": "preference", "nom": "Durée finale estimée dans la cible 1 min 05 - 1 min 10 (rush ≈ 76-82 s) ; plus court : ne jamais remplir", "min": 65, "max": 70},
+    "action_visible": {"nature": "editorial", "nom": "Chaque plan montre une action, une réaction ou une interaction (pas seulement quelqu'un qui parle)", "pourquoi": "bible/production.md règle 2"},
+    "composition_variee": {"nature": "editorial", "nom": "Jamais deux plans de suite avec la même composition (même lieu, même cadrage, mêmes personnages)", "pourquoi": "bible/production.md règle 3"},
     "retournements_positions": {"nature": "preference", "nom": "Un retournement avant 35 s et un autre avant 65 s (repère, l'histoire décide)"},
     "question_milieu": {"nature": "preference", "nom": "Question au milieu de la vidéo (plans 5 à 8)"},
     "texte_decor": {"nature": "preference", "nom": "Un chiffre ou un texte lisible dans le décor"},
@@ -126,7 +129,10 @@
       "fin_decevante": "Fin décevante : la promesse du hook n'est pas payée",
       "ambition_ordinaire": "Ambition ordinaire : l'histoire se résume à une situation familiale banale, sans événement disproportionné ni émotion assumée (bible/adn_creatif.md)",
       "ridicule_gratuit": "Ridicule gratuit : un personnage ne prend plus sa situation au sérieux, ou une absurdité reste sans conséquence",
-      "trop_complexe_grok": "Complexité excessive pour Grok (combat, foule, trop de bouches, petit objet à suivre)"
+      "trop_complexe_grok": "Complexité excessive pour Grok (combat, foule, trop de bouches, petit objet à suivre)",
+      "plan_confus": "Plan confus : le spectateur ne comprend pas ce qui se passe (question 1 de bible/production.md)",
+      "plan_illustratif": "Plan illustratif : un personnage parle sans action, réaction ni information visuelle, ou le cadrage n'apporte rien (questions 2 et 4)",
+      "composition_repetee": "Composition répétée : même lieu, même cadrage, mêmes personnages que le plan précédent, ou décor qui n'apporte plus rien (règle 3)"
     },
     "gravites": ["a_ameliorer", "probleme"],
     "verdicts": {

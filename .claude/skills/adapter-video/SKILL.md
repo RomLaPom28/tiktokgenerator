@@ -39,7 +39,7 @@ Originalité, en plus des règles de `/copier` :
 - **Chaque scène est réinventée** : autre lieu, autre action, autre objet porteur, autre geste que la source, pour la même fonction narrative. On ne redessine pas l'image source avec d'autres personnages.
 - **Chaque réplique part du personnage, pas de la phrase source** : même fonction (attaque, révélation…), même place, longueur proche, mais un contenu et une image propres à notre univers. Test : lue à côté de l'originale, elle ne doit pas sembler traduite.
 - Détails distinctifs de la source (objets, chiffres, lieux, blagues, signes, noms) : tous remplacés.
-- Source > 95 s : série comme `/copier` (partie 1 maintenant, `saison.json`, la suite avec `/episode`).
+- Durée de `bible/production.md` : 1 min 05 à 1 min 10. Source jusqu'à ~85 s : une vidéo resserrée (répétitions dans `coupees`) ; au-delà : série comme `/copier` (partie 1 maintenant, `saison.json`, la suite avec `/episode`).
 
 ## 5 · Contrôle technique
 `python outils/verifier.py <id>` → corriger jusqu'à 0 erreur bloquante (fidélité, anti-copie, noms propres de la source, univers, format).

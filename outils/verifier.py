@@ -150,8 +150,11 @@ def verifier(projet, nom):
     # ---------- durées et timecodes ----------
     durees = [duree_plan(p) for p in plans]
     ok("durees_grok", all(d in P("durees_grok", "valeurs") for d in durees), durees)
-    sans_fin = [p["n"] for p in plans if duree_plan(p) == 10 and not p.get("fin")]
-    ok("image_fin_10s", not sans_fin, sans_fin or "oui")
+    # Épisodes écrits selon bible/production.md ("controle": 3) : une image par plan, la fin seulement si elle sert.
+    production = (ep.get("controle") or 0) >= 3
+    if not production:
+        sans_fin = [p["n"] for p in plans if duree_plan(p) == 10 and not p.get("fin")]
+        ok("image_fin_10s", not sans_fin, sans_fin or "oui")
     hors, debit, lents, chevauche, lent = [], [], [], [], []
     vmax = P("debit_parle", "max_mots_s")
     for p in bruts:
@@ -183,7 +186,18 @@ def verifier(projet, nom):
     ok("durees_variees", durees.count(10) >= P("durees_variees", "min_10") and durees.count(6) >= P("durees_variees", "min_6"),
        f"{durees.count(6)}×6 s, {durees.count(10)}×10 s")
     tot = sum(durees)
-    ok("rush_total", P("rush_total", "min") <= tot <= P("rush_total", "max"), f"{tot} s")
+    # durée au montage : la fenêtre "garder" [début, fin] d'un plan si elle existe, sinon durée × facteur (silences coupés)
+    fen = [(p.get("garder") or [])[:2] for p in bruts]
+    estimee = round(sum(float(g[1]) - float(g[0]) if len(g) == 2 else d * P("duree_finale", "facteur_montage")
+                        for g, d in zip(fen, durees)))
+    if production:
+        plafond = max(P("duree_finale", "max_s"), ep.get("duree_autorisee") or 0)
+        ok("duree_finale", estimee <= plafond, f"≈ {estimee} s après montage ({tot} s de rush), plafond {plafond} s")
+    ok("rush_total", P("rush_total", "min") <= estimee <= P("rush_total", "max"), f"≈ {estimee} s après montage ({tot} s de rush)")
+    ill = doctor.plans_illustratifs(ep)
+    ok("action_visible", not ill, f"plans {ill} : seulement de la parole" if ill else "oui")
+    rep = doctor.compositions_repetees(ep)
+    ok("composition_variee", not rep, f"plans {rep}" if rep else "oui")
     ok("temps_forts", not lents, ", ".join(lents) or "oui")
     ok("debit_synchro", not lent, "; ".join(lent) or "oui")
 

@@ -89,13 +89,13 @@ Dialogues naturels et expressifs, toujours au service du conflit. Les points mar
 ### Machine virale v2 (réalisation Grok, 22/11/2026)
 - **Plans vivants** : un plan Grok = plusieurs temps forts timecodés (action, réaction, coup de caméra, bruitage). Jamais une action molle sur 6 s ; un silence tendu voulu n'est pas une action molle.
 - **Ping-pong** (outil) : 2 personnages se répondent dans le même plan. Répliques courtes (repère : 12 mots).
-- **Durées** : 6 ou 10 s (technique, Grok) ; un plan de 10 s a une image de DÉBUT + une image de FIN (technique). Le mélange 6 s / 10 s suit le rythme de l'histoire (préférence : 10 s pour révélation, humiliation, climax).
+- **Durées** : 6 ou 10 s (technique, Grok) ; une image de DÉBUT par plan ; une image de FIN seulement pour un changement visuel important (depuis le 17/12/2026, `bible/production.md` ; avant, obligatoire pour les 10 s). Le mélange 6 s / 10 s suit le rythme de l'histoire (préférence : 10 s pour révélation, humiliation, climax).
 - **Grok** : segments timecodés « [0-2s] … », décrire le son autant que l'image (il génère voix + bruitages), 1-2 phrases par réplique. Actions simples et lisibles (pointer, se lever, claquer une porte) : Grok anime mal les actions complexes, l'histoire passe par les dialogues.
 - **Style cartoon 3D stylisé** (le plus observé dans les vidéos analysées) : lisible sur téléphone, émotions en 0,5 s. Étiquette « généré par IA » activée. **Depuis le 17/12/2026** le rendu et le casting se choisissent par histoire (`bible/univers.json`) ; la 3D cartoon reste le défaut, la règle « émotions lisibles en 0,5 s » vaut pour tous.
 - **Texte dans le décor** : tableau, banderole, maillot avec noms fictifs = contexte compris sans voix off.
 - **Hooks A/B** : 3 hooks de rechange par vidéo ; si < 2 000 vues en 2 h, refaire seulement le plan 1 et reposter. Noter le résultat dans `tests_ab` de la mécanique testée.
 - **Univers étendu** : mêmes familles et clubs fictifs d'une vidéo à l'autre.
-- **Durée** : 61 à 75 s visés (au-delà d'1 min = éligible aux Récompenses Créateurs) ; préférence, l'histoire passe avant.
+- **Durée** : 1 min 05 à 1 min 10 (règle de production du 17/12/2026, `bible/production.md` ; au-delà d'1 min = éligible aux Récompenses Créateurs). Jamais plus de 70 s sans autorisation, jamais de remplissage.
 
 ## Conformité (cause probable des 2 vidéos bannies)
 La bible imposait « espèce de bâtard » et les épisodes contenaient « garce », « trop con » : TikTok transcrit les voix et

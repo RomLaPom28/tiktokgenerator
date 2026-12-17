@@ -203,10 +203,11 @@ def page_locale(b, nom, pack):
 <div class="bar"><div><i></i></div><p></p></div>
 {adapt}
 <h2>Étape 0 · Portraits de référence <small>(ChatGPT, une fois par personnage)</small></h2>
-<section><p class="r">Un prompt = une image. Enregistre chaque portrait sous le nom indiqué : il sert à garder les mêmes visages partout.</p><div class="g">{portraits}</div></section>
+<section><p class="r">Un prompt = une image. Enregistre chaque portrait sous le nom indiqué : il sert à garder les mêmes visages partout. Portrait déjà dans refs/ (série) : ne pas le régénérer.</p><div class="g">{portraits}</div></section>
 <h2>Étape 1 · Ouverture <small>(nouvelle conversation ChatGPT)</small></h2>
 <section><p class="r">Joins d'abord les portraits : {esc(', '.join(pack['refs']))}. Puis colle ce message.</p>{bloc("Message d'ouverture", pack['ouverture'], 'ChatGPT', 'o')}</section>
 <h2>Étape 2 · Les {len(pack['plans'])} plans <small>(Image → ChatGPT, puis dans Grok : image + prompt vidéo, en réglant la durée indiquée)</small></h2>
+<p class="r">Une image validée ne se régénère pas sans raison précise ; un clip raté se refait à partir de la même image. Voix et dialogues : générés par Grok dans le clip, aucun audio externe.</p>
 {cartes}
 {hooks}
 <h2>Étape 3 · Publication</h2>

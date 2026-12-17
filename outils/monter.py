@@ -347,7 +347,8 @@ def main():
 
     rap = ["# Rapport de montage", "", "| Résultat | Contrôle | Mesure |", "|---|---|---|",
            ligne(len(clips) == nb_plans, "Un clip par plan", f"{len(clips)} clips / {nb_plans} plans"),
-           ligne(60 <= dfin <= 80, "Durée 60 à 80 s (Creator Rewards > 60 s)", f"{dfin:.1f} s"),
+           ligne(65 <= dfin <= max(70, ep.get("duree_autorisee") or 0),
+                 "Durée 1 min 05 à 1 min 10 (au-delà : autorisation, bible/production.md)", f"{dfin:.1f} s"),
            ligne(abs(float(I) + 14) <= 1, "Volume -14 LUFS", f"{I} LUFS, crête {tp} dBFS"),
            ligne(not gels, "Aucune image figée > 1,5 s", ", ".join(f"{float(g):.1f}s" for g in gels) or "aucune"),
            ligne(not sans_son, "Tous les clips ont du son", ", ".join(map(str, sans_son)) or "oui"),

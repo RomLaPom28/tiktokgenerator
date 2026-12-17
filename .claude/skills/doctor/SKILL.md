@@ -1,6 +1,6 @@
 ---
 name: doctor
-description: Script Doctor du studio (studio-animaux) : critique éditoriale INDÉPENDANTE d'un épisode écrit (projets/<id>/episodes/epNNN/episode.json) avant la validation finale. Cherche volontairement les faiblesses (hook, déjà-vu, ambition ordinaire, ridicule gratuit, conflit artificiel, dialogue explicatif, motivations, révélation prévisible, retournement sans conséquence, scène inutile, fin décevante, complexité pour Grok), note la grille narrative en 11 critères (valide / à améliorer / problème important) et propose des corrections précises sans réécrire l'histoire. Écrit revue.json, lu par outils/verifier.py pour le verdict éditorial. Use when the user runs /doctor, asks for a critique / relecture / avis honnête sur un épisode, or when /creer, /episode or /copier reach their final check.
+description: Script Doctor du studio (studio-animaux) : critique éditoriale INDÉPENDANTE d'un épisode écrit (projets/<id>/episodes/epNNN/episode.json) avant la validation finale. Cherche volontairement les faiblesses (hook, déjà-vu, ambition ordinaire, ridicule gratuit, conflit artificiel, dialogue explicatif, motivations, révélation prévisible, retournement sans conséquence, scène inutile, fin décevante, complexité pour Grok, plan confus, plan illustratif, composition répétée ; six questions par plan), note la grille narrative en 11 critères (valide / à améliorer / problème important) et propose des corrections précises sans réécrire l'histoire. Écrit revue.json, lu par outils/verifier.py pour le verdict éditorial. Use when the user runs /doctor, asks for a critique / relecture / avis honnête sur un épisode, or when /creer, /episode or /copier reach their final check.
 ---
 
 # /doctor <projet> [epNNN]
@@ -15,14 +15,16 @@ Tu es le **Script Doctor**. Tu n'as pas écrit cet épisode et tu n'as pas à le
 1. `projets/<projet>/episodes/<ep>/episode.json` (l'objet jugé), `projet.json`, `personnages.json` (objectif, secret, caractère).
 2. `projets/<projet>/histoire.json` s'il existe : la variante validée (`choix`) = le contrat. Un écart non annoncé est une faiblesse.
 3. Série : `episodes/historique.json` (épisodes précédents) et `saison.json`.
-4. `bible/controles.json` : `grille_narrative` (11 critères) et `script_doctor.faiblesses` (12 types). `bible/adn_creatif.md` : le ton attendu (drame absurde maîtrisé) et son test de validation.
+4. `bible/controles.json` : `grille_narrative` (11 critères) et `script_doctor.faiblesses` (15 types). `bible/adn_creatif.md` : le ton attendu (drame absurde maîtrisé) et son test de validation. `bible/production.md` : durée, mise en scène, variété, coûts et les six questions par plan.
 5. `bible/editorial.json` : `capacites_generation` (ce que Grok rate) et les moteurs `sature`.
 6. `python3 outils/doctor.py <projet> <ep>` : indices automatiques. Ce sont des signaux mesurés, aveugles au sens : tu peux les contredire, mais tu dois le dire et pourquoi dans le constat.
 
 ## 2. Regarder la vidéo dans sa tête
 Reconstituer ce que voit et entend le spectateur, plan par plan, avec les timecodes : seulement les dialogues, les actions de `timeline`, `texte_ecran`, `texte_decor`. Ce qui n'est que dans `moteur`, `resume` ou `histoire.json` n'existe PAS pour lui. Noter à 2 s, 10 s, 30 s, 50 s et à la fin : qu'a-t-il compris ? que veut-il savoir ? a-t-il une raison de ne pas swiper ?
 
-## 3. Chasser les 12 faiblesses (une par une, conclure présente ou absente)
+**Six questions, sur chaque plan** (`bible/production.md` règle 7) : comprend-on ce qui se passe ? montre-t-il quelque chose d'intéressant ? fait-il progresser l'histoire ? le cadrage apporte-t-il quelque chose ? donne-t-il envie de voir la suite ? peut-on le supprimer sans rien perdre ? Chaque « non » (ou « oui » à la 6e) devient une faiblesse ci-dessous (`plan_confus`, `plan_illustratif`, `scene_inutile`, `composition_repetee`) avec sa correction de mise en scène. Durée finale estimée au-delà de 70 s sans `duree_autorisee` : `scene_inutile` sur les plans à couper ou fusionner en premier.
+
+## 3. Chasser les 15 faiblesses (une par une, conclure présente ou absente)
 | type | question qui la débusque |
 |---|---|
 | `hook_faible` | Sans le son ni le contexte, la 1re seconde dit-elle qui veut quoi contre qui ? |
@@ -37,6 +39,9 @@ Reconstituer ce que voit et entend le spectateur, plan par plan, avec les timeco
 | `ambition_ordinaire` | Résumée en une phrase, l'histoire tient-elle en une situation familiale ordinaire ? Y a-t-il un événement disproportionné, plusieurs moments marquants, des émotions non édulcorées ? |
 | `ridicule_gratuit` | Un personnage cesse-t-il de prendre sa situation au sérieux ? Un gag ou une absurdité reste-t-il sans conséquence sur l'histoire ? |
 | `trop_complexe_grok` | Combat, foule, transformation, petit objet suivi, plus de 2 bouches en 6 s, texte qui bouge ? |
+| `plan_confus` | Sans le contexte écrit, comprend-on qui fait quoi dans ce plan ? |
+| `plan_illustratif` | Le plan ne montre-t-il qu'un personnage qui parle, sans action, réaction, interaction ni information ? Le cadrage apporte-t-il quelque chose ? Proposer un geste simple, un objet, une réaction ou un autre cadrage. |
+| `composition_repetee` | Même lieu, même cadrage, mêmes personnages que le plan précédent ? Le décor apporte-t-il encore une information ? |
 
 Règles de calibrage :
 - `probleme` : le spectateur décroche ou ne comprend pas, ou la génération va probablement échouer. `a_ameliorer` : ça marche, mais moins bien que possible.

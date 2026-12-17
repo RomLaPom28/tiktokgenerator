@@ -9,7 +9,7 @@
 5. Il réécrit l'histoire réplique par réplique (même rôle, même place, autres mots) et sort `pack.html` :
    en haut, le tableau **Original → notre version**, puis tous les prompts ChatGPT + Grok.
    Le contrôle qualité refuse toute réplique trop proche de l'original et tout nom propre repris.
-   Vidéo source de plus de 95 s : découpée en parties (série), la suite avec `/episode <id>`.
+   Vidéo finale : 1 min 05 à 1 min 10. Source jusqu'à ~85 s : resserrée en une vidéo ; au-delà : découpée en parties (série), la suite avec `/episode <id>`.
 
 ## Adapter une vidéo téléchargée, sans rien choisir (PC)
 1. Télécharge la vidéo TikTok (snaptik…) puis **`/adapter-video`** : il prend la plus récente de Téléchargements dont le nom porte un id TikTok
@@ -20,6 +20,9 @@
    **Seul arrêt possible** : verdict encore `faible` après cette correction ; sinon `pack.html` s'ouvre directement.
 4. Sans lien ni relevé précédent, les statistiques de la source sont notées **inconnues**, jamais estimées.
    Le fichier téléchargé est copié dans `sources/videos/`, jamais déplacé ni supprimé.
+
+## Méthode de production (toutes les commandes)
+`bible/production.md` : vidéo de 1 min 05 à 1 min 10 (jamais plus sans ton accord), un plan = une action ou une réaction (pas une phrase illustrée), plans et décors variés, voix et dialogues générés directement par Grok (pas d'ElevenLabs), **une image par plan** (deux seulement si le plan change visiblement), jamais de régénération d'une image validée, six questions vérifiées sur chaque plan avant génération.
 
 ## Créer une vidéo (toujours de zéro)
 1. **`/creer`** (ou `/creer` + un thème, ex. `/creer foot`).
@@ -33,7 +36,7 @@
 6. Une page `pack.html` s'ouvre avec des boutons Copier :
    - **0. Portraits** → ChatGPT, une fois par personnage (enregistre-les dans `projets/<id>/refs/`).
    - **1. Ouverture** → nouvelle conversation ChatGPT, portraits joints.
-   - **Image N → ChatGPT**, puis dans Grok : l'image + **Vidéo N → Grok**.
+   - **Image N → ChatGPT** (et Image N FIN seulement si le plan en a une), puis dans Grok : l'image + **Vidéo N → Grok** (Grok fait les voix et le son).
    - **Légende + hashtags**, **commentaire épinglé**.
 
 ## Ensuite
