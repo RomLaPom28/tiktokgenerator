@@ -21,7 +21,7 @@ La page est la source de vérité de ce projet :
 - `projets/<projet>/ton.md`, `personnages.json`, `lieux.json`, `saison.json` (pitch prévu pour ce numéro, fils ouverts/cachés).
 - `projets/<projet>/episodes/historique.json` : l'épisode reprend EXACTEMENT la fin du précédent.
 - Idée donnée ou vote gagnant : l'intégrer, quitte à adapter le pitch de saison.
-- **Projet `/copier`** (`projet.json` a `adaptation`) : lire `analyses/<source>/dissection.json` (source = `saison.json.episodes[n].source` si série source, sinon `adaptation.source`) et la plage `repliques` de cet épisode ; écrire avec les règles de `.Codex/skills/copier/SKILL.md` étape 5 (réplique par réplique, champ `source`), mettre `adaptation` (source, repliques…) dans l'`episode.json` avant `verifier.py`.
+- **Projet `/copier`** (`projet.json` a `adaptation`) : lire `analyses/<source>/dissection.json` (source = `saison.json.episodes[n].source` si série source, sinon `adaptation.source`) et la plage `repliques` de cet épisode ; écrire avec les règles de `.agents/skills/copier/SKILL.md` étape 5 (réplique par réplique, champ `source`), mettre `adaptation` (source, repliques…) dans l'`episode.json` avant `verifier.py`.
 
 ## 1 bis. Faire valider l'histoire AVANT d'écrire (obligatoire, demande utilisateur 30/11/2026)
 Proposer 2 à 3 histoires racontées en langage simple, comme à quelqu'un qui n'a jamais vu la série (test « ma mère comprend ») :
@@ -29,7 +29,7 @@ la phrase d'accroche exacte, la règle de l'épreuve en une phrase, 5 à 7 scèn
 Une seule émotion forte et un seul dilemme par épisode. Recommander une option, `AskUserQuestion`, puis seulement écrire les plans.
 
 ## 2. Écrire
-Mêmes règles que `/creer` étape C (lire `.Codex/skills/creer/SKILL.md` étape C : format timeline + dialogues timecodés, plans de 6 et 10 s avec image de fin, hooks de rechange, style cartoon ; les techniques de rythme sont des outils, pas des quotas). Projet `creer: 3` : relire `histoire.json` (variante validée, `saison`) ; le vérificateur applique les règles souples. Anciens projets : règles d'origine. En plus :
+Mêmes règles que `/creer` étape C (lire `.agents/skills/creer/SKILL.md` étape C : format timeline + dialogues timecodés, plans de 6 et 10 s avec image de fin, hooks de rechange, univers et style du projet (`personnages.json`, jamais changés en cours de série) ; les techniques de rythme sont des outils, pas des quotas). Projet `creer: 3` : relire `histoire.json` (variante validée, `saison`) ; le vérificateur applique les règles souples. Anciens projets : règles d'origine. En plus :
 - `reprend` : comment le plan 1 enchaîne sur la fin précédente. Plan 2 : contexte en une phrase pour les nouveaux.
 - `centre` différent de l'épisode précédent ; format, accroche et cliff différents des derniers (le vérificateur contrôle).
 - Fait avancer au moins un fil (`fils_avances`), révèle au plus un secret caché (`revele`). `#partieN` dans les hashtags.
@@ -40,7 +40,7 @@ Tout nouvel épisode porte `"controle": 2` et un `moteur` (désir, conflit, anta
 
 ## 3. Contrôle et prompts
 1. `python outils/verifier.py <projet> epNNN` → 0 erreur bloquante. Recommandations et préférences : corriger seulement si la scène y gagne, sinon `choix_creatifs` (jamais de réplique de remplissage ni de témoin pour un compteur).
-2. Script Doctor : sous-agent (outil `Agent`, `general-purpose`) « Applique `.Codex/skills/doctor/SKILL.md` à `<projet>` `epNNN` » → `revue.json`. Montrer le rapport de `verifier.py` (deux verdicts, améliorations, points forts, risques de production) et `AskUserQuestion` (appliquer les corrections / produire tel quel / modifier). Verdict `faible` : pas de pack sans réponse. Demande venue du téléphone sans personne pour répondre : produire, mais écrire le verdict et les corrections dans la réponse et dans le doc `episodes/epNNN` (champ `revue`).
+2. Script Doctor : sous-agent (outil `Agent`, `general-purpose`) « Applique `.agents/skills/doctor/SKILL.md` à `<projet>` `epNNN` » → `revue.json`. Montrer le rapport de `verifier.py` (deux verdicts, améliorations, points forts, risques de production) et `AskUserQuestion` (appliquer les corrections / produire tel quel / modifier). Verdict `faible` : pas de pack sans réponse. Demande venue du téléphone sans personne pour répondre : produire, mais écrire le verdict et les corrections dans la réponse et dans le doc `episodes/epNNN` (champ `revue`).
 3. `python outils/pack.py <projet> epNNN` → `pack.html` + `historique.json` mis à jour.
 4. Mettre à jour `saison.json` si un fil change de statut.
 5. Répondre en 4 lignes : titre, hook, question de fin, verdict éditorial + chemin de `pack.html`.

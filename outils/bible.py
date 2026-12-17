@@ -1,7 +1,9 @@
 """Charge un projet (projets/<id>) et assemble les prompts ChatGPT / Grok à partir des codes d'un épisode.
 
 Projet = projet.json (type unique|serie), personnages.json, lieux.json, saison.json (série), episodes/.
-Commun à tous les projets (bible/) : realisation.json, conformite.json.
+Commun à tous les projets (bible/) : realisation.json, conformite.json, univers.json.
+L'univers (qui peuple le monde : animaux, humains, créatures, objets, mixte ; et le rendu : 3D cartoon, squishy, 2D,
+réaliste…) se choisit par projet dans personnages.json "univers" ; sans ce bloc, défaut de bible/univers.json.
 
 Les descriptions des personnages (ADN, tenue, voix) et des lieux sont recopiées MOT POUR MOT
 depuis la bible : c'est ce qui garde les personnages identiques d'un plan et d'un épisode à l'autre.
@@ -34,6 +36,7 @@ class Bible:
         self.real = lire_json(BIBLE / "realisation.json")
         f = BIBLE / "conformite.json"
         self.conf = lire_json(f) if f.exists() else {"rouge": {}, "orange": [], "max_orange": 2, "appats_interdits": []}
+        self.univers, self.univers_erreurs = _univers(p.get("univers") or {})
 
     def nom(self, pid):
         return self.persos[pid]["nom"]
@@ -47,14 +50,9 @@ def _phrase(s):
     return s[0].upper() + s[1:] if s else s
 
 
-QUALITE_IMAGE = ("Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon "
-                 "(tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles "
-                 "en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, "
-                 "contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de figurants animaux.")
-
 REGLES_GROK = ("Règles : on reste DANS l'image jointe, plan unique sans coupe : même décor, mêmes personnages à la même place, "
                "mêmes couleurs. Aucun nouveau personnage, aucun nouvel objet, aucun texte n'apparaît. Gestes simples et lents, "
-               "expressions du visage exagérées façon dessin animé. Une seule personne parle à la fois, lèvres synchronisées "
+               "{jeu}. Une seule personne parle à la fois, lèvres synchronisées "
                "en français ; pendant qu'elle parle, tous les autres gardent la bouche fermée. Aucune déformation du visage "
                "ni des mains, aucun sous-titre, aucune musique.")
 
@@ -66,8 +64,39 @@ PLACES = {"gauche": "à gauche de l'image", "droite": "à droite de l'image", "c
           "premier_plan": "au premier plan, de dos, flou", "fond": "à l'arrière-plan",
           "ecran": "affiché en vidéo sur l'écran (il n'est PAS physiquement dans la pièce)"}
 
-AUCUN_HUMAIN = ("Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes "
-                "habillés comme des humains.")
+def _univers(u):
+    """Préréglages de bible/univers.json fusionnés avec le bloc "univers" du projet → (textes, erreurs)."""
+    f = BIBLE / "univers.json"
+    ref = lire_json(f) if f.exists() else {}
+    d = ref.get("defaut", {})
+    erreurs = []
+    out = {}
+    for cle, table in (("casting", "castings"), ("rendu", "rendus")):
+        choix = u.get(cle) or d.get(cle)
+        dispo = ref.get(table, {})
+        if choix not in dispo:
+            erreurs.append(f"{cle} « {choix} » inconnu (choix : {', '.join(dispo)})")
+            choix = d.get(cle)
+        out[cle] = choix
+        out.update(dispo.get(choix, {}) if cle == "rendu" else {"regle": dispo.get(choix, {}).get("regle", ""),
+                                                                "figurants": dispo.get(choix, {}).get("figurants", "figurants")})
+    for k in ("regle", "figurants"):  # précisions propres au projet
+        if u.get(k):
+            out[k] = u[k]
+    return out, erreurs
+
+
+def nature(x):
+    """Ce qu'est le personnage (« guépard », « femme de 45 ans », « dragon ») : champ nature, sinon l'ancien champ animal."""
+    return x.get("nature") or x.get("animal") or ""
+
+
+def qualite_image(b):
+    return b.univers.get("image", "").replace("{figurants}", b.univers.get("figurants", "figurants"))
+
+
+def regles_grok(b):
+    return REGLES_GROK.replace("{jeu}", b.univers.get("jeu", "expressions du visage exagérées"))
 
 
 def _place(p):
@@ -77,9 +106,9 @@ def _place(p):
 
 def _etiquette(b, p):
     """Comment Grok reconnaît un personnage : son apparence + sa place dans l'image (Grok ne connaît pas les prénoms).
-    Champ `etiquette` de personnages.json (ex. « le renard roux »), sinon l'animal."""
+    Champ `etiquette` de personnages.json (ex. « le renard roux »), sinon sa nature."""
     x = b.persos[p["id"]]
-    e = x.get("etiquette") or f"le personnage {x['animal']}"
+    e = x.get("etiquette") or f"le personnage {nature(x)}"
     pl = _place(p)
     return f"{e} {pl}" if pl else e
 
@@ -109,7 +138,7 @@ def absents(b, ep):
     if not vus:
         return ""
     return ("Ces personnages ne sont PAS dans cet épisode, ne les dessine jamais, même en figurant : "
-            + ", ".join(x.get("etiquette") or x["animal"] for x in vus) + ".")
+            + ", ".join(x.get("etiquette") or nature(x) for x in vus) + ".")
 
 
 def prompt_image(b, plan, fin=False, ep=None):
@@ -126,7 +155,7 @@ def prompt_image(b, plan, fin=False, ep=None):
     ]
     if img["detail_image"]:
         morceaux.append(_phrase(img["detail_image"]).rstrip(".") + ".")
-    morceaux += [f"STYLE : {b.style}", QUALITE_IMAGE, AUCUN_HUMAIN, absents(b, ep),
+    morceaux += [f"STYLE : {b.style}", qualite_image(b), b.univers["regle"], absents(b, ep),
                  "Mêmes personnages, mêmes visages, mêmes couleurs et mêmes accessoires que les portraits de "
                  "référence et les images précédentes. Format vertical 9:16.",
                  # l'image de fin peut avoir son propre texte (résultat révélé) : il n'apparaît jamais dans l'image de début
@@ -165,7 +194,7 @@ def prompt_grok(b, plan):
     visibles = plan.get("persos", [])
     lignes = [f"Vidéo verticale 9:16 de {d} secondes qui anime l'image jointe"
               + (", et qui se termine sur l'image de fin jointe (même plan, quelques secondes plus tard)" if plan.get("fin") else "")
-              + ". Animation 3D cartoon. Un seul plan continu, sans coupe."
+              + f". {b.univers.get('grok', '')} Un seul plan continu, sans coupe."
               + (" Silence volontaire et tendu : " + _phrase(plan["muet"]).rstrip(".") + "." if plan.get("muet") else "")]
     if visibles:
         lignes.append("À l'image, et personne d'autre :")
@@ -203,7 +232,7 @@ def prompt_grok(b, plan):
         lignes.append("Personne ne parle : seulement des réactions, des souffles et des bruitages.")
     son = lieu["son"] + (f", {plan['son']}" if plan.get("son") else "")
     lignes.append(f"Ambiance sonore : {son}.")
-    lignes.append(REGLES_GROK)
+    lignes.append(regles_grok(b))
     return "\n".join(lignes)
 
 
@@ -222,7 +251,7 @@ def ouverture_chatgpt(b, ep):
     return ("Tu vas générer les images d'une vidéo. Toutes les images : format vertical 9:16, même style, "
             "mêmes personnages avec EXACTEMENT les mêmes visages, couleurs et accessoires d'une image à l'autre. "
             "Aucun sous-titre ni bulle ; le seul texte autorisé est celui que je décris dans le décor "
-            "(tableau d'affichage, banderole, maillot), écrit sans faute. " + AUCUN_HUMAIN + " Un personnage dit "
+            "(tableau d'affichage, banderole, maillot), écrit sans faute. " + b.univers["regle"] + " Un personnage dit "
             "« sur l'écran » est une image vidéo affichée sur l'écran, jamais en vrai dans la pièce.\n\n"
             f"STYLE : {b.style}\n\n"
             + (f"MAILLOTS : {b.projet['maillots_reels']}\n\n" if b.projet.get("maillots_reels") else "")
@@ -240,8 +269,7 @@ def prompt_portrait(b, pid):
     return (f"Fiche de référence personnage : {x['adn']}, {b.tenue(pid, 'base')}. "
             f"Plan en pied de trois quarts face, pose de personnage de film d'animation pleine d'attitude, "
             f"expression typique de son caractère ({x.get('caractere', '')}), fond uni dégradé chaud, lumière studio douce. "
-            f"Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux "
-            f"brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant. "
+            f"{b.univers.get('portrait', '')} "
             f"STYLE : {b.style} Vertical 9:16, aucun texte"
             + (" en dehors des écussons et sponsors des vrais maillots." if b.projet.get("maillots_reels")
                else " ni vrai logo en dehors de ce que décrit la fiche."))

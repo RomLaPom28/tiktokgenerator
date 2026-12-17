@@ -1,6 +1,6 @@
 ---
 name: adapter-video
-description: Adapte de bout en bout, sans question, une vidéo TikTok téléchargée (fichier .mp4 donné ou le plus récent de Téléchargements) en histoire originale d'animaux anthropomorphes 3D cartoon (studio-animaux) : analyse complète, mécanisme narratif, choix automatique de la meilleure transposition, épisode réécrit, Script Doctor avec une correction automatique, puis pack.html (prompts ChatGPT + Grok). Use when the user runs /adapter-video, or gives/drops a downloaded TikTok video file and asks to adapt it without choosing themselves.
+description: Adapte de bout en bout, sans question, une vidéo TikTok téléchargée (fichier .mp4 donné ou le plus récent de Téléchargements) en histoire originale dans l'univers qui la sert le mieux (humains, animaux anthropomorphes, créatures, objets ; 3D cartoon, squishy, 2D, réaliste…) (studio-animaux) : analyse complète, mécanisme narratif, choix automatique de la meilleure transposition, épisode réécrit, Script Doctor avec une correction automatique, puis pack.html (prompts ChatGPT + Grok). Use when the user runs /adapter-video, or gives/drops a downloaded TikTok video file and asks to adapt it without choosing themselves.
 ---
 
 # /adapter-video [fichier.mp4] [lien TikTok facultatif]
@@ -23,25 +23,26 @@ Exactement l'étape 2 de `.claude/skills/copier/SKILL.md` : lire tout `decoupage
 Coder aussi `analyses/<id>/mecaniques.json` si absent (ids de `bible/mecaniques.json` observés, comme `/analyser`) : `episode.json` en a besoin.
 
 ## 3 · Choisir la transposition (automatique)
-Écrire 3 transpositions comme `/copier` étape 3 (nouvel univers, casting d'espèces ≠ source, prénoms selon la règle PRÉNOMS, table de correspondance, améliorations), puis choisir soi-même, dans cet ordre :
+Écrire 3 transpositions comme `/copier` étape 3 (nouvel univers, casting et rendu de `bible/univers.json`, personnages d'une autre nature que la source, prénoms selon la règle PRÉNOMS, table de correspondance, améliorations), puis choisir soi-même, dans cet ordre :
 1. fidélité au mécanisme (le conflit et le rapport de force se transposent sans être affaiblis) ;
 2. faisabilité Grok (3 persos max par plan, décors simples, rien qui apparaît) ;
 3. domaine différent de la source et des projets récents ; foot jamais par défaut ; pas un moteur saturé de `bible/editorial.json` sans angle neuf ;
 4. lisibilité pour une audience large (familles, trahisons, riches/pauvres, secrets…) ;
 5. ADN créatif (`bible/adn_creatif.md`) : l'événement central est disproportionné (si la source est plus sage, monter l'enjeu sans ajouter de personnage, de scène ni de fil).
+6. univers (`bible/univers.json`) : le casting et le rendu qui rendent l'enjeu le plus lisible et le plus fort pour CETTE histoire, sans reprendre par habitude celui de la source ou du dernier projet.
 Ajouter à la fin de `dissection.md` une section « Transpositions » : les 3, celle retenue et pourquoi en 2 lignes, les 2 écartées (l'utilisateur peut en demander une après coup). Ne pas s'arrêter.
 
 ## 4 · Écrire le projet et l'épisode
 Étapes 4 et 5 de `/copier` (mêmes fichiers, même format, même table réplique par réplique, `source: ["rN"]`, plans 6/10 s, `fin`, `moteur`, `mecaniques_utilisees`, publication), avec dans `projet.json` :
 `"adaptation": {source, lien (null si inconnu), vues (null si inconnues), stats: "<meta.stats>", transposition, repliques, coupees, ameliorations, mode: "adapter-video", choix_auto: "pourquoi cette transposition"}`.
 Originalité, en plus des règles de `/copier` :
-- **Chaque scène est réinventée** : autre lieu, autre action, autre objet porteur, autre geste que la source, pour la même fonction narrative. On ne redessine pas l'image source avec des animaux.
+- **Chaque scène est réinventée** : autre lieu, autre action, autre objet porteur, autre geste que la source, pour la même fonction narrative. On ne redessine pas l'image source avec d'autres personnages.
 - **Chaque réplique part du personnage, pas de la phrase source** : même fonction (attaque, révélation…), même place, longueur proche, mais un contenu et une image propres à notre univers. Test : lue à côté de l'originale, elle ne doit pas sembler traduite.
 - Détails distinctifs de la source (objets, chiffres, lieux, blagues, signes, noms) : tous remplacés.
 - Source > 95 s : série comme `/copier` (partie 1 maintenant, `saison.json`, la suite avec `/episode`).
 
 ## 5 · Contrôle technique
-`python outils/verifier.py <id>` → corriger jusqu'à 0 erreur bloquante (fidélité, anti-copie, noms propres de la source, espèces, format).
+`python outils/verifier.py <id>` → corriger jusqu'à 0 erreur bloquante (fidélité, anti-copie, noms propres de la source, univers, format).
 
 ## 6 · Script Doctor + une correction automatique
 1. Sous-agent (`Agent`, `general-purpose`) avec seulement : « Applique `.claude/skills/doctor/SKILL.md` à `<id>` `ep001` et rends le chemin de revue.json + le rapport de verifier.py ».
@@ -53,4 +54,4 @@ Originalité, en plus des règles de `/copier` :
 `python outils/pack.py <id>` → `pack.html` (section Adaptation, portraits, ouverture, Image/Vidéo N, publication). PC : `Start-Process` sur `pack.html`. Cloud : afficher les prompts prêts à copier depuis `pack.json` (règle de `CLAUDE.md`), puis commit + push.
 
 ## 8 · Répondre (court)
-Source (id, durée, statistiques ou « inconnues ») · mécanisme gardé en 1 phrase · transposition retenue et pourquoi · casting (nom = animal, rôle) · 3 lignes « original → notre version » des moments clés · verdict éditorial et corrections appliquées automatiquement · choix faits à la place de l'utilisateur · chemin de `pack.html`. Série : « partie suivante : `/episode <id>` ».
+Source (id, durée, statistiques ou « inconnues ») · mécanisme gardé en 1 phrase · transposition retenue et pourquoi · univers (casting, rendu) · casting (nom = nature, rôle) · 3 lignes « original → notre version » des moments clés · verdict éditorial et corrections appliquées automatiquement · choix faits à la place de l'utilisateur · chemin de `pack.html`. Série : « partie suivante : `/episode <id>` ».

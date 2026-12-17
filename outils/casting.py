@@ -10,14 +10,15 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from bible import Bible, prompt_portrait  # noqa: E402
+from bible import Bible, nature, prompt_portrait  # noqa: E402
 from commun import ecrire_json  # noqa: E402
 from pack import CSS, JS, esc  # noqa: E402
 
 
 def ouverture_casting(b):
-    noms = ", ".join(f"{x['nom']} ({x['animal']})" for x in (b.persos[i] for i in b.ordre))
-    return ("On va créer le casting complet d'une série d'animation. Je vais t'envoyer une fiche par personnage : "
+    noms = ", ".join(f"{x['nom']} ({nature(x)})" for x in (b.persos[i] for i in b.ordre))
+    genre = "d'une série" if b.univers.get("rendu") == "realiste" else "d'une série d'animation"
+    return (f"On va créer le casting complet {genre}. Je vais t'envoyer une fiche par personnage : "
             "pour chaque message, génère UNE seule image (portrait de référence en pied, format vertical 9:16, "
             "fond uni), sans commentaire.\n\n"
             f"STYLE commun à tous : {b.style}\n\n"
@@ -33,7 +34,7 @@ def main():
     if len(sys.argv) < 2:
         raise SystemExit("Usage : python outils/casting.py <projet>")
     b = Bible(sys.argv[1])
-    portraits = [{"id": i, "nom": b.persos[i]["nom"], "animal": b.persos[i]["animal"],
+    portraits = [{"id": i, "nom": b.persos[i]["nom"], "animal": nature(b.persos[i]),
                   "arme": b.persos[i].get("arme", ""), "arrive": b.persos[i].get("arrive", ""),
                   "ref": b.persos[i].get("ref", f"refs/{i}.png"), "prompt": prompt_portrait(b, i)} for i in b.ordre]
     data = {"projet": b.id, "titre": b.projet.get("titre", b.id), "ouverture": ouverture_casting(b), "portraits": portraits}

@@ -126,6 +126,7 @@ def verifier(projet, nom):
         ok("histoire_validee", hist_ok, "oui" if hist_ok else "absente ou non validée : refaire l'étape B")
 
     # ---------- structure et références ----------
+    ok("univers_valide", not b.univers_erreurs, "; ".join(b.univers_erreurs) or f"{b.univers['casting']} · {b.univers['rendu']}")
     nums = [p.get("n") for p in bruts]
     ok("numerotation_plans", nums == list(range(1, len(bruts) + 1)), nums if nums != list(range(1, len(bruts) + 1)) else "oui")
     ok("nb_plans_bornes", P("nb_plans_bornes", "min") <= len(plans) <= P("nb_plans_bornes", "max"), len(plans))
@@ -507,9 +508,13 @@ def verifier_adaptation(rap, b, ep, adapt):
     t = " " + norm(textes) + " "
     repris = sorted({x for x in interdits if f" {norm(x)} " in t})
     ok("adaptation_noms", not repris, ", ".join(repris) or "oui")
-    persos_src = {pe.get("animal_ou_fruit", "").lower() for pe in dis.get("personnages", [])} - {""}
-    nos = {x.get("animal", "").lower() for x in b.persos.values()}
-    ok("adaptation_especes", not (persos_src & nos), ", ".join(persos_src & nos) or "oui")
+    from bible import nature
+    persos_src = {(pe.get("nature") or pe.get("animal_ou_fruit") or "").lower() for pe in dis.get("personnages", [])} - {""}
+    nos = {nature(x).lower() for x in b.persos.values()}
+    if b.univers["casting"] == "humains":  # des humains se distinguent de la source par leur look, pas par une espèce
+        ok("adaptation_especes", True, "sans objet (casting humain)")
+    else:
+        ok("adaptation_especes", not (persos_src & nos), ", ".join(persos_src & nos) or "oui")
 
 
 # ====================================================================== décision finale

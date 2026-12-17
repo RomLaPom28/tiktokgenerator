@@ -7,7 +7,7 @@ description: Décortique une vidéo TikTok virale (lien, id déjà analysé ou f
 
 Plusieurs liens = **série source** (partie 1, 2, 3… dans l'ordre donné) : on la copie en série, un épisode à nous par vidéo source.
 
-Studio : racine de ce dépôt. Principe : on garde la MÉCANIQUE exacte d'une vidéo qui a percé (ordre des temps forts, fonction et longueur de chaque réplique, rythme, fin) et on change la SURFACE (univers, espèces, prénoms, objets, chiffres, décors, mots). Résultat : même histoire, zéro réplique recopiée, 1 à 3 améliorations assumées.
+Studio : racine de ce dépôt. Principe : on garde la MÉCANIQUE exacte d'une vidéo qui a percé (ordre des temps forts, fonction et longueur de chaque réplique, rythme, fin) et on change la SURFACE (univers, casting, prénoms, objets, chiffres, décors, mots). Résultat : même histoire, zéro réplique recopiée, 1 à 3 améliorations assumées.
 
 Pas de lien donné : `AskUserQuestion` en proposant les 4 vidéos analysées les plus vues qui n'ont pas encore de `dissection.json` (vues lues dans `analyses/*/fiche.md`).
 
@@ -24,7 +24,7 @@ Lire `decoupage.md` en entier et REGARDER toutes les images (`planches/*.jpg`, s
 Écrire `analyses/<id>/dissection.json` :
 ```
 {source:{id, lien, compte, vues, taux_likes, duree, plans},
- personnages:[{id, nom_source, animal_ou_fruit, role: heros|mechant|allie|temoin|figurant, look, voix, caractere, nb_repliques, plans:[n]}],
+ personnages:[{id, nom_source, nature, role: heros|mechant|allie|temoin|figurant, look, voix, caractere, nb_repliques, plans:[n]}],
  decors:[{id, desc, plans:[n], textes_lisibles:[...]}],
  noms_a_eviter:[noms propres de la source : prénoms, lieux, marques, écoles ("Fruitsia")…],
  repliques:[{r:"r1", t, plan, qui:<id perso>, fonction: attaque|riposte|revelation|reaction|menace|promesse|aveu|mensonge|info, texte}],   // TOUTES, texte corrigé
@@ -39,11 +39,11 @@ Puis `analyses/<id>/dissection.md` (lisible, court) : chiffres · casting (combi
 
 ## 3 · Montrer la dissection + choisir la transposition (SEULE validation)
 Afficher dans la réponse (court) : chiffres, casting, décors, déroulé, 5 « pourquoi ça marche », améliorations proposées.
-Puis proposer **3 transpositions**, chacune : nouvel univers (pas le même domaine que la source, foot jamais par défaut), casting (espèces ≠ source, prénoms selon la règle PRÉNOMS), table de correspondance (élément source → nôtre : objet, chiffre, lieu, trahison), et les améliorations retenues. ADN créatif (`bible/adn_creatif.md`) : si la source est plus sage, monter l'enjeu ou la démesure de l'événement central, sans ajouter de personnage, de scène ni de fil. Si la source dure plus de 95 s : préciser le découpage en N parties (série).
+Puis proposer **3 transpositions**, chacune : nouvel univers (pas le même domaine que la source, foot jamais par défaut), casting et rendu (`bible/univers.json` : humains, animaux, créatures, objets ou mixte ; personnages d'une autre nature que ceux de la source ; au moins deux univers différents parmi les 3 propositions quand l'histoire le permet ; prénoms selon la règle PRÉNOMS), table de correspondance (élément source → nôtre : objet, chiffre, lieu, trahison), et les améliorations retenues. ADN créatif (`bible/adn_creatif.md`) : si la source est plus sage, monter l'enjeu ou la démesure de l'événement central, sans ajouter de personnage, de scène ni de fil. Si la source dure plus de 95 s : préciser le découpage en N parties (série).
 `AskUserQuestion` (3 transpositions recommandée en 1re ; « Other » = la sienne).
 
 ## 4 · Générer le projet `projets/<id>/`
-Mêmes fichiers et mêmes règles que `/creer` étape C (fichiers du projet) (`projet.json`, `personnages.json`, `lieux.json`, `ton.md`, `saison.json` si série ; style 3D cartoon de `CLAUDE.md`). En plus dans `projet.json` :
+Mêmes fichiers et mêmes règles que `/creer` étape C (fichiers du projet) (`projet.json`, `personnages.json`, `lieux.json`, `ton.md`, `saison.json` si série ; `univers` et `style` de la transposition choisie). En plus dans `projet.json` :
 ```
 "adaptation": {source:<id vidéo>, lien, vues, transposition:"1 phrase", repliques:"r1-r32" (partie couverte par cet épisode),
                coupees:[rN coupées exprès], ameliorations:[...appliquées]}
@@ -67,4 +67,4 @@ Format EXACT de `/creer` étape C (`episode.json`) (plans 6/10 s, `fin` pour les
 4. PC : ouvrir `pack.html` (`Start-Process`). Cloud : afficher les prompts prêts à copier depuis `pack.json` (règle de `CLAUDE.md`), puis commit + push.
 
 ## 7 · Répondre (court)
-Titre · casting (nom = animal, rôle) · 3 lignes original → notre version des moments clés · améliorations appliquées · chemin de `pack.html`. Série : « partie suivante : `/episode <id>` ».
+Titre · univers (casting, rendu) · casting (nom = nature, rôle) · 3 lignes original → notre version des moments clés · améliorations appliquées · chemin de `pack.html`. Série : « partie suivante : `/episode <id>` ».

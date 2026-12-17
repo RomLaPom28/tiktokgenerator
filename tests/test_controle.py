@@ -347,3 +347,57 @@ class Narratif(BaseProjet):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Univers(BaseProjet):
+    """L'univers (casting + rendu) se choisit par projet : rien n'impose des animaux ni la 3D cartoon."""
+
+    def personnages(self, univers, humains=False):
+        f = self.dossier / "personnages.json"
+        p = json.loads(f.read_text(encoding="utf-8"))
+        p["univers"] = univers
+        if humains:  # textes propres au projet neutralisés : seul ce que l'outil ajoute est testé
+            p["style"] = "Rendu cinéma, France d'aujourd'hui."
+            for x in p["personnages"]:
+                x.pop("animal", None)
+                x["nature"] = "humain"
+                x["adn"] = f"{x['nom']}, humain de 30 ans aux cheveux courts"
+        f.write_text(json.dumps(p, ensure_ascii=False), encoding="utf-8")
+
+    def prompts(self):
+        b = bible.Bible(self.SOURCE)
+        plan = self.ep["plans"][0]
+        return (b, bible.prompt_image(b, plan, ep=self.ep), bible.prompt_grok(b, plan),
+                bible.prompt_portrait(b, b.ordre[0]), bible.ouverture_chatgpt(b, self.ep)[0])
+
+    def test_defaut_animaux_3d_cartoon(self):
+        b, img, grok, portrait, ouv = self.prompts()
+        self.assertEqual((b.univers["casting"], b.univers["rendu"]), ("animaux", "3d_cartoon"))
+        self.assertIn("Aucun humain nulle part", img)
+        self.assertIn("figurants animaux", img)
+        self.assertIn("Animation 3D cartoon.", grok)
+
+    def test_humains_realiste_sans_animaux(self):
+        self.personnages({"casting": "humains", "rendu": "realiste"}, humains=True)
+        b, img, grok, portrait, ouv = self.prompts()
+        for texte in (img, grok, portrait, ouv):
+            self.assertNotIn("animaux", texte)
+            self.assertNotIn("3D cartoon", texte)
+        self.assertIn("figurants humains", img)
+        self.assertIn("photoréaliste", grok)
+        self.assertIn("photoréaliste", portrait)
+        self.assertNotIn("façon dessin animé", grok)
+        res, _ = self.verifier()
+        self.assertEqual(niveaux(res, "univers_valide"), ["OK"])
+        self.assertIn("OK", niveaux(res, "compat_pack"))
+
+    def test_precisions_du_projet(self):
+        self.personnages({"casting": "mixte", "rendu": "squishy", "figurants": "figurants robots et lutins"})
+        b, img, grok, portrait, ouv = self.prompts()
+        self.assertIn("figurants robots et lutins", img)
+        self.assertIn("squishy", grok)
+
+    def test_univers_inconnu_bloque(self):
+        self.personnages({"casting": "dinosaures"})
+        res, _ = self.verifier()
+        self.assertEqual(niveaux(res, "univers_valide"), ["ÉCHEC"])

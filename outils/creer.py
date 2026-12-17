@@ -461,6 +461,9 @@ def rendu_concepts(b, data, cartes, reco, ambitieux, seuil):
 CHAMPS_H = ("nom", "logline", "debut", "conflit", "motivations", "progression", "retournements", "climax", "fin", "emotions")
 
 
+UNIVERS = lire_json(BIBLE / "univers.json") if (BIBLE / "univers.json").exists() else {}
+
+
 def histoire(b, projet):
     f = Path(projet) if projet.endswith(".json") else PROJETS / projet / "histoire.json"
     if not f.exists():
@@ -476,6 +479,12 @@ def histoire(b, projet):
         ok(not manque, f"Variante {v.get('id')} complète" + (f" (manque {', '.join(manque)})" if manque else ""))
         ok(len(v.get("personnages", [])) <= 6, f"Variante {v.get('id')} : 6 personnages max ({len(v.get('personnages', []))})")
         ok(1 <= len(v.get("decors", [])) <= 6, f"Variante {v.get('id')} : 1 à 6 décors ({len(v.get('decors', []))})")
+        u = v.get("univers") or {}
+        if u:  # bible/univers.json : casting et rendu choisis pour CETTE histoire
+            mauvais = [f"{k} « {u.get(k)} »" for k, t in (("casting", "castings"), ("rendu", "rendus")) if u.get(k) not in UNIVERS.get(t, {})]
+            ok(not mauvais, f"Variante {v.get('id')} : univers connu" + (f" ({', '.join(mauvais)} inconnu)" if mauvais else ""))
+        else:
+            ok(False, f"Variante {v.get('id')} : univers à proposer (casting + rendu de bible/univers.json, et pourquoi)", "À VOIR")
     if len(vs) == 2:
         a, z = vs
         txt = lambda v: " ".join([v.get("conflit", ""), " ".join(v.get("retournements", [])), v.get("climax", ""), v.get("fin", "")])  # noqa: E731
@@ -494,6 +503,9 @@ def histoire(b, projet):
         L += [f"**Climax** : {v.get('climax')}", f"**Fin** : {v.get('fin')}",
               f"**Émotions** : {' → '.join(v.get('emotions', []))}",
               f"**Casting** : {', '.join(v.get('personnages', []))} · **Décors** : {', '.join(v.get('decors', []))}"]
+        if v.get("univers"):
+            u = v["univers"]
+            L.append(f"**Univers** : {u.get('casting')} · rendu {u.get('rendu')}" + (f" ({u['pourquoi']})" if u.get("pourquoi") else ""))
         if v.get("difference"):
             L.append(f"**Ce qui change vraiment** : {v['difference']}")
         L.append("")

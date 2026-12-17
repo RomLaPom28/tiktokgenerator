@@ -9,6 +9,7 @@
     "json_valide": {"nature": "technique", "nom": "Fichiers JSON lisibles (episode, personnages, lieux, projet)"},
     "champs_obligatoires": {"nature": "technique", "nom": "Champs obligatoires (épisode : numero, titre, plans ; plan : n, lieu, lumiere, cadrage, camera, persos ; réplique : t, parle, texte ; timeline : t, action)"},
     "types_champs": {"nature": "technique", "nom": "Champs du bon type (texte, nombre, liste, objet), y compris dans fin, dialogues et timeline"},
+    "univers_valide": {"nature": "technique", "nom": "Univers du projet connu (personnages.json univers : casting et rendu de bible/univers.json)", "pourquoi": "un préréglage inconnu donnerait des prompts sans règle de casting ni de rendu"},
     "ids_uniques": {"nature": "technique", "nom": "Aucun id en double dans personnages.json et lieux.json", "pourquoi": "la dernière fiche écraserait l'autre sans rien dire"},
     "numerotation_plans": {"nature": "technique", "nom": "Plans numérotés 1, 2, 3… sans trou ni doublon"},
     "nb_plans_bornes": {"nature": "technique", "nom": "Nombre de plans dans des bornes réalistes", "min": 3, "max": 40},
@@ -68,7 +69,7 @@
     "serie_hashtag_partie": {"nature": "editorial", "nom": "Série : hashtag #partieN"},
     "hashtags_nombre": {"nature": "editorial", "nom": "4 à 7 hashtags", "min": 4, "max": 7},
     "adaptation_ajouts": {"nature": "editorial", "nom": "Adaptation : ajouts limités (part max de répliques inventées)", "max": 0.3},
-    "adaptation_especes": {"nature": "editorial", "nom": "Adaptation : espèces différentes de la source"},
+    "adaptation_especes": {"nature": "editorial", "nom": "Adaptation : personnages d'une autre nature que ceux de la source (espèce, créature, objet ; sans objet pour un casting humain)"},
 
     "parole_part": {"nature": "preference", "nom": "Parole sur une bonne part de chaque plan parlé", "min": 0.55, "pourquoi": "rythme des fictions virales analysées ; un silence tendu voulu est un bon choix"},
     "silence_max": {"nature": "preference", "nom": "Pas de long silence dans un plan parlé", "max_s": 1.5, "pourquoi": "idem ; ne jamais combler un silence par une réplique de remplissage"},

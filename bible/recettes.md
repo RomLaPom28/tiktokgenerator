@@ -50,7 +50,7 @@ Aucune mécanique fortement documentée : les codages viennent surtout des fiche
 ## Règles de fabrication (validées par l'utilisateur)
 
 ### Principe de transposition
-Histoires HUMAINES (test d'amour, faux pauvre, belle-famille, revanche, caïd humilié) ; les animaux sont le casting et vivent comme des humains.
+Histoires HUMAINES (test d'amour, faux pauvre, belle-famille, revanche, caïd humilié) ; dans un casting animal, les animaux vivent comme des humains (le casting se choisit par histoire depuis le 17/12/2026 : humains, créatures, objets possibles).
 L'espèce sert au look et au caractère. **Assoupli le 23/11/2026** : la nature de l'animal peut servir de ressort si le drame reste humain et donne une image choc lisible en 1 s (bébé d'une espèce impossible = soupçon de tromperie). Jamais une blague de biologie sans enjeu humain.
 Les concepts de /creer (v3, 24/11/2026) partent des moteurs narratifs de `bible/editorial.json` et de `bible/dossier_editorial.md` (calculé depuis toutes les analyses) ; `bible/histoires.json` reste la banque de squelettes et de greffes où puiser. L'ancienne grille « GROS » (12 pitchs, 4 montrés) est remplacée par le score éditorial et la faisabilité de `outils/creer.py`.
 
@@ -91,7 +91,7 @@ Dialogues naturels et expressifs, toujours au service du conflit. Les points mar
 - **Ping-pong** (outil) : 2 personnages se répondent dans le même plan. Répliques courtes (repère : 12 mots).
 - **Durées** : 6 ou 10 s (technique, Grok) ; un plan de 10 s a une image de DÉBUT + une image de FIN (technique). Le mélange 6 s / 10 s suit le rythme de l'histoire (préférence : 10 s pour révélation, humiliation, climax).
 - **Grok** : segments timecodés « [0-2s] … », décrire le son autant que l'image (il génère voix + bruitages), 1-2 phrases par réplique. Actions simples et lisibles (pointer, se lever, claquer une porte) : Grok anime mal les actions complexes, l'histoire passe par les dialogues.
-- **Style cartoon 3D stylisé** (jamais photoréaliste) : lisible sur téléphone, émotions en 0,5 s. Étiquette « généré par IA » activée.
+- **Style cartoon 3D stylisé** (le plus observé dans les vidéos analysées) : lisible sur téléphone, émotions en 0,5 s. Étiquette « généré par IA » activée. **Depuis le 17/12/2026** le rendu et le casting se choisissent par histoire (`bible/univers.json`) ; la 3D cartoon reste le défaut, la règle « émotions lisibles en 0,5 s » vaut pour tous.
 - **Texte dans le décor** : tableau, banderole, maillot avec noms fictifs = contexte compris sans voix off.
 - **Hooks A/B** : 3 hooks de rechange par vidéo ; si < 2 000 vues en 2 h, refaire seulement le plan 1 et reposter. Noter le résultat dans `tests_ab` de la mécanique testée.
 - **Univers étendu** : mêmes familles et clubs fictifs d'une vidéo à l'autre.
@@ -103,7 +103,7 @@ classe les insultes dégradantes en harcèlement. Tout est filtré par `conformi
 
 ## Repères externes (novembre 2026, non mesurés par nos analyses)
 Sources : Fruit Love Island (Ai Cinema, ~10 M de vues par épisode), articles NBC / Wired sur les « fruit dramas », guides algorithme TikTok 2026 (Sendible, eClincher, OpusClip, Socialync), aide TikTok « contenu généré par IA ». Consensus de blogs, pas de données officielles.
-- **Concept lisible en 1 seconde** : un personnage reconnaissable + un format connu (télé-réalité, soap, procès). Chaque personnage = son animal + accessoires qui disent son caractère.
+- **Concept lisible en 1 seconde** : un personnage reconnaissable + un format connu (télé-réalité, soap, procès). Chaque personnage = sa nature (animal, créature, objet, type physique) + accessoires qui disent son caractère.
 - **Thèmes cités** : tromperie, trahison, triangle amoureux, héritage/argent, belle-famille. Absurde assumé.
 - **Signaux de l'algorithme** : complétion (~70 % visé) et revisionnages, puis partages et enregistrements, commentaires, likes. Test sur un petit public puis élargissement si les premières heures sont bonnes : les 2 premières secondes et l'absence de temps mort comptent le plus.
 

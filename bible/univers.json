@@ -1,0 +1,74 @@
+{
+  "_lisez_moi": "Univers d'un projet = QUI peuple le monde (casting) + COMMENT il est rendu (rendu). Choisi pour chaque histoire (/creer étape B, /copier et /adapter-video à la transposition), écrit dans personnages.json : \"univers\": {\"casting\": \"humains\", \"rendu\": \"3d_cartoon\"}. Facultatif : \"regle\" (remplace la règle de casting du préréglage, ex. univers mixte précis) et \"figurants\" (ex. \"figurants robots et humains\"). Sans bloc univers = défaut (anciens projets : animaux + 3d_cartoon, prompts inchangés). outils/bible.py recopie ces textes dans chaque prompt ChatGPT et Grok ; le champ style de personnages.json reste la description libre et détaillée du projet. Chaque personnage a un champ nature (ce qu'il est : « guépard », « femme de 45 ans », « dragon », « théière ») ; les anciens projets gardent animal, lu à la place.",
+  "defaut": {"casting": "animaux", "rendu": "3d_cartoon"},
+  "castings": {
+    "animaux": {
+      "nom": "Animaux anthropomorphes",
+      "regle": "Aucun humain nulle part : tous les personnages et tous les figurants sont des animaux anthropomorphes habillés comme des humains.",
+      "figurants": "figurants animaux",
+      "nature": "l'espèce (guépard, gazelle…)"
+    },
+    "humains": {
+      "nom": "Personnages humains",
+      "regle": "Tous les personnages et tous les figurants sont des humains ; aucun animal qui parle, aucune créature. Aucun visage ne ressemble à une personne réelle connue.",
+      "figurants": "figurants humains",
+      "nature": "« homme de 50 ans », « adolescente », « grand-mère »…"
+    },
+    "creatures": {
+      "nom": "Créatures fantastiques, humanoïdes ou non humains",
+      "regle": "Tous les personnages et tous les figurants appartiennent à ce même univers fantastique (créatures, humanoïdes ou êtres non humains décrits dans les fiches) ; aucun humain ordinaire, aucun animal réel qui parle.",
+      "figurants": "figurants du même univers fantastique",
+      "nature": "« dragon », « robot », « extraterrestre », « ogre »…"
+    },
+    "objets": {
+      "nom": "Objets anthropomorphes",
+      "regle": "Tous les personnages et tous les figurants sont des objets anthropomorphes (visage expressif, bras, jambes) du même monde ; aucun humain, aucun animal.",
+      "figurants": "figurants objets animés",
+      "nature": "« théière », « smartphone », « fraise »…"
+    },
+    "mixte": {
+      "nom": "Univers mixte",
+      "regle": "Seuls les types de personnages décrits dans les fiches existent dans cet univers ; les figurants sont du même mélange, rien d'autre.",
+      "figurants": "figurants du même univers",
+      "nature": "ce qu'est chaque personnage, précisément"
+    }
+  },
+  "rendus": {
+    "3d_cartoon": {
+      "nom": "3D cartoon stylisée (défaut)",
+      "image": "Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de {figurants}.",
+      "portrait": "Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant.",
+      "grok": "Animation 3D cartoon.",
+      "jeu": "expressions du visage exagérées façon dessin animé"
+    },
+    "3d_realiste": {
+      "nom": "3D cinéma au rendu réaliste",
+      "image": "Qualité : image clé de long-métrage d'animation 3D au rendu réaliste haut de gamme, matières détaillées (peau, fourrure, tissus), proportions légèrement stylisées, regards très expressifs, émotions lisibles en une demi-seconde sur un téléphone, lumière cinéma contrastée, profondeur de champ, décor riche plein de {figurants}.",
+      "portrait": "Qualité : personnage de long-métrage d'animation 3D au rendu réaliste, matières détaillées, silhouette ultra reconnaissable, aucun décor ni figurant.",
+      "grok": "Animation 3D au rendu cinéma réaliste.",
+      "jeu": "expressions du visage fortes et lisibles, mouvements crédibles"
+    },
+    "squishy": {
+      "nom": "3D squishy (jouets doux)",
+      "image": "Qualité : image clé d'animation 3D squishy haut de gamme : personnages ronds et moelleux comme des jouets en silicone (formes gonflées, petits membres, surface douce légèrement brillante), grands yeux brillants, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, couleurs vives et pastel, lumière douce de studio, profondeur de champ, décor miniature riche plein de {figurants}.",
+      "portrait": "Qualité : personnage 3D squishy haut de gamme, rond et moelleux comme un jouet en silicone, grands yeux brillants, silhouette ultra reconnaissable, couleurs vives, aucun décor ni figurant.",
+      "grok": "Animation 3D squishy, matières douces qui rebondissent légèrement.",
+      "jeu": "expressions du visage exagérées façon dessin animé"
+    },
+    "cartoon_2d": {
+      "nom": "Dessin animé 2D",
+      "image": "Qualité : image clé de dessin animé 2D haut de gamme, contours nets, aplats de couleurs saturées et ombres simples, proportions cartoon, grands yeux expressifs, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques, décor dessiné riche plein de {figurants}.",
+      "portrait": "Qualité : personnage de dessin animé 2D haut de gamme, contours nets, aplats de couleurs saturées, silhouette ultra reconnaissable, aucun décor ni figurant.",
+      "grok": "Animation 2D cartoon, mêmes traits et mêmes aplats de couleurs que l'image.",
+      "jeu": "expressions du visage exagérées façon dessin animé"
+    },
+    "realiste": {
+      "nom": "Live-action réaliste",
+      "image": "Qualité : image de film cinéma photoréaliste, peau et matières crédibles, éclairage cinéma contrasté, profondeur de champ, objectif 35 mm, émotions intenses mais crédibles lisibles en une demi-seconde sur un téléphone, décor riche plein de {figurants}.",
+      "portrait": "Qualité : portrait de film cinéma photoréaliste en pied, éclairage studio doux, silhouette reconnaissable, aucun décor ni figurant.",
+      "grok": "Rendu cinéma photoréaliste, mouvements naturels.",
+      "jeu": "expressions du visage intenses et lisibles, mouvements naturels",
+      "attention": "Choisi exprès pour une histoire donnée. Aucun visage de personne réelle, étiquette « contenu généré par IA » obligatoire (conformite.json) ; les visages réalistes se déforment plus visiblement dans Grok."
+    }
+  }
+}

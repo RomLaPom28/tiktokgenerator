@@ -13,7 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from bible import Bible, ouverture_chatgpt, prompt_grok, prompt_image, prompt_portrait  # noqa: E402
+from bible import Bible, nature, ouverture_chatgpt, prompt_grok, prompt_image, prompt_portrait  # noqa: E402
 from commun import ANALYSES, args_projet, compat_plan, dialogues, duree_plan, ecrire_json, lire_json  # noqa: E402
 from storyboard import nom_image  # noqa: E402
 
@@ -156,7 +156,7 @@ def page_locale(b, nom, pack):
         return (f'<div class="p"><header><span><span class="tag {cls}">{esc(tag)}</span> {esc(label)}</span>'
                 f'<button class="c" data-k="{k}">Copier</button></header><pre id="{k}">{esc(texte)}</pre></div>')
 
-    cast = "".join(f"<span><b>{esc(x['nom'])}</b> · {esc(x['animal'])}</span>"
+    cast = "".join(f"<span><b>{esc(x['nom'])}</b> · {esc(nature(x))}</span>"
                    for x in (b.persos[pid] for pid in b.ordre))
     portraits = "".join(bloc(f"{x['nom']} → enregistrer {x['ref']}", x['prompt']) for x in pack["portraits"])
     tl = "".join(f'<span class="{"x" if p["duree"] >= 10 else ""}{" k" if p["role"] in ("accroche", "retournement", "cliff") else ""}" '

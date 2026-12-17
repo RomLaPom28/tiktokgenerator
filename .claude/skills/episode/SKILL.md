@@ -29,7 +29,7 @@ la phrase d'accroche exacte, la règle de l'épreuve en une phrase, 5 à 7 scèn
 Une seule émotion forte et un seul dilemme par épisode. Recommander une option, `AskUserQuestion`, puis seulement écrire les plans.
 
 ## 2. Écrire
-Mêmes règles que `/creer` étape C (lire `.claude/skills/creer/SKILL.md` étape C : format timeline + dialogues timecodés, plans de 6 et 10 s avec image de fin, hooks de rechange, style cartoon ; les techniques de rythme sont des outils, pas des quotas). Projet `creer: 3` : relire `histoire.json` (variante validée, `saison`) ; le vérificateur applique les règles souples. Anciens projets : règles d'origine. En plus :
+Mêmes règles que `/creer` étape C (lire `.claude/skills/creer/SKILL.md` étape C : format timeline + dialogues timecodés, plans de 6 et 10 s avec image de fin, hooks de rechange, univers et style du projet (`personnages.json`, jamais changés en cours de série) ; les techniques de rythme sont des outils, pas des quotas). Projet `creer: 3` : relire `histoire.json` (variante validée, `saison`) ; le vérificateur applique les règles souples. Anciens projets : règles d'origine. En plus :
 - `reprend` : comment le plan 1 enchaîne sur la fin précédente. Plan 2 : contexte en une phrase pour les nouveaux.
 - `centre` différent de l'épisode précédent ; format, accroche et cliff différents des derniers (le vérificateur contrôle).
 - Fait avancer au moins un fil (`fils_avances`), révèle au plus un secret caché (`revele`). `#partieN` dans les hashtags.

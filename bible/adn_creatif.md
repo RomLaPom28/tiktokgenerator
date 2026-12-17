@@ -23,4 +23,4 @@ Résumer l'histoire en une phrase. Si elle tient en « une situation familiale o
 - **Humiliation ≠ moteur humiliation-revanche.** L'humiliation est un événement permis partout ; le moteur « humiliation-revanche » reste saturé (2 concepts max).
 - **Adaptations (`/copier`, `/adapter-video`)** : garder le mécanisme de la source. Si la source est plus sage que cet ADN, monter l'enjeu ou la démesure de l'événement central, sans ajouter de personnage, de scène ni de fil.
 - **Conformité TikTok** (`bible/conformite.json`) : émotions violentes oui, violence graphique, sang, armes et propos haineux non. Les cris et les larmes portent la confrontation, pas les coups.
-- **Style** inchangé : 3D cartoon stylisée, jamais photoréaliste.
+- **Univers et style** : ceux choisis pour le projet (`bible/univers.json` : humains, animaux, créatures, objets, mixte ; 3D cartoon, squishy, 2D, réaliste…). L'ADN s'applique à tous : l'exagération passe par l'enjeu et les expressions, quel que soit le rendu (en réaliste, émotions intenses mais crédibles).
