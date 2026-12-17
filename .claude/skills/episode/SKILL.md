@@ -36,7 +36,7 @@ Mêmes règles que `/creer` étape C (lire `.claude/skills/creer/SKILL.md` étap
 - Un personnage ou un lieu nouveau : l'ajouter d'abord à `personnages.json` / `lieux.json` du projet.
 Fichier : `projets/<projet>/episodes/epNNN/episode.json`.
 
-Tout nouvel épisode porte `"controle": 4` et un `moteur` (désir, conflit, antagoniste ou obstacle, enjeu, payoff), même dans une ancienne série. Voix d'un personnage existant signalée instable (`voix_stable`) : proposer à l'utilisateur de la stabiliser (timbre de base gardé mot pour mot, variations dans `jeu_vocal`), ne pas la réécrire sans son accord.
+Tout nouvel épisode porte `"controle": 5` (prompt image structuré, `bible/production.md` règle 9 : compléter si besoin `identite`, `signature`, `decor_court` des fiches existantes, sans toucher à `adn` ni aux portraits) et un `moteur` (désir, conflit, antagoniste ou obstacle, enjeu, payoff), même dans une ancienne série. Voix d'un personnage existant signalée instable (`voix_stable`) : proposer à l'utilisateur de la stabiliser (timbre de base gardé mot pour mot, variations dans `jeu_vocal`), ne pas la réécrire sans son accord.
 
 ## 3. Contrôle et prompts
 1. `python outils/verifier.py <projet> epNNN` → 0 erreur bloquante. Recommandations et préférences : corriger seulement si la scène y gagne, sinon `choix_creatifs` (jamais de réplique de remplissage ni de témoin pour un compteur).

@@ -34,6 +34,9 @@
     "TGP": "très gros plan sur le visage, les yeux remplissent le cadre",
     "PM": "plan moyen, personnages en pied dans leur décor proche"
   },
+  "_decor_cadrage": "Prompt image des épisodes controle 5 : part du décor décrite selon le cadrage. complet = description du lieu (lieux.json desc) ; court = seulement ce qui se voit derrière les personnages, flou (lieux.json decor_court, sinon desc). Un plan serré qui reçoit tout le décor devient un plan large.",
+  "decor_cadrage": {"PE": "complet", "PM": "complet", "PA": "complet", "POV": "complet", "ECRAN": "complet", "PT": "court", "AMORCE": "court", "PR": "court", "GP": "court", "TGP": "court", "INSERT": "court"},
+  "profondeur": {"PE": "premier plan, personnages et arrière-plan bien étagés ; personnages petits dans un grand décor, lignes de fuite", "PM": "un élément du décor flou au premier plan, personnages nets, fond légèrement flou", "PA": "personnages nets, fond légèrement flou qui reste lisible", "PT": "personnages nets, fond flou", "AMORCE": "le personnage en amorce flou au premier plan, celui qu'on regarde net", "PR": "visages nets, fond flou", "GP": "visage net, fond très flou", "TGP": "regard net, tout le reste flou", "INSERT": "l'objet net, tout le reste flou", "POV": "vue à hauteur des yeux de celui qui regarde, ce qu'il voit net", "ECRAN": "le cadre du téléphone net, la scène filmée derrière"},
   "cameras": {
     "choc": "caméra fixe avec une secousse brève au moment de l'impact",
     "epaule": "caméra à l'épaule, légèrement nerveuse",

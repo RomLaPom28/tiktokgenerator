@@ -35,8 +35,10 @@
    Le rapport affiche : erreurs bloquantes, améliorations recommandées, points forts, risques de production, verdict éditorial. Les préférences de rythme (silences, ping-pong, nombre de retournements…) sont signalées, jamais imposées.
 6. Une page `pack.html` s'ouvre avec des boutons Copier :
    - **0. Portraits** → ChatGPT, une fois par personnage (enregistre-les dans `projets/<id>/refs/`).
+     Portrait de tenue (rare : tenue récurrente et très différente) : joindre d'abord le portrait de base indiqué.
    - **1. Ouverture** → nouvelle conversation ChatGPT, portraits joints.
    - **Image N → ChatGPT** (et Image N FIN seulement si le plan en a une), puis dans Grok : l'image + **Vidéo N → Grok** (Grok fait les voix et le son).
+     Quand la carte dit « joindre à nouveau : refs/… », joins ce portrait avec le message de l'image (rappel d'identité, aucune génération en plus).
    - **Légende + hashtags**, **commentaire épinglé**.
 
 ## Ensuite

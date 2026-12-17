@@ -67,7 +67,7 @@ def structure(ep):
         typer(ou + ".", p, {"n": int, "role": str, "lieu": str, "lumiere": str, "cadrage": str, "angle": str, "camera": str,
                             "persos": list, "fin": dict, "dialogues": list, "timeline": list, "detail_image": str,
                             "garder": list, "texte_decor": str, "mouvement": str, "replique": str, "parle": str,
-                            "focus": str, "apport": str})
+                            "focus": str, "apport": str, "continuite": str})
         if "persos" in p and p["persos"] is None:
             types.append(f"{ou}.persos doit être une liste")
         try:

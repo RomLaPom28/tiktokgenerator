@@ -36,35 +36,35 @@
   "rendus": {
     "3d_cartoon": {
       "nom": "3D cartoon stylisée (défaut)",
-      "image": "Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de {figurants}.",
+      "image": "Qualité : image clé de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon (tête un peu grosse, grands yeux brillants, sourcils très mobiles), expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques avec de l'élan, couleurs saturées et chaudes, contre-jour et lumière dorée dramatique, profondeur de champ, décor riche plein de {figurants}.", "cinema": "Rendu : image clé de long-métrage d'animation 3D cartoon haut de gamme, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses avec de l'élan, mise en scène et profondeur de champ de cinéma.",
       "portrait": "Qualité : personnage de long-métrage d'animation 3D cartoon haut de gamme, proportions cartoon, grands yeux brillants, silhouette ultra reconnaissable, couleurs saturées, aucun décor ni figurant.",
       "grok": "Animation 3D cartoon.",
       "jeu": "expressions du visage exagérées façon dessin animé"
     },
     "3d_realiste": {
       "nom": "3D cinéma au rendu réaliste",
-      "image": "Qualité : image clé de long-métrage d'animation 3D au rendu réaliste haut de gamme, matières détaillées (peau, fourrure, tissus), proportions légèrement stylisées, regards très expressifs, émotions lisibles en une demi-seconde sur un téléphone, lumière cinéma contrastée, profondeur de champ, décor riche plein de {figurants}.",
+      "image": "Qualité : image clé de long-métrage d'animation 3D au rendu réaliste haut de gamme, matières détaillées (peau, fourrure, tissus), proportions légèrement stylisées, regards très expressifs, émotions lisibles en une demi-seconde sur un téléphone, lumière cinéma contrastée, profondeur de champ, décor riche plein de {figurants}.", "cinema": "Rendu : image clé de long-métrage d'animation 3D au rendu réaliste haut de gamme, matières détaillées, regards très expressifs lisibles en une demi-seconde sur un téléphone, mise en scène et profondeur de champ de cinéma.",
       "portrait": "Qualité : personnage de long-métrage d'animation 3D au rendu réaliste, matières détaillées, silhouette ultra reconnaissable, aucun décor ni figurant.",
       "grok": "Animation 3D au rendu cinéma réaliste.",
       "jeu": "expressions du visage fortes et lisibles, mouvements crédibles"
     },
     "squishy": {
       "nom": "3D squishy (jouets doux)",
-      "image": "Qualité : image clé d'animation 3D squishy haut de gamme : personnages ronds et moelleux comme des jouets en silicone (formes gonflées, petits membres, surface douce légèrement brillante), grands yeux brillants, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, couleurs vives et pastel, lumière douce de studio, profondeur de champ, décor miniature riche plein de {figurants}.",
+      "image": "Qualité : image clé d'animation 3D squishy haut de gamme : personnages ronds et moelleux comme des jouets en silicone (formes gonflées, petits membres, surface douce légèrement brillante), grands yeux brillants, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, couleurs vives et pastel, lumière douce de studio, profondeur de champ, décor miniature riche plein de {figurants}.", "cinema": "Rendu : image clé d'animation 3D squishy haut de gamme, personnages ronds et moelleux comme des jouets en silicone, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, mise en scène et profondeur de champ de cinéma.",
       "portrait": "Qualité : personnage 3D squishy haut de gamme, rond et moelleux comme un jouet en silicone, grands yeux brillants, silhouette ultra reconnaissable, couleurs vives, aucun décor ni figurant.",
       "grok": "Animation 3D squishy, matières douces qui rebondissent légèrement.",
       "jeu": "expressions du visage exagérées façon dessin animé"
     },
     "cartoon_2d": {
       "nom": "Dessin animé 2D",
-      "image": "Qualité : image clé de dessin animé 2D haut de gamme, contours nets, aplats de couleurs saturées et ombres simples, proportions cartoon, grands yeux expressifs, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques, décor dessiné riche plein de {figurants}.",
+      "image": "Qualité : image clé de dessin animé 2D haut de gamme, contours nets, aplats de couleurs saturées et ombres simples, proportions cartoon, grands yeux expressifs, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, poses dynamiques, décor dessiné riche plein de {figurants}.", "cinema": "Rendu : image clé de dessin animé 2D haut de gamme, contours nets, aplats de couleurs saturées, expressions EXAGÉRÉES lisibles en une demi-seconde sur un téléphone, composition de cinéma.",
       "portrait": "Qualité : personnage de dessin animé 2D haut de gamme, contours nets, aplats de couleurs saturées, silhouette ultra reconnaissable, aucun décor ni figurant.",
       "grok": "Animation 2D cartoon, mêmes traits et mêmes aplats de couleurs que l'image.",
       "jeu": "expressions du visage exagérées façon dessin animé"
     },
     "realiste": {
       "nom": "Live-action réaliste",
-      "image": "Qualité : image de film cinéma photoréaliste, peau et matières crédibles, éclairage cinéma contrasté, profondeur de champ, objectif 35 mm, émotions intenses mais crédibles lisibles en une demi-seconde sur un téléphone, décor riche plein de {figurants}.",
+      "image": "Qualité : image de film cinéma photoréaliste, peau et matières crédibles, éclairage cinéma contrasté, profondeur de champ, objectif 35 mm, émotions intenses mais crédibles lisibles en une demi-seconde sur un téléphone, décor riche plein de {figurants}.", "cinema": "Rendu : image de film photoréaliste, objectif 35 mm, peau et matières crédibles, émotions intenses mais crédibles lisibles en une demi-seconde sur un téléphone, mise en scène et profondeur de champ de cinéma.",
       "portrait": "Qualité : portrait de film cinéma photoréaliste en pied, éclairage studio doux, silhouette reconnaissable, aucun décor ni figurant.",
       "grok": "Rendu cinéma photoréaliste, mouvements naturels.",
       "jeu": "expressions du visage intenses et lisibles, mouvements naturels",

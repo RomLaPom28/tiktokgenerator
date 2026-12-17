@@ -13,7 +13,8 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from bible import Bible, nature, ouverture_chatgpt, prompt_grok, prompt_image, prompt_portrait  # noqa: E402
+from bible import (Bible, nature, ouverture_chatgpt, prompt_grok, prompt_image, prompt_portrait,  # noqa: E402
+                   prompt_portrait_tenue, rappels, ref_tenue, tenues_avec_ref, v5)
 from commun import ANALYSES, args_projet, compat_plan, dialogues, duree_plan, ecrire_json, lire_json  # noqa: E402
 from storyboard import nom_image  # noqa: E402
 
@@ -21,9 +22,10 @@ from storyboard import nom_image  # noqa: E402
 def construire(b, nom):
     ep = lire_json(b.episodes / nom / "episode.json")
     ouverture, refs = ouverture_chatgpt(b, ep)
+    joindre = rappels(b, ep)  # épisodes controle 5 : portraits à rejoindre (aucune génération en plus)
     plans = []
     for p in ep["plans"]:
-        plans.append({
+        plans.append({**({"joindre": joindre.get(p["n"], [])} if v5(ep) else {}),
             "n": p["n"], "duree": duree_plan(p), "role": p.get("role", ""),
             "titre": f"{b.lieux[p['lieu']]['nom']} · {p['cadrage']}",
             "dialogues": [{"t": d["t"], "qui": b.nom(d["parle"]), "texte": d["texte"]} for d in dialogues(p)],
@@ -39,7 +41,10 @@ def construire(b, nom):
         "projet": b.id, "projet_titre": b.projet.get("titre", b.id), "type": b.projet.get("type", "unique"),
         "portraits": [{"id": pid, "nom": b.nom(pid), "ref": b.persos[pid].get("ref", f"refs/{pid}.png"),
                        "prompt": prompt_portrait(b, pid)}
-                      for pid in b.ordre if any(pid == x["id"] for p in ep["plans"] for x in p["persos"])],
+                      for pid in b.ordre if any(pid == x["id"] for p in ep["plans"] for x in p["persos"])]
+                     + [{"id": pid, "nom": f"{b.nom(pid)} · tenue {t}", "ref": ref_tenue(b, pid, t),
+                         "depuis": b.persos[pid].get("ref", f"refs/{pid}.png"), "prompt": prompt_portrait_tenue(b, pid, t)}
+                        for pid, t in tenues_avec_ref(b, ep)],
         "ouverture": ouverture, "refs": refs, "plans": plans,
         "titre_couverture": ep.get("titre_couverture", ""),
         "publication": (ep.get("legende", "") + "\n\n" + " ".join(ep.get("hashtags", []))).strip(),
@@ -160,7 +165,10 @@ def page_locale(b, nom, pack):
 
     cast = "".join(f"<span><b>{esc(x['nom'])}</b> · {esc(nature(x))}</span>"
                    for x in (b.persos[pid] for pid in b.ordre))
-    portraits = "".join(bloc(f"{x['nom']} → enregistrer {x['ref']}", x['prompt']) for x in pack["portraits"])
+    aide_tenue = (" Portrait de tenue : joindre d'abord le portrait de base indiqué, pour garder le même visage."
+                  if any(x.get("depuis") for x in pack["portraits"]) else "")
+    portraits = "".join(bloc(f"{x['nom']}" + (f" (joindre {x['depuis']})" if x.get("depuis") else "")
+                             + f" → enregistrer {x['ref']}", x['prompt']) for x in pack["portraits"])
     tl = "".join(f'<span class="{"x" if p["duree"] >= 10 else ""}{" k" if p["role"] in ("accroche", "retournement", "cliff") else ""}" '
                  f'style="flex:{p["duree"]}" title="Plan {p["n"]} · {p["duree"]} s · {esc(p["role"])}">{p["n"]}</span>'
                  for p in pack["plans"])
@@ -168,7 +176,8 @@ def page_locale(b, nom, pack):
     def carte(p):
         dl = "".join(f"<li><code>{esc(d['t'])}s</code><b>{esc(d['qui'])}</b> : « {esc(d['texte'])} »</li>"
                      for d in p["dialogues"]) or "<li>Plan muet (réactions + bruitages)</li>"
-        blocs = [bloc(f"Image {p['n']} · début → enregistrer {nom_image(p['n'])}", p['image'])]
+        rejoindre = f" (joindre à nouveau : {', '.join(p['joindre'])})" if p.get("joindre") else ""
+        blocs = [bloc(f"Image {p['n']} · début{rejoindre} → enregistrer {nom_image(p['n'])}", p['image'])]
         if p["image_fin"]:
             blocs.append(bloc(f"Image {p['n']} · fin → enregistrer {nom_image(p['n'], fin=True)}", p['image_fin']))
         blocs.append(bloc(f"Vidéo {p['n']} · {p['duree']} s (joindre l'image {p['n']}{' début + fin' if p['image_fin'] else ''})",
@@ -208,7 +217,7 @@ def page_locale(b, nom, pack):
 <div class="bar"><div><i></i></div><p></p></div>
 {adapt}
 <h2>Étape 0 · Portraits de référence <small>(ChatGPT, une fois par personnage)</small></h2>
-<section><p class="r">Un prompt = une image. Enregistre chaque portrait sous le nom indiqué : il sert à garder les mêmes visages partout. Portrait déjà dans refs/ (série) : ne pas le régénérer.</p><div class="g">{portraits}</div></section>
+<section><p class="r">Un prompt = une image. Enregistre chaque portrait sous le nom indiqué : il sert à garder les mêmes visages partout. Portrait déjà dans refs/ (série) : ne pas le régénérer.{aide_tenue}</p><div class="g">{portraits}</div></section>
 <h2>Étape 1 · Ouverture <small>(nouvelle conversation ChatGPT)</small></h2>
 <section><p class="r">Joins d'abord les portraits : {esc(', '.join(pack['refs']))}. Puis colle ce message.</p>{bloc("Message d'ouverture", pack['ouverture'], 'ChatGPT', 'o')}</section>
 <h2>Étape 2 · Les {len(pack['plans'])} plans <small>(Image → ChatGPT, puis dans Grok : image + prompt vidéo, en réglant la durée indiquée)</small></h2>

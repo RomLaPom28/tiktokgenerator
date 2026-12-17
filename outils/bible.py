@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from commun import BIBLE, PROJETS, image_plan, lire_json  # noqa: E402
+from commun import BIBLE, PROJETS, dialogues, image_plan, lire_json  # noqa: E402
 
 
 class Bible:
@@ -141,8 +141,15 @@ def absents(b, ep):
             + ", ".join(x.get("etiquette") or nature(x) for x in vus) + ".")
 
 
+def v5(ep):
+    """Épisode écrit pour le prompt image structuré (controle 5). Les autres gardent leurs prompts mot pour mot."""
+    return bool(ep) and (ep.get("controle") or 0) >= 5
+
+
 def prompt_image(b, plan, fin=False, ep=None):
     """Image de début du plan (ou image de fin si fin=True et plan['fin'] existe)."""
+    if v5(ep):
+        return prompt_image_v5(b, plan, fin, ep)
     r = b.real
     lieu = b.lieux[plan["lieu"]]
     img = image_plan(plan, fin)
@@ -164,6 +171,220 @@ def prompt_image(b, plan, fin=False, ep=None):
                  # l'image de fin peut avoir son propre texte (résultat révélé) : il n'apparaît jamais dans l'image de début
                  _texte(img, b)]
     return " ".join(morceaux)
+
+
+
+# ====================================================================== prompt image structuré (controle 5)
+def ref_tenue(b, pid, tenue):
+    """Fichier de référence d'un personnage dans une tenue : refs_tenues[tenue] s'il existe, sinon le portrait de base."""
+    x = b.persos[pid]
+    return (x.get("refs_tenues") or {}).get(tenue or "base") or x.get("ref", f"refs/{pid}.png")
+
+
+def _nom_ref(chemin):
+    return Path(chemin).name
+
+
+def _texte_reel(t):
+    """texte_decor qui décrit vraiment un texte (« aucun texte lisible… » n'en est pas un)."""
+    return t if t and not re.match(r"\s*(aucun|pas de|sans)\b", t, re.I) else None
+
+
+def _avant(ep, plan, pid):
+    """(n, tenue) de la dernière apparition du personnage avant ce plan dans l'épisode, ou None."""
+    der = None
+    for q in ep["plans"]:
+        if q["n"] >= plan["n"]:
+            break
+        for x in q["persos"]:
+            if x["id"] == pid:
+                der = (q["n"], x.get("tenue") or "base")
+    return der
+
+
+def _ligne_perso(b, plan, x, ep, fin):
+    pid = x["id"]
+    f = b.persos[pid]
+    tenue = x.get("tenue") or "base"
+    ident = (f.get("identite") or f["adn"]).strip()
+    if ident.lower().startswith(f["nom"].lower()):  # l'adn commence souvent par « Régis, … »
+        ident = ident[len(f["nom"]):].lstrip(" ,:")
+    # sans portrait de cette tenue, le portrait de base ne vaut que pour le visage (il montre une autre tenue)
+    seul_visage = tenue != "base" and tenue not in (f.get("refs_tenues") or {})
+    ligne = (f"- {f['nom']} ({ident} ; tenue : {b.tenue(pid, tenue)} ; "
+             f"référence « {_nom_ref(ref_tenue(b, pid, tenue))} »{' pour le visage seulement' if seul_visage else ''})")
+    if x.get("place"):
+        ligne += f" {_place(x)}"
+    ligne += f" : {x['jeu'].rstrip('.')}."
+    if f.get("signature"):
+        ligne += f" Toujours visible : {_liste(f['signature'])}."
+    av = None if fin else _avant(ep, plan, pid)
+    if av and av[1] != tenue:
+        ligne += f" Changement de tenue depuis l'image {av[0]} : dessine celle-ci, pas celle des images précédentes."
+    return ligne
+
+
+def prompt_image_v5(b, plan, fin=False, ep=None):
+    """Prompt image en blocs courts (épisodes controle 5) : ce qu'on voit, personnages (identité courte + référence
+    jointe, place, jeu, accessoires signature), composition, profondeur, décor selon le cadrage, lumière, rendu,
+    continuité. Continuité NARRATIVE (ce qui persiste : objets, tenues, positions, décor) gardée ; continuité de
+    COMPOSITION (même cadrage, même angle, même placement que l'image précédente) écartée, sauf image de fin."""
+    r = b.real
+    lieu = b.lieux[plan["lieu"]]
+    img = image_plan(plan, fin)
+    src = (plan.get("fin") or {}) if fin else plan
+    titre = f"Image {plan['n']}{' FIN' if fin else ''}"
+    L = [f"{titre} · format vertical 9:16."]
+    voir = [_sans_prenoms(b, src["focus"]).rstrip(".") if src.get("focus") else "",
+            _phrase(img["detail_image"]).rstrip(".") if img["detail_image"] else ""]
+    voir = [v for v in voir if v]
+    if voir:
+        L.append("CE QU'ON VOIT : " + ". ".join(_phrase(v) for v in voir) + ".")
+    joints = [] if fin else rappels(b, ep).get(plan["n"], [])
+    if joints:
+        L.append(f"RAPPEL : je joins à nouveau {_liste([f'« {_nom_ref(x)} »' for x in joints])} : reprends exactement "
+                 f"ce{'s' if len(joints) > 1 else ''} visage{'s' if len(joints) > 1 else ''} et ces couleurs.")
+    L.append("PERSONNAGES (identité = portraits de référence joints) :")
+    L += [_ligne_perso(b, plan, x, ep, fin) for x in img["persos"]]
+    compo = [f"{_phrase(r['cadrages'][img['cadrage']])}, {r['angles'][img['angle']]}."]
+    if len(img["persos"]) >= 2:
+        compo.append("L'orientation de chacun est celle de sa ligne ; aucun personnage n'en cache un autre.")
+    parlent = []
+    for d in dialogues(plan):
+        if not d.get("hors_champ") and d["parle"] in {x["id"] for x in img["persos"]} and d["parle"] not in parlent:
+            parlent.append(d["parle"])
+    if parlent and not fin:
+        compo.append(f"{_liste([b.nom(p) for p in parlent])} : visage{'s' if len(parlent) > 1 else ''} et bouche"
+                     f"{'s' if len(parlent) > 1 else ''} bien visibles et nets.")
+    L.append("COMPOSITION : " + " ".join(compo))
+    prof = r.get("profondeur", {}).get(img["cadrage"])
+    if prof:
+        L.append(f"PROFONDEUR : {prof}.")
+    if r.get("decor_cadrage", {}).get(img["cadrage"], "complet") == "court":
+        L.append(f"DÉCOR (derrière, flou) : {lieu.get('decor_court') or lieu['desc']}.")
+    else:
+        L.append(f"DÉCOR : {lieu['desc']}, avec des {b.univers.get('figurants', 'figurants')} à l'arrière-plan.")
+    L.append(f"LUMIÈRE (prime sur celle du style) : {r['lumieres'][plan['lumiere']]}.")
+    L.append(f"STYLE : {b.style}")
+    L.append(b.univers.get("cinema") or qualite_image(b))
+    regle = " ".join(x for x in (b.univers["regle"], absents(b, ep)) if x)
+    if regle:
+        L.append(regle)
+    L.append("CONTINUITÉ : " + _continuite(b, plan, ep, fin))
+    texte = _texte_reel(img["texte_decor"])
+    L.append(_texte(dict(img, texte_decor=texte), b))
+    return "\n".join(L)
+
+
+
+# Rappel de référence (aucune génération en plus : l'utilisateur rejoint un portrait déjà fait) quand un personnage
+# revient après RAPPEL_ABSENCE plans sans lui, ou quand sa référence a été jointe il y a RAPPEL_IMAGES images ou plus.
+RAPPEL_ABSENCE = 4
+RAPPEL_IMAGES = 8
+
+
+def rappels(b, ep):
+    """{n: [fichiers de référence à joindre à nouveau avec l'image de début du plan n]} (épisodes controle 5)."""
+    if not v5(ep):
+        return {}
+    joint, vu, out, k = {}, {}, {}, 0  # joint[ref] = n° d'image où il a été joint (0 = ouverture)
+    for i, p in enumerate(ep["plans"]):
+        k += 1
+        for x in p["persos"]:
+            ref = ref_tenue(b, x["id"], x.get("tenue"))
+            absent = x["id"] in vu and i - vu[x["id"]] > RAPPEL_ABSENCE
+            if absent or k - joint.get(ref, 0) >= RAPPEL_IMAGES:
+                out.setdefault(p["n"], [])
+                if ref not in out[p["n"]]:
+                    out[p["n"]].append(ref)
+                joint[ref] = k
+            vu[x["id"]] = i
+        if p.get("fin"):
+            k += 1
+    return out
+
+
+def tenues_avec_ref(b, ep):
+    """[(id, tenue)] des tenues de l'épisode qui ont leur propre portrait (personnages.json refs_tenues), dans l'ordre
+    du casting. Jamais automatique : seules les tenues récurrentes et visuellement différentes y sont déclarées."""
+    vues = {(x["id"], x.get("tenue") or "base") for p in ep["plans"] for x in p["persos"]}
+    return [(pid, t) for pid in b.ordre for t in (b.persos[pid].get("refs_tenues") or {})
+            if (pid, t) in vues and t != "base"]
+
+
+def prompt_portrait_tenue(b, pid, tenue):
+    """Portrait d'un personnage dans une autre tenue, fait À PARTIR de son portrait de base (joint) pour garder l'identité."""
+    x = b.persos[pid]
+    sig = f", mêmes accessoires ({_liste(x['signature'])})" if x.get("signature") else ", mêmes accessoires"
+    return (f"Fiche de référence de {x['nom']}, tenue « {tenue} ». Pars du portrait de référence joint "
+            f"« {_nom_ref(x.get('ref', f'refs/{pid}.png'))} » : même personnage, même visage, mêmes proportions, "
+            f"mêmes couleurs{sig}. Change seulement ce que décrit cette tenue : {b.tenue(pid, tenue)}. "
+            f"Même pose en pied de trois quarts face, même fond uni dégradé chaud, même lumière studio douce. "
+            f"{b.univers.get('portrait', '')} STYLE : {b.style} Vertical 9:16, aucun texte"
+            + (" en dehors des écussons et sponsors des vrais maillots." if b.projet.get("maillots_reels")
+               else " ni vrai logo en dehors de ce que décrit la fiche."))
+
+
+def ouverture_v5(b, ep):
+    """Ouverture ChatGPT des épisodes controle 5 : références par tenue, et la méthode (ce qui persiste, ce qui change)."""
+    tenues = {}
+    for pl in ep["plans"]:
+        for p in pl["persos"]:
+            t = p.get("tenue") or "base"
+            tenues.setdefault(p["id"], [])
+            if t not in tenues[p["id"]]:
+                tenues[p["id"]].append(t)
+    ordre = sorted(tenues, key=b.ordre.index)
+    fiches = []
+    refs = []
+    for pid in ordre:
+        x = b.persos[pid]
+        ident = (x.get("identite") or x["adn"]).strip()
+        if ident.lower().startswith(x["nom"].lower()):
+            ident = ident[len(x["nom"]):].lstrip(" ,:")
+        tl = " / ".join(f"{b.tenue(pid, t)} (« {_nom_ref(ref_tenue(b, pid, t))} »)" for t in tenues[pid])
+        sig = f" Toujours visible : {_liste(x['signature'])}." if x.get("signature") else ""
+        fiches.append(f"- {x['nom']} : {ident}. Tenue{'s' if len(tenues[pid]) > 1 else ''} : {tl}.{sig}")
+        for t in tenues[pid]:
+            r = ref_tenue(b, pid, t)
+            if r not in refs:
+                refs.append(r)
+    ab = absents(b, ep)
+    return ("Tu vas générer les images d'une vidéo, comme les plans d'un film. Toutes les images : format vertical 9:16, "
+            "même style. Aucun sous-titre ni bulle ; le seul texte autorisé est celui que je décris dans le décor, "
+            "écrit sans faute. " + b.univers["regle"] + " Un personnage dit « sur l'écran » est une image vidéo "
+            "affichée sur l'écran, jamais en vrai dans la pièce.\n\n"
+            "MÉTHODE POUR CHAQUE IMAGE :\n"
+            "- Identité : les visages, couleurs, tenues et accessoires viennent des portraits joints, jamais réinventés.\n"
+            "- Ce qui persiste d'une image à l'autre reste identique : objets, accessoires, tenues, blessures ou saletés, "
+            "état du décor, sauf si je décris un changement.\n"
+            "- La composition change à chaque plan : cadrage, angle et placement sont ceux que je donne, pas ceux de "
+            "l'image précédente. Seule une image « FIN » reprend exactement le plan de son image de début.\n\n"
+            f"STYLE : {b.style}\n\n"
+            + (f"MAILLOTS : {b.projet['maillots_reels']}\n\n" if b.projet.get("maillots_reels") else "")
+            + "PERSONNAGES DE CET ÉPISODE (référence jointe entre guillemets) :\n" + "\n".join(fiches) + "\n\n"
+            + (ab + " Oublie les images des épisodes précédents.\n\n" if ab else "")
+            + "Je vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image "
+            "demandée, sans commentaire. Réponds juste OK à ce message."), refs
+
+
+def _continuite(b, plan, ep, fin):
+    """Ce qui persiste (narratif) et ce qui change (composition)."""
+    if fin:
+        return (f"même plan que l'image {plan['n']}, quelques secondes plus tard : même cadrage, même angle, même décor, "
+                f"mêmes personnages aux mêmes places ; seul change ce qui est décrit ci-dessus.")
+    morceaux = ["mêmes visages, couleurs, tenues et accessoires que les références"]
+    prec = next((q for q in ep["plans"] if q["n"] == plan["n"] - 1), None)
+    if prec and prec["lieu"] == plan["lieu"]:
+        morceaux.append("même décor que l'image précédente, avec les objets et l'état qu'il avait (vu sous un autre "
+                        "point de vue)")
+    if plan.get("continuite"):
+        morceaux.append(f"garde aussi : {_sans_prenoms(b, plan['continuite']).rstrip('.')}")
+    texte = " ; ".join(morceaux) + "."
+    if prec:
+        texte += (" Composition nouvelle : ne reprends ni le cadrage, ni l'angle, ni le placement des personnages "
+                  "de l'image précédente.")
+    return texte
 
 
 def _debut(t):
@@ -342,6 +563,8 @@ def prompt_grok(b, plan):
 
 
 def ouverture_chatgpt(b, ep):
+    if v5(ep):
+        return ouverture_v5(b, ep)
     # tenues utilisées par personnage dans l'épisode
     tenues = {}
     for pl in ep["plans"]:

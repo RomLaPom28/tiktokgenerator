@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import doctor  # noqa: E402
+import images  # noqa: E402
 import storyboard  # noqa: E402
 from commun import ANALYSES, args_projet, bornes, compat_plan, dialogues, duree_plan, lire_json  # noqa: E402
 
@@ -134,6 +135,8 @@ def verifier(projet, nom):
         ok("plans_conseilles", P("plans_conseilles", "min") <= len(plans) <= P("plans_conseilles", "max"), len(plans))
     for rid, e in storyboard.references(b, ep).items():
         ok(rid, not e, "; ".join(e) or "oui")
+    fi = images.erreurs_fiches(b)
+    ok("fiches_images", not fi, "; ".join(fi) or "oui")
 
     tous = {pe["id"] for p in plans for pe in p["persos"] + (p.get("fin") or {}).get("persos", [])}
     ok("nb_persos_max", len(tous) <= P("nb_persos_max", "max"), len(tous))
@@ -252,6 +255,17 @@ def verifier(projet, nom):
             if not {x["id"] for x in f_.get("persos", [])} <= set(ids):
                 g.append(f"{n}: un personnage de l'image de fin n'est pas dans l'image de début")
     ok("lisible_grok", not g, "; ".join(g) or "oui")
+    # chaîne d'images (outils/images.py) : alertes seulement, l'image réelle reste juge
+    vis = [f"plan {n} : {pid} parle, {raison}" for n, pid, raison in images.locuteurs_invisibles(ep)]
+    ok("locuteur_visage", not vis, "; ".join(vis) or "oui")
+    deja = set(doctor.compositions_repetees(ep))  # même plan que le précédent : déjà signalé par composition_variee
+    echo = [f"plan {n} ≈ plan {m}" for n, m in images.compositions_fenetre(ep) if not (m == n - 1 and n in deja)]
+    ok("composition_fenetre", not echo, ", ".join(echo) or "oui")
+    if (ep.get("controle") or 0) >= 5:  # bible/production.md : 2e image seulement pour un changement visuel déclaré
+        vides = images.fins_sans_changement(ep)
+        ok("fin_justifiee", not vides, f"plans {vides}" if vides else "oui")
+        rec = images.tenues_recurrentes_sans_ref(b, ep, P("tenue_recurrente", "min"))
+        ok("tenue_recurrente", not rec, "; ".join(f"{pid} « {t} » : {k} plans" for pid, t, k in rec) or "oui")
     sans_c = [p["n"] for p in bruts if not p.get("comprendre")]
     ok("comprendre", not sans_c, sans_c or "oui")
 
@@ -522,9 +536,9 @@ def compat_pack(b, ep):
         erreurs.append(f"ouverture : {type(e).__name__} {e}")
     for p in ep["plans"]:
         try:
-            if not prompt_image(b, p).strip():
+            if not prompt_image(b, p, ep=ep).strip():
                 vides.append(f"image {p['n']}")
-            if p.get("fin") and not prompt_image(b, p, fin=True).strip():
+            if p.get("fin") and not prompt_image(b, p, fin=True, ep=ep).strip():
                 vides.append(f"image fin {p['n']}")
             if not prompt_grok(b, p).strip():
                 vides.append(f"vidéo {p['n']}")

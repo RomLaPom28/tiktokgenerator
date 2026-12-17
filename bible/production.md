@@ -1,7 +1,7 @@
 # Méthode de production (validée par l'utilisateur le 17/12/2026, après la première production)
 
 Source unique de ces règles. Lue par `/creer` (étape C), `/episode`, `/copier`, `/adapter-video` (avant d'écrire les plans) et par `/doctor` (avant de juger). Valable pour tous les univers (`bible/univers.json` : humains, animaux, créatures, objets ; 3D, squishy, 2D, réaliste). Le ton reste celui de `bible/adn_creatif.md`.
-Contrôles : `outils/verifier.py` (épisodes `"controle": 3` ; `"controle": 4` depuis le 17/12/2026 pour `focus`, `apport`, `atelier_hooks`, voix stable et prononciation, les épisodes plus anciens restant contrôlés comme avant), Script Doctor (`.claude/skills/doctor/SKILL.md`), rapport de `/monter`.
+Contrôles : `outils/verifier.py` (épisodes `"controle": 3` ; `"controle": 4` depuis le 17/12/2026 pour `focus`, `apport`, `atelier_hooks`, voix stable et prononciation ; `"controle": 5` pour le prompt image structuré de la règle 9 ; les épisodes plus anciens restant contrôlés et assemblés comme avant), Script Doctor (`.claude/skills/doctor/SKILL.md`), rapport de `/monter`.
 
 ## 1. Durée : 1 min 05 à 1 min 10
 - Vidéo finale de **65 à 70 s**. **Jamais plus de 70 s sans l'autorisation de l'utilisateur** (alors `"duree_autorisee": <s>` dans `episode.json`, avec sa date dans `choix_creatifs`).
@@ -56,6 +56,8 @@ Où l'écrire : `/creer`, dans la variante d'`histoire.json` (`hooks`), montrée
 - Ne jamais régénérer une image déjà validée sans raison précise (visage changé, erreur visible). Réutiliser les portraits `refs/` et les fiches existantes (`adn`, `tenues`, `voix`, `etiquette`) : un épisode de série ne refait aucun portrait.
 - Un clip raté se régénère seul, à partir de la même image.
 - Pas d'analyse ni de rapport interminable, pas d'outil nouveau quand un outil existant suffit.
+- **Portrait de tenue** (`personnages.json` `refs_tenues`) : seulement pour une tenue récurrente (3 plans ou plus) ET visuellement différente de la base. Il se génère une fois, à partir du portrait de base joint. Jamais un portrait par tenue par principe.
+- **Rappel de référence** (épisodes `"controle": 5`) : rejoindre un portrait déjà fait quand le personnage revient après une longue absence ou que sa référence est loin dans la conversation. Aucune génération en plus.
 
 ## 7. Validation éditoriale : six questions, plan par plan, avant toute génération
 1. Le spectateur comprend-il ce qui se passe ?
@@ -73,3 +75,13 @@ Un plan qui montre seulement un personnage qui parle, sans intérêt visuel : ch
 - **Observé par la communauté** (blogs tiers, non vérifiés) : pour les dialogues, ce qui aide est la réplique entre guillemets avec qui la dit et comment, une action muette pour celui qui écoute, un bloc audio en fin de prompt, des répliques courtes, une bouche visible (pas de plan trop large).
 - **Hypothèses** (à confirmer par nos clips) : un outil de réécriture peut traduire ou paraphraser une réplique, changer la façon de désigner un personnage, ajouter des gestes ou des sons, diluer les consignes de silence.
 Donc c'est un outil de reformulation, pas une garantie de meilleur son ; un prompt plus long n'est pas un meilleur prompt, et il ne corrige ni les erreurs de locuteur ni la prononciation. Par défaut, le prompt de `pack.py` s'utilise tel quel. Si on l'améliore, relire avant de générer : (1) répliques mot pour mot, en français, entre guillemets ; (2) chaque réplique au même personnage, désigné pareil ; (3) aucune réplique, voix, narrateur ni foule parlante ajoutés ; (4) gestes ni multipliés ni compliqués ; (5) aucune consigne qui contredit les règles audio. Un seul point faux : reprendre le prompt d'origine. Noter dans `/suivi` (notes) si un clip a été fait avec ou sans, pour comparer.
+
+
+## 9. Images ChatGPT : identité, continuité, composition (épisodes `"controle": 5`)
+Objectif : des images de cinéma, des personnages reconnaissables d'une image à l'autre, une vraie variété de plans, sans générer davantage. `pack.py` assemble chaque prompt image en blocs courts, dans cet ordre : ce qu'on voit (`focus`, `detail_image`), personnages (identité courte, tenue, référence jointe, place, jeu, accessoires toujours visibles), composition (cadrage, angle, orientation de chacun, visages de ceux qui parlent), profondeur (selon le cadrage), décor (selon le cadrage), lumière (prime sur celle du style), style une seule fois, rendu, continuité, texte du décor.
+- **Identité** : `identite` (fiche personnage, 200 caractères environ : nature, silhouette, 3 traits qui le distinguent) remplace l'`adn` complet dans chaque image, puisque le portrait est joint ; `signature` = accessoires qui doivent toujours se voir (chevalière, cicatrice, pendentif). Sans ces champs : l'`adn` complet, comme avant.
+- **Continuité narrative, gardée** : ce qui doit persister d'un plan au suivant (objets, accessoires, tenues, positions, saletés, état du décor) persiste. Même lieu que le plan précédent : « même décor, avec les objets et l'état qu'il avait ». Champ `continuite` du plan pour le dire précisément (« le contrat déchiré reste par terre »). Changement de tenue : annoncé dans le prompt, pour que ChatGPT ne garde pas celle des images précédentes.
+- **Continuité de composition, évitée** : chaque image demande une composition nouvelle (cadrage, angle, placement), sauf l'image `fin`, qui est le même plan quelques secondes plus tard. Le contrôle `composition_fenetre` compare chaque plan aux 3 précédents ; un écho voulu va dans `choix_creatifs`.
+- **Décor selon le cadrage** (`bible/realisation.json` `decor_cadrage`) : plan large = description complète du lieu et figurants ; plan serré = `decor_court` du lieu (ce qui se voit derrière, flou), sinon la description complète. Un gros plan qui reçoit tout le décor devient un plan large.
+- **Locuteurs exploitables par Grok** (`locuteur_visage`) : qui parle a le visage et la bouche visibles dans l'image de début. Le profil est permis si la bouche se voit ; de dos, masqué, au premier plan flou, au fond ou dans un INSERT : non (voix off voulue = `hors_champ`).
+- Les contrôles d'images sont des alertes : seule l'image réelle dit si un visage a dérivé ou si une composition se répète. Les tests du code ne prouvent pas que les images sont meilleures ; la comparaison se fait sur de vraies images.
