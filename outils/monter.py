@@ -23,6 +23,11 @@ from commun import FONT_BOLD, MUSIQUE, a_un_son, compat_plan, duree, lire_json, 
 from storyboard import EXT_CLIP as EXT, associer_clips, numero_fichier as num  # noqa: E402
 
 DUREE_MIN = 61.0  # au-dessus d'1 minute pour la rémunération TikTok
+# Règles de coupe de rythme(), partagées avec la timeline prévisionnelle (secondes)
+MARGE_AVANT = 0.30   # gardé avant le premier mot (sauf plan 1 : il démarre sur la première image)
+MARGE_APRES = 0.60   # gardé après le dernier mot
+PLAN_MUET = 3.8      # plan sans parole détectée : court
+PLAN_MIN = 2.5       # durée minimale d'un plan monté
 
 
 # ---------- 1b. rythme : couper les silences de début et de fin de chaque clip Grok ----------
@@ -42,14 +47,14 @@ def rythme(clips, plans, dos):
             mots = whisper(wav, langue="fr", prompt=plan["replique"])["mots"]
             wav.unlink()
         if mots:
-            a = max(0.0, mots[0]["debut"] - 0.30)
-            b = min(d, mots[-1]["fin"] + 0.60)
+            a = max(0.0, mots[0]["debut"] - MARGE_AVANT)
+            b = min(d, mots[-1]["fin"] + MARGE_APRES)
             if i == 0:
                 a = 0.0  # l'accroche démarre sur la première image
         else:
-            a, b = 0.0, min(d, 3.8)  # plan muet : court
-        if b - a < 2.5:
-            b = min(d, a + 2.5)
+            a, b = 0.0, min(d, PLAN_MUET)  # plan muet : court
+        if b - a < PLAN_MIN:
+            b = min(d, a + PLAN_MIN)
         fen.append((a, b, d))
     total = sum(b - a for a, b, _ in fen)
     if total < DUREE_MIN:
