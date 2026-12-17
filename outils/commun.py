@@ -173,3 +173,130 @@ def compat_plan(p):
     q["replique"] = texte_plan(p)
     q["parle"] = (parleurs(p) or [None])[0]
     return q
+
+
+# ====================================================================== prononciation (dialogues dits par Grok)
+# Ce qui se déforme le plus souvent à l'oral généré : chiffres, sigles, anglicismes, noms propres rares.
+# Une alerte = une formulation à risque, avec une proposition plus facile à dire ; jamais une garantie.
+_UNITES = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix", "onze", "douze",
+           "treize", "quatorze", "quinze", "seize"]
+_DIZAINES = {2: "vingt", 3: "trente", 4: "quarante", 5: "cinquante", 6: "soixante"}
+
+
+def _moins_de_cent(n):
+    if n < 17:
+        return _UNITES[n]
+    if n < 20:
+        return "dix-" + _UNITES[n - 10]
+    d, u = divmod(n, 10)
+    if d == 7:
+        return "soixante" + (" et " if u == 1 else "-") + _moins_de_cent(10 + u)
+    if d == 8:
+        return "quatre-vingts" if u == 0 else "quatre-vingt-" + _UNITES[u]
+    if d == 9:
+        return "quatre-vingt-" + _moins_de_cent(10 + u)
+    return _DIZAINES[d] + ("" if u == 0 else " et un" if u == 1 else "-" + _UNITES[u])
+
+
+def _moins_de_mille(n):
+    c, r = divmod(n, 100)
+    tete = "" if c == 0 else "cent" if c == 1 else _UNITES[c] + " cent" + ("s" if r == 0 else "")
+    queue = _moins_de_cent(r) if r or not c else ""
+    return " ".join(x for x in (tete, queue) if x)
+
+
+def nombre_en_lettres(n):
+    """Entier → toutes lettres, orthographe traditionnelle (3 000 000 → « trois millions »)."""
+    n = int(n)
+    if n < 1000:
+        return _moins_de_mille(n)
+    morceaux = []
+    for valeur, sing, plur in ((10 ** 9, "milliard", "milliards"), (10 ** 6, "million", "millions")):
+        q, n = divmod(n, valeur)
+        if q:
+            morceaux.append(f"{nombre_en_lettres(q)} {sing if q == 1 else plur}")
+    q, n = divmod(n, 1000)
+    if q:
+        avant = _moins_de_mille(q)
+        avant = avant[:-1] if avant.endswith(("vingts", "cents")) else avant  # « quatre-vingt mille »
+        morceaux.append("mille" if q == 1 else f"{avant} mille")
+    if n:
+        morceaux.append(_moins_de_mille(n))
+    return " ".join(morceaux)
+
+
+ANGLICISMES = ("live", "story", "stories", "like", "likes", "follow", "followers", "business", "cash", "deal", "fake",
+               "challenge", "game", "team", "crush", "flex", "hater", "haters", "boss", "shopping", "look", "fun",
+               "random", "cool", "big", "money", "check", "spoiler", "level", "best", "sorry", "please", "chill")
+# Mots en capitales qui ne sont pas des sigles (cris, interjections) : pas d'alerte.
+_PAS_SIGLES = {"NON", "OUI", "QUOI", "MOI", "TOI", "STOP", "NAN", "AH", "OH", "EH", "HEIN", "PAPA", "MAMAN", "QUI",
+               "LUI", "ELLE", "VOUS", "NOUS", "JAMAIS", "TOUT", "RIEN", "OK", "DEHORS", "ARRETE", "ARRÊTE", "AU", "SECOURS"}
+_PAS_NOMS = {"Dieu", "Monsieur", "Madame", "Mademoiselle", "Maître", "Docteur", "Papa", "Maman", "Noël"}
+
+
+def risques_prononciation(texte, noms_connus=(), aides=None):
+    """[(mot, nature, proposition)] des formulations qui risquent d'être mal dites par Grok.
+    noms_connus : prénoms du casting (déjà choisis faciles à dire) ; aides : {mot: comment le dire} déjà fourni."""
+    import re
+    aides = {k.lower() for k in (aides or {})}
+    connus = {n.lower() for n in noms_connus}
+    out = []
+    for m in re.finditer(r"\d[\d  .]*\d|\d", texte):
+        brut = m.group(0)
+        if brut.lower() in aides:
+            continue
+        chiffres = re.sub(r"[  .]", "", brut)
+        apres = texte[m.end():m.end() + 2]
+        if apres.startswith(",") and apres[1:2].isdigit():
+            out.append((brut, "chiffre décimal", "arrondir et l'écrire en lettres (« deux millions et demi »)"))
+        elif chiffres.isdigit() and len(chiffres) <= 12:
+            out.append((brut, "chiffre", f"l'écrire en lettres : « {nombre_en_lettres(chiffres)} »"))
+    for m in re.finditer(r"\b[A-ZÀ-Ý]{2,6}\b", texte):
+        mot = m.group(0)
+        if mot not in _PAS_SIGLES and mot.lower() not in aides and mot.lower() not in connus:
+            out.append((mot, "sigle", "le remplacer par un mot, ou l'écrire comme il se dit (« P-D-G » → « pédégé »)"))
+    for mot in re.findall(r"[A-Za-zÀ-ÿ'’-]+", texte):
+        if mot.lower() in ANGLICISMES and mot.lower() not in aides:
+            out.append((mot, "anglicisme", "le remplacer par un mot français courant (Grok peut le prononcer à l'anglaise ou à la française)"))
+    # nom propre : majuscule hors début de phrase, pas un prénom du casting
+    for m in re.finditer(r"(?<![.!?…]\s)(?<!^)\b([A-ZÀ-Ý][a-zà-ÿ]{2,})\b", texte):
+        mot = m.group(1)
+        debut = texte[:m.start()].rstrip()
+        if not debut or debut[-1] in ".!?…«\"" or mot.lower() in connus or mot in _PAS_NOMS or mot.lower() in aides:
+            continue
+        out.append((mot, "nom propre", "vérifier qu'il se dit sans hésitation ; sinon le simplifier ou ajouter une aide (champ prononcer)"))
+    return out
+
+
+# ====================================================================== atelier de hooks (avant le storyboard)
+# Trois entrées narratives différentes : mécanisme (vocabulaire hook_types de bible/grille.json), première image,
+# question posée au spectateur, payoff qui tient la promesse. À ne pas confondre avec hooks_alternatifs (republication).
+def controle_hooks(atelier, types_hook=None):
+    """[problèmes] de l'atelier {"options": [{id, mecanisme, premiere_image, question, payoff}], "choisi", "pourquoi"}."""
+    from difflib import SequenceMatcher
+    if not isinstance(atelier, dict):
+        return ["atelier de hooks absent"]
+    opts = [o for o in atelier.get("options") or [] if isinstance(o, dict)]
+    pb = []
+    if len(opts) != 3:
+        pb.append(f"3 hooks attendus ({len(opts)})")
+    for o in opts:
+        manque = [k for k in ("id", "mecanisme", "premiere_image", "question", "payoff") if not str(o.get(k, "")).strip()]
+        if manque:
+            pb.append(f"hook {o.get('id', '?')} : manque {', '.join(manque)}")
+        if types_hook and o.get("mecanisme") and o["mecanisme"] not in types_hook:
+            pb.append(f"hook {o.get('id', '?')} : mécanisme « {o['mecanisme']} » inconnu ({', '.join(types_hook)})")
+    meca = [o.get("mecanisme") for o in opts if o.get("mecanisme")]
+    if len(set(meca)) < len(meca):
+        pb.append("deux hooks ont le même mécanisme : ce sont des reformulations, pas trois entrées différentes")
+    for i, a in enumerate(opts):
+        for z in opts[i + 1:]:
+            for k, seuil in (("premiere_image", 0.6), ("question", 0.7)):
+                r = SequenceMatcher(None, str(a.get(k, "")).lower(), str(z.get(k, "")).lower()).ratio()
+                if a.get(k) and z.get(k) and r >= seuil:
+                    pb.append(f"hooks {a.get('id')} et {z.get('id')} : {k} trop proches ({round(100 * r)} %)")
+    if atelier.get("choisi") not in {o.get("id") for o in opts}:
+        pb.append(f"hook choisi inconnu ({atelier.get('choisi')})")
+    elif not str(atelier.get("pourquoi", "")).strip():
+        pb.append("pourquoi ce hook : à dire en une phrase")
+    return pb

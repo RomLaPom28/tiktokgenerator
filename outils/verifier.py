@@ -152,6 +152,7 @@ def verifier(projet, nom):
     ok("durees_grok", all(d in P("durees_grok", "valeurs") for d in durees), durees)
     # Épisodes écrits selon bible/production.md ("controle": 3) : une image par plan, la fin seulement si elle sert.
     production = (ep.get("controle") or 0) >= 3
+    v4 = (ep.get("controle") or 0) >= 4  # focus/apport, voix, prononciation, atelier de hooks (bible/production.md)
     if not production:
         sans_fin = [p["n"] for p in plans if duree_plan(p) == 10 and not p.get("fin")]
         ok("image_fin_10s", not sans_fin, sans_fin or "oui")
@@ -198,6 +199,24 @@ def verifier(projet, nom):
     ok("action_visible", not ill, f"plans {ill} : seulement de la parole" if ill else "oui")
     rep = doctor.compositions_repetees(ep)
     ok("composition_variee", not rep, f"plans {rep}" if rep else "oui")
+    if v4:
+        apports = set(r.get("apports", {}))
+        manque = [f"plan {p['n']} : " + ", ".join(k for k in ("focus", "apport") if not str(p.get(k) or "").strip())
+                  for p in bruts if not (str(p.get("focus") or "").strip() and str(p.get("apport") or "").strip())]
+        manque += [f"plan {p['n']} : apport « {p['apport']} » inconnu ({', '.join(sorted(apports))})"
+                   for p in bruts if p.get("apport") and p["apport"] not in apports]
+        ok("focus_apport", not manque, "; ".join(manque) or "oui")
+        tp = doctor.tetes_parlantes(ep)
+        suite = [f"{a}-{z}" for a, z in zip(tp, tp[1:]) if z == a + 1]
+        ok("tete_parlante", not suite and len(tp) <= P("tete_parlante", "max"),
+           f"plans {tp}" + (f" (de suite : {', '.join(suite)})" if suite else "") if tp else "aucune")
+        proches = doctor.compositions_proches(ep)
+        ok("composition_proche", not proches, ", ".join(proches) or "oui")
+        angles = [p.get("angle", "face") for p in bruts]
+        serie = max((sum(1 for _ in g_) for _, g_ in groupby(angles)), default=0)
+        ok("angles_repetes", serie <= P("angles_repetes", "max"), f"{serie} plans de suite au même angle")
+        reac = [p["n"] for p in bruts if p.get("apport") == "reaction" or (p.get("muet") and not dialogues(p))]
+        ok("plans_reaction", len(reac) >= P("plans_reaction", "min"), f"plans {reac}" if reac else "aucun")
     ok("temps_forts", not lents, ", ".join(lents) or "oui")
     ok("debit_synchro", not lent, "; ".join(lent) or "oui")
 
@@ -221,8 +240,6 @@ def verifier(projet, nom):
         ds = dialogues(p)
         if len(ds) > (4 if d >= 10 else 3):
             g.append(f"{n}: {len(ds)} répliques (3 max en 6 s, 4 en 10 s)")
-        if len({x['parle'] for x in ds}) > 2:
-            g.append(f"{n}: plus de 2 personnages parlent")
         g += [f"{n}: {x['parle']} parle mais n'est pas dans l'image de DÉBUT" for x in ds
               if x["parle"] not in ids and not x.get("hors_champ")]
         hc = [x for x in ds if x.get("hors_champ")]
@@ -237,6 +254,28 @@ def verifier(projet, nom):
     ok("lisible_grok", not g, "; ".join(g) or "oui")
     sans_c = [p["n"] for p in bruts if not p.get("comprendre")]
     ok("comprendre", not sans_c, sans_c or "oui")
+
+    # ---------- audio Grok : locuteurs, voix, prononciation (bible/production.md règle 5) ----------
+    trop = []
+    for p in bruts:
+        nb = len({x["parle"] for x in dialogues(p)})
+        if nb > P("locuteurs_clip", "max_conseille"):
+            trop.append(f"plan {p['n']} : {nb} locuteurs" + (" (à proscrire)" if nb > 3 else " (à éviter : autre clip ou autre organisation)"))
+    ok("locuteurs_clip", not trop, "; ".join(trop) or "oui")
+    if v4:
+        from bible import parole_dans_action
+        from commun import risques_prononciation
+        parlent = sorted({d["parle"] for p in bruts for d in dialogues(p)} & set(b.persos))
+        instables = [f"{pid} : « {b.persos[pid].get('voix', '')} »" for pid in parlent
+                     if re.search(r"\b(quand|lorsqu\w*|plus tard|puis|des qu\w*|selon|parfois|devient)\b", norm(b.persos[pid].get("voix", "")))]
+        ok("voix_stable", not instables, "; ".join(instables) or "oui")
+        noms = [x["nom"] for x in b.persos.values()]
+        risques = [f"plan {p['n']} « {m} » ({nature_}) → {prop}" for p in bruts for d in dialogues(p)
+                   for m, nature_, prop in risques_prononciation(d["texte"], noms, d.get("prononcer"))]
+        ok("prononcable", not risques, "; ".join(risques) or "oui")
+        dits = [f"plan {p['n']} [{e['t']}] « {e['action']} »" for p in bruts for e in (p.get("timeline") or [])
+                if parole_dans_action(e.get("action", ""))]
+        ok("parole_dans_actions", not dits, "; ".join(dits) or "oui")
 
     # ---------- moteur et fonctions des répliques ----------
     mo = ep.get("moteur") or {}
@@ -265,10 +304,20 @@ def verifier(projet, nom):
            d1[0]["t"] if d1 else "—")
         h1 = d1[0]["texte"] if d1 else ""
         ok("hook_court", bool(h1) and len(h1.split()) <= P("hook_court", "max_mots"), h1 or "—")
-    ok("plan1_serre", p1["cadrage"] in PROCHES | {"ECRAN", "INSERT"}, p1["cadrage"])
+    if v4 and bruts[0].get("focus") and p1["cadrage"] not in PROCHES | {"ECRAN", "INSERT"}:
+        ok("plan1_serre", True, f"{p1['cadrage']} voulu, focus : {bruts[0]['focus']}")
+    else:
+        ok("plan1_serre", p1["cadrage"] in PROCHES | {"ECRAN", "INSERT"}, p1["cadrage"])
     ta = ep.get("texte_accroche", "")
     ok("texte_accroche", bool(ta) and len(ta.split()) <= P("texte_accroche", "max_mots"), ta or "—")
     ok("hooks_alternatifs", len(ep.get("hooks_alternatifs", [])) >= P("hooks_alternatifs", "min"), len(ep.get("hooks_alternatifs", [])))
+    if v4:
+        from commun import controle_hooks
+        atelier = ep.get("atelier_hooks") or (doctor.histoire_validee(b) or {}).get("hooks")
+        pb = controle_hooks(atelier, types_hook()) if atelier else ["absent (episode.json atelier_hooks, ou hooks de la variante validée)"]
+        if atelier and atelier.get("payoff_plan") is not None and not any(p["n"] == atelier["payoff_plan"] for p in bruts):
+            pb.append(f"payoff_plan {atelier['payoff_plan']} : plan inexistant")
+        ok("atelier_hooks", not pb, "; ".join(pb) or f"hook {atelier.get('choisi')} retenu")
     ok("types_declares", ep.get("accroche_type") in r["accroches"] and ep.get("cliff_type") in r["cliffhangers"],
        f"accroche={ep.get('accroche_type')}, fin={ep.get('cliff_type')}")
 
@@ -344,7 +393,8 @@ def verifier(projet, nom):
 
     # ---------- variété de réalisation ----------
     cad = [p["cadrage"] for p in plans]
-    rep = [f"{i + 1}-{i + 2}" for i in range(len(cad) - 1) if cad[i] == cad[i + 1]]
+    rep = [f"{i + 1}-{i + 2}" for i in range(len(cad) - 1) if cad[i] == cad[i + 1]
+           and not (v4 and bruts[i].get("apport") != bruts[i + 1].get("apport"))]  # même cadrage, autre fonction : permis
     ok("cadrage_repete", not rep, ", ".join(rep) or "oui")
     ok("cadrages_varies", len(set(cad)) >= P("cadrages_varies", "min"), len(set(cad)))
     ok("plans_serres", sum(c in PROCHES for c in cad) >= P("plans_serres", "min"), sum(c in PROCHES for c in cad))
@@ -448,6 +498,13 @@ def verifier(projet, nom):
         rap.res.append({"id": "compat_pack", "nature": "technique", "niveau": "INFO", "raison": None,
                         "regle": rap.reg["compat_pack"]["nom"], "mesure": "non testé tant que les erreurs ci-dessus restent"})
     return rap.res, {"b": b, "ep": ep}
+
+
+def types_hook():
+    """Mécanismes de hook connus : le vocabulaire hook_types de la grille d'analyse (bible/grille.json)."""
+    from commun import BIBLE
+    f = BIBLE / "grille.json"
+    return lire_json(f)["vocabulaires"]["hook_types"] if f.exists() else None
 
 
 def compat_pack(b, ep):
@@ -559,8 +616,8 @@ def decision(res, ctx, nom):
 
 def afficher(res, d, ctx, nom, detail=False):
     c = doctor.controles()
-    crit = c["grille_narrative"]["criteres"]
     b, ep = ctx["b"], ctx["ep"]
+    crit = doctor.criteres(ep)
     titre = f"{b.id if b else '?'} {nom}" + (f" · {ep.get('titre')}" if ep else "")
     print(f"══ Contrôle qualité · {titre}\n")
 

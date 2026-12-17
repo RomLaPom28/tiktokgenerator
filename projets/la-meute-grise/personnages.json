@@ -12,7 +12,8 @@
         "base": "costume trois pièces doré à revers noirs, chemise noire, cravate dorée, pochette brodée d'une crinière",
         "ruine": "le même costume doré déchiré et taché de boue, cravate desserrée, chemise noire sortie du pantalon, crinière terne et emmêlée pleine de brindilles"
       },
-      "voix": "voix d'homme de 45 ans, grave et rugissante, qui roule les R quand il s'énerve ; plus tard rauque et brisée",
+      "voix": "voix d'homme de 45 ans, grave et rugissante, roule légèrement les R",
+      "jeu_vocal": "colère : rugit et roule fort les R ; à la fin, ruiné : rauque et brisé (à écrire dans l'emotion des répliques, jamais dans voix)",
       "caractere": "patron des shampoings « Crinière », vaniteux, ne jure que par la lignée, méprise tout ce qui est gris ; parle par ordres courts",
       "objectif": "un héritier à crinière dorée pour reprendre son empire",
       "secret": "ses shampoings ne se vendent plus : sans un nez pour créer les parfums, sa marque coule",
@@ -36,7 +37,8 @@
         "fete": "robe longue en satin couleur miel doré, épaules couvertes d'une étole crème, collier de petites perles ambrées",
         "portage": "robe de maison lavande toute simple, gilet gris en laine, foulard jaune miel noué autour du cou, écharpe de portage beige nouée sur la poitrine"
       },
-      "voix": "voix de femme de 38 ans, douce et chaude, qui tremble quand on la blesse puis devient posée et tranchante",
+      "voix": "voix de femme de 38 ans, douce et chaude, posée",
+      "jeu_vocal": "blessée : la voix tremble ; relevée : posée et tranchante (à écrire dans l'emotion des répliques, jamais dans voix)",
       "caractere": "mère courage, discrète, s'est toujours crue « bonne à rien » à côté de Régis ; parle peu, phrases courtes",
       "objectif": "offrir un avenir à son fils Lucas",
       "secret": "le meilleur flair de la vallée : elle sent un miel tourné à travers le pot",

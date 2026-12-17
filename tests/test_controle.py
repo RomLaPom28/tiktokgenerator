@@ -259,8 +259,10 @@ class Narratif(BaseProjet):
         return bible.Bible(self.SOURCE)
 
     def test_indices_couvrent_les_11_criteres(self):
+        # épisode sans controle 4 : les 11 critères d'origine (les critères controle 4 ne lui sont pas demandés)
         ind = doctor.indices(self.b(), self.ep)
-        self.assertEqual(set(ind), set(doctor.controles()["grille_narrative"]["criteres"]))
+        self.assertEqual(set(ind), set(doctor.criteres(self.ep)))
+        self.assertEqual(len(ind), 11)
         for note, _ in ind.values():
             self.assertIn(note, doctor.NOTES + (None,))
 

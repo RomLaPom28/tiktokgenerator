@@ -57,7 +57,8 @@ def structure(ep):
             typer(f"{ou}[{j}].", x, {"id": str, "tenue": str, "place": str, "jeu": str})
 
     manque += [k for k in ("numero", "titre", "plans") if k not in ep]
-    typer("", ep, {"numero": int, "titre": str, "plans": list, "moteur": dict, "choix_creatifs": dict, "hashtags": list})
+    typer("", ep, {"numero": int, "titre": str, "plans": list, "moteur": dict, "choix_creatifs": dict, "hashtags": list,
+                   "atelier_hooks": dict})
     if "plans" in ep and not ep["plans"]:
         manque.append("plans (liste vide)")
     for i, p in objets("plans", ep.get("plans")):
@@ -65,7 +66,8 @@ def structure(ep):
         manque += [f"{ou}.{k}" for k in ("n", "lieu", "lumiere", "cadrage", "camera", "persos") if k not in p]
         typer(ou + ".", p, {"n": int, "role": str, "lieu": str, "lumiere": str, "cadrage": str, "angle": str, "camera": str,
                             "persos": list, "fin": dict, "dialogues": list, "timeline": list, "detail_image": str,
-                            "garder": list, "texte_decor": str, "mouvement": str, "replique": str, "parle": str})
+                            "garder": list, "texte_decor": str, "mouvement": str, "replique": str, "parle": str,
+                            "focus": str, "apport": str})
         if "persos" in p and p["persos"] is None:
             types.append(f"{ou}.persos doit être une liste")
         try:
@@ -75,13 +77,14 @@ def structure(ep):
         persos(f"{ou} persos", p.get("persos"))
         for j, d in objets(f"{ou} dialogues", p.get("dialogues")):
             manque += [f"{ou} dialogues[{j}].{k}" for k in ("t", "parle", "texte") if not d.get(k)]
-            typer(f"{ou} dialogues[{j}].", d, {"parle": str, "texte": str, "fonction": str})
+            typer(f"{ou} dialogues[{j}].", d, {"parle": str, "texte": str, "fonction": str, "prononcer": dict})
         for j, e in objets(f"{ou} timeline", p.get("timeline")):
             manque += [f"{ou} timeline[{j}].{k}" for k in ("t", "action") if not e.get(k)]
             typer(f"{ou} timeline[{j}].", e, {"action": str})
         fin = p.get("fin")
         if isinstance(fin, dict):
-            typer(f"{ou} fin.", fin, {"cadrage": str, "angle": str, "persos": list, "detail_image": str, "texte_decor": str})
+            typer(f"{ou} fin.", fin, {"cadrage": str, "angle": str, "persos": list, "detail_image": str, "texte_decor": str,
+                                      "focus": str})
             if "persos" in fin and fin["persos"] is None:
                 types.append(f"{ou} fin.persos doit être une liste (ou être absent : mêmes personnages qu'au début)")
             persos(f"{ou} fin.persos", fin.get("persos"))

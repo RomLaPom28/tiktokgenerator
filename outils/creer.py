@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mecaniques as M  # noqa: E402
-from commun import BIBLE, PROJETS, STUDIO, ecrire_json, lire_json  # noqa: E402
+from commun import BIBLE, PROJETS, STUDIO, controle_hooks, ecrire_json, lire_json  # noqa: E402
 
 DOSSIER = BIBLE / "dossier_editorial.md"
 EDITO = BIBLE / "editorial.json"
@@ -472,6 +472,12 @@ def histoire(b, projet):
     res = []
     ok = lambda cond, msg, niv="ÉCHEC": res.append(("OK" if cond else niv, msg))  # noqa: E731
     vs = h.get("variantes", [])
+    # Projets /creer v4 (projet.json "creer": 4) : atelier de 3 hooks obligatoire dans chaque variante (bible/production.md
+    # règle 4). Plus anciens : vérifié seulement s'il est présent, en recommandation.
+    pj = f.parent / "projet.json"
+    v4 = (lire_json(pj).get("creer") or 0) >= 4 if pj.exists() else False
+    g = BIBLE / "grille.json"
+    types_hook = lire_json(g)["vocabulaires"]["hook_types"] if g.exists() else None
     ok(1 <= len(vs) <= 2, f"1 ou 2 variantes ({len(vs)})")
     ok(h.get("moteur_narratif") in b.moteurs, f"Moteur narratif connu ({h.get('moteur_narratif')})")
     for v in vs:
@@ -479,6 +485,10 @@ def histoire(b, projet):
         ok(not manque, f"Variante {v.get('id')} complète" + (f" (manque {', '.join(manque)})" if manque else ""))
         ok(len(v.get("personnages", [])) <= 6, f"Variante {v.get('id')} : 6 personnages max ({len(v.get('personnages', []))})")
         ok(1 <= len(v.get("decors", [])) <= 6, f"Variante {v.get('id')} : 1 à 6 décors ({len(v.get('decors', []))})")
+        if v4 or v.get("hooks"):
+            pb = controle_hooks(v.get("hooks"), types_hook)
+            ok(not pb, f"Variante {v.get('id')} : 3 hooks de mécanismes différents, un choisi" + (f" ({'; '.join(pb)})" if pb else ""),
+               "ÉCHEC" if v4 else "À VOIR")
         u = v.get("univers") or {}
         if u:  # bible/univers.json : casting et rendu choisis pour CETTE histoire
             mauvais = [f"{k} « {u.get(k)} »" for k, t in (("casting", "castings"), ("rendu", "rendus")) if u.get(k) not in UNIVERS.get(t, {})]
@@ -508,6 +518,14 @@ def histoire(b, projet):
             L.append(f"**Univers** : {u.get('casting')} · rendu {u.get('rendu')}" + (f" ({u['pourquoi']})" if u.get("pourquoi") else ""))
         if v.get("difference"):
             L.append(f"**Ce qui change vraiment** : {v['difference']}")
+        hk = v.get("hooks") or {}
+        if hk.get("options"):
+            L.append("**Hooks (atelier, avant le storyboard)** :")
+            L += [f"- {o.get('id')} · {o.get('mecanisme')}{' ← retenu' if o.get('id') == hk.get('choisi') else ''} : "
+                  f"{o.get('premiere_image')}" + (f" « {o['replique']} »" if o.get("replique") else "")
+                  + f" → question : {o.get('question')} → payoff : {o.get('payoff')}" for o in hk["options"]]
+            if hk.get("pourquoi"):
+                L.append(f"  Pourquoi ce hook : {hk['pourquoi']}")
         L.append("")
     md = "\n".join(L)
     f.with_suffix(".md").write_text(md, encoding="utf-8")

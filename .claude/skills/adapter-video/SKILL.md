@@ -39,6 +39,7 @@ Originalité, en plus des règles de `/copier` :
 - **Chaque scène est réinventée** : autre lieu, autre action, autre objet porteur, autre geste que la source, pour la même fonction narrative. On ne redessine pas l'image source avec d'autres personnages.
 - **Chaque réplique part du personnage, pas de la phrase source** : même fonction (attaque, révélation…), même place, longueur proche, mais un contenu et une image propres à notre univers. Test : lue à côté de l'originale, elle ne doit pas sembler traduite.
 - Détails distinctifs de la source (objets, chiffres, lieux, blagues, signes, noms) : tous remplacés.
+- `"controle": 4` : `focus` et `apport` par plan, `atelier_hooks` (option A = hook de la source transposé ; Claude choisit seul, raison dans `pourquoi`), voix stables, répliques faciles à dire (`bible/production.md` règles 2 à 5).
 - Durée de `bible/production.md` : 1 min 05 à 1 min 10. Source jusqu'à ~85 s : une vidéo resserrée (répétitions dans `coupees`) ; au-delà : série comme `/copier` (partie 1 maintenant, `saison.json`, la suite avec `/episode`).
 
 ## 5 · Contrôle technique

@@ -29,6 +29,7 @@ def construire(b, nom):
             "dialogues": [{"t": d["t"], "qui": b.nom(d["parle"]), "texte": d["texte"]} for d in dialogues(p)],
             "replique": compat_plan(p)["replique"], "parle": compat_plan(p)["parle"],
             "texte_ecran": p.get("texte_ecran", ""),
+            "focus": p.get("focus", ""), "apport": p.get("apport", ""),
             "image": prompt_image(b, p, ep=ep),
             "image_fin": prompt_image(b, p, fin=True, ep=ep) if p.get("fin") else "",
             "grok": prompt_grok(b, p),
@@ -135,9 +136,10 @@ maj();
 
 
 CHECKLIST = [
-    "Durée finale entre 61 et 75 s (éligible Récompenses Créateurs), aucun silence de plus de 0,5 s",
+    "Durée finale de 65 à 70 s (1 min 05 à 1 min 10, bible/production.md ; plus long seulement avec duree_autorisee), aucun silence de plus de 0,5 s",
     "Texte d'accroche à l'écran dès la 1re image (0 à 2 s), gros, centré haut",
     "Sous-titres mot par mot en couleur par personnage (fait par /monter)",
+    "Chaque clip réécouté : bonne bouche, mots exacts, aucune réplique ajoutée, personnages silencieux muets",
     "Dernière image qui s'enchaîne avec la première (boucle = revisionnages)",
     "Couverture = image la plus choquante + titre de couverture (5 mots max)",
     "Musique tendue TikTok en fond à 10-15 % (son tendance de la semaine si possible)",
@@ -172,6 +174,9 @@ def page_locale(b, nom, pack):
         blocs.append(bloc(f"Vidéo {p['n']} · {p['duree']} s (joindre l'image {p['n']}{' début + fin' if p['image_fin'] else ''})",
                           p['grok'], 'Grok', 'k'))
         ecran = ("<p class=\"r\">Texte à l'écran au montage : <b>" + esc(p["texte_ecran"]) + "</b></p>") if p["texte_ecran"] else ""
+        if p.get("focus") or p.get("apport"):
+            ecran = (f"<p class=\"r\">Regarder : <b>{esc(p.get('focus'))}</b>"
+                     + (f" · apport : {esc(p.get('apport'))}" if p.get("apport") else "") + "</p>") + ecran
         return (f'<section><h3><b>{p["n"]:02d}</b>{esc(p["titre"])}<span class="d{" x" if p["duree"] >= 10 else ""}">{p["duree"]} s</span>'
                 f'{"<span class=d>" + esc(p["role"]) + "</span>" if p["role"] in ("accroche", "retournement", "cliff") else ""}</h3>'
                 f'<ul class="dl">{dl}</ul>{ecran}<div class="g{" g3" if len(blocs) == 3 else ""}">{"".join(blocs)}</div></section>')
@@ -208,6 +213,7 @@ def page_locale(b, nom, pack):
 <section><p class="r">Joins d'abord les portraits : {esc(', '.join(pack['refs']))}. Puis colle ce message.</p>{bloc("Message d'ouverture", pack['ouverture'], 'ChatGPT', 'o')}</section>
 <h2>Étape 2 · Les {len(pack['plans'])} plans <small>(Image → ChatGPT, puis dans Grok : image + prompt vidéo, en réglant la durée indiquée)</small></h2>
 <p class="r">Une image validée ne se régénère pas sans raison précise ; un clip raté se refait à partir de la même image. Voix et dialogues : générés par Grok dans le clip, aucun audio externe.</p>
+<section><p class="r"><b>Improve Prompt de Grok</b> (bible/production.md règle 8) : c'est une reformulation, pas une garantie de meilleur son. Si tu l'utilises, relis le prompt amélioré avant de générer : (1) chaque réplique est restée mot pour mot, en français, entre guillemets ; (2) chaque réplique est restée au même personnage, désigné de la même façon ; (3) aucune réplique ni voix (narrateur, foule) n'a été ajoutée ; (4) les gestes n'ont pas été multipliés ni compliqués ; (5) aucune consigne ne contredit les règles audio (personnages silencieux, une voix à la fois). Un point faux : reprendre le prompt d'origine. Après génération, vérifier la bonne bouche et les mots exacts avant de garder le clip.</p></section>
 {cartes}
 {hooks}
 <h2>Étape 3 · Publication</h2>

@@ -42,6 +42,18 @@ def controles():
     return lire_json(BIBLE / "controles.json")
 
 
+def v4(ep):
+    return (ep.get("controle") or 0) >= 4
+
+
+def criteres(ep):
+    """{critère: question} de la grille narrative à noter pour CET épisode : les critères ajoutés avec controle 4
+    (promesse_payoff, intensite) ne sont exigés que des épisodes controle 4 (les revues plus anciennes restent valides)."""
+    g = controles()["grille_narrative"]
+    nouveaux = set(g.get("criteres_controle4", []))
+    return {k: q for k, q in g["criteres"].items() if k not in nouveaux or (ep and v4(ep))}
+
+
 def norm(s):
     s = unicodedata.normalize("NFD", str(s).lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
@@ -58,6 +70,8 @@ def debut(t):
 def empreinte(ep):
     """Change dès que l'histoire, les plans ou les dialogues changent : une revue d'une autre version est périmée."""
     cle = {k: ep.get(k) for k in ("titre", "moteur", "plans", "texte_accroche", "commentaire_epingle", "fin")}
+    if ep.get("atelier_hooks"):  # n'existe qu'en controle 4 : l'empreinte des anciens épisodes ne change pas
+        cle["atelier_hooks"] = ep["atelier_hooks"]
     return hashlib.sha1(json.dumps(cle, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:12]
 
 
@@ -98,8 +112,8 @@ def indices(b, ep):
             am.append(f"1re réplique de {len(h['texte'].split())} mots")
         if annote and h.get("fonction") == "reaction":
             am.append("le hook est une réaction : on voit l'effet avant la cause")
-    if plans[0].get("cadrage") not in PROCHES:
-        am.append(f"plan 1 large ({plans[0].get('cadrage')})")
+    if plans[0].get("cadrage") not in PROCHES and not (v4(ep) and plans[0].get("focus")):
+        am.append(f"plan 1 large ({plans[0].get('cadrage')}) sans focus déclaré")
     if not ep.get("texte_accroche"):
         am.append("pas de texte d'accroche à l'écran")
     out["hook"] = (note(pb, am), pb + am)
@@ -216,6 +230,46 @@ def indices(b, ep):
     if annote and der and der[-1].get("fonction") == "reaction" and len(der) == 1:
         am.append("la vidéo finit sur une simple réaction")
     out["fin"] = (note(pb, am), pb + am)
+    if not v4(ep):
+        return out
+
+    # scènes visuelles (controle 4) : têtes parlantes et réactions
+    note_sv, cs = out["scenes_visuelles"]
+    tp = tetes_parlantes(ep)
+    if len(tp) > 3 or any(z == a + 1 for a, z in zip(tp, tp[1:])):
+        cs = cs + [f"têtes parlantes plans {tp} : montrer l'écoute, la réaction, un détail ou une action"]
+        note_sv = "a_ameliorer" if note_sv == "valide" else note_sv
+    out["scenes_visuelles"] = (note_sv, cs)
+    apports = [p.get("apport") for p in plans]
+    rien = [plans[i]["n"] for i in range(2, len(plans)) if apports[i] and apports[i] == apports[i - 1] == apports[i - 2]
+            and apports[i] in ("information", "reaction", "transition")]
+    if rien:
+        enj = out["enjeux_montent"]
+        out["enjeux_montent"] = ("a_ameliorer" if enj[0] == "valide" else enj[0],
+                                 enj[1] + [f"3 plans de suite au même apport jusqu'au plan {rien[0]} : la situation change-t-elle ?"])
+
+    # promesse du hook → payoff
+    pb, am = [], []
+    atelier = ep.get("atelier_hooks") or (histoire_validee(b) or {}).get("hooks") or {}
+    choisi = next((o for o in atelier.get("options", []) if o.get("id") == atelier.get("choisi")), None)
+    if not choisi:
+        am.append("pas d'atelier de hooks : la promesse du début n'est déclarée nulle part")
+    elif not choisi.get("payoff"):
+        am.append("hook choisi sans payoff déclaré")
+    pp = atelier.get("payoff_plan")
+    if choisi and pp is not None and pp <= len(plans) // 2:
+        am.append(f"payoff au plan {pp} sur {len(plans)} : la promesse est payée avant la seconde moitié")
+    out["promesse_payoff"] = (note(pb, am), pb + am)
+
+    # intensité émotionnelle : réactions fortes visibles, plans muets tendus, retournements
+    pb, am = [], []
+    forts = r"\b(pleur|larme|crie|hurle|sanglot|effondr|explos|tremble|supplie|furieu|choqu|horrifi|rage|giffl|claque|recul)"
+    vus = [p["n"] for p in plans if re.search(forts, norm(" ".join([x.get("jeu", "") for x in p.get("persos", [])]
+                                                                    + [e.get("action", "") for e in p.get("timeline") or []]
+                                                                    + [d.get("emotion", "") for d in dialogues(p)])))]
+    if len(vus) < 2:
+        am.append(f"réactions fortes visibles seulement plans {vus or 'aucun'} (pleurer, crier, s'effondrer, reculer…)")
+    out["intensite"] = (note(pb, am), pb + am)
     return out
 
 
@@ -234,6 +288,32 @@ def plans_illustratifs(ep):
         if not any(a and not PAROLE_SEULE.match(a) for a in actions):
             out.append(p["n"])
     return out
+
+
+SERRES = {"TGP", "GP", "PR"}
+FAMILLE = {"TGP": "serre", "GP": "serre", "PR": "serre", "PT": "moyen", "PA": "moyen", "PM": "moyen", "AMORCE": "moyen",
+           "PE": "large", "INSERT": "detail", "POV": "subjectif", "ECRAN": "ecran"}
+
+
+def tetes_parlantes(ep):
+    """Plans où l'on ne voit que celui qui parle, serré et de face, sans autre geste que la parole."""
+    out = []
+    for p in ep["plans"]:
+        ds = dialogues(p)
+        ps = p.get("persos", [])
+        if (ds and len(ps) == 1 and {d.get("parle") for d in ds} == {ps[0].get("id")} and not any(d.get("hors_champ") for d in ds)
+                and p.get("cadrage") in SERRES and p.get("angle", "face") == "face" and p.get("apport") != "reaction"):
+            out.append(p["n"])
+    return out
+
+
+def compositions_proches(ep):
+    """Plans consécutifs visuellement proches (famille de cadrage, angle, nombre de personnages) ET de même apport.
+    Un même cadrage pour une autre fonction narrative n'est pas une répétition."""
+    def cle(p):
+        return (FAMILLE.get(p.get("cadrage"), p.get("cadrage")), p.get("angle", "face"), len(p.get("persos", [])), p.get("apport"))
+    pl = ep["plans"]
+    return [f"{a['n']}-{z['n']}" for a, z in zip(pl, pl[1:]) if a.get("apport") and cle(a) == cle(z)]
 
 
 def compositions_repetees(ep):
@@ -273,6 +353,15 @@ def faiblesses_auto(b, ep, autres_projets=None):
     rep = compositions_repetees(ep)
     if rep:
         out.append({"type": "composition_repetee", "plans": rep, "constat": "même lieu, même cadrage, mêmes personnages que le plan précédent"})
+    if v4(ep):
+        tp = tetes_parlantes(ep)
+        if len(tp) > 3 or any(z == a + 1 for a, z in zip(tp, tp[1:])):
+            out.append({"type": "plan_illustratif", "plans": tp,
+                        "constat": "têtes parlantes (un seul personnage, qui parle, serré, de face) : montrer l'écoute, la réaction ou un détail"})
+        proches = compositions_proches(ep)
+        if proches:
+            out.append({"type": "composition_repetee", "plans": [int(x.split("-")[1]) for x in proches],
+                        "constat": "même famille de cadrage, même angle, même nombre de personnages et même apport que le plan précédent"})
     out += [dict(r, type="trop_complexe_grok") for r in risques_grok(b, ep)]
     return out
 
@@ -284,8 +373,9 @@ def risques_grok(b, ep):
         parl = {d.get("parle") for d in ds}
         if len(p.get("persos", [])) > 3:
             out.append({"plans": [p["n"]], "constat": f"{len(p['persos'])} personnages à l'image : visages moins stables"})
-        if len(parl) > 2 and duree_plan(p) <= 6:
-            out.append({"plans": [p["n"]], "constat": f"{len(parl)} bouches en {duree_plan(p)} s : synchronisation labiale fragile"})
+        if len(parl) > 2:
+            out.append({"plans": [p["n"]], "constat": f"{len(parl)} personnes parlent dans le même clip : risque de mauvaise bouche"
+                                                       + (" (à proscrire)" if len(parl) > 3 else "")})
         if len(ds) >= 5 and duree_plan(p) <= 6:
             out.append({"plans": [p["n"]], "constat": f"{len(ds)} répliques en 6 s"})
         txt = norm(" ".join([str(p.get("mouvement", ""))] + [e.get("action", "") for e in p.get("timeline") or []]
@@ -302,11 +392,10 @@ def chemin_revue(b, nom):
 
 
 def modele_revue(ep):
-    c = controles()
     return {
         "_consigne": "Remplir selon .claude/skills/doctor/SKILL.md. Chercher les faiblesses, ne pas réécrire l'histoire.",
         "empreinte": empreinte(ep), "date": None, "independant": None,
-        "grille": {k: {"note": None, "constat": "", "correction": ""} for k in c["grille_narrative"]["criteres"]},
+        "grille": {k: {"note": None, "constat": "", "correction": ""} for k in criteres(ep)},
         "faiblesses": [], "points_forts": [], "risques_production": [], "verdict": None, "resume": "",
     }
 
@@ -321,7 +410,7 @@ def lire_revue(b, nom, ep):
     except (json.JSONDecodeError, UnicodeDecodeError) as e:
         return None, [f"revue.json illisible : {e}"], False
     c = controles()
-    crit = c["grille_narrative"]["criteres"]
+    crit = criteres(ep)
     types = c["script_doctor"]["faiblesses"]
     err = []
     g = r.get("grille") or {}
@@ -394,7 +483,7 @@ def main():
     print(f"# Indices automatiques · {b.id} {nom} (empreinte {empreinte(ep)})\n")
     print("Signaux mesurés dans episode.json : ils orientent la lecture, ils ne la remplacent pas.\n")
     for k, (n, cs) in indices(b, ep).items():
-        print(f"- {c['grille_narrative']['criteres'][k]} → {SYMBOLE[n]}" + ("".join(f"\n    · {x}" for x in cs)))
+        print(f"- {criteres(ep)[k]} → {SYMBOLE[n]}" + ("".join(f"\n    · {x}" for x in cs)))
     fa = faiblesses_auto(b, ep, autres_projets(b))
     print("\n# Faiblesses repérées automatiquement")
     for f in fa or [{"type": "—", "plans": [], "constat": "aucune (les faiblesses de sens restent à chercher à la lecture)"}]:

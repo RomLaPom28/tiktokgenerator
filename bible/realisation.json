@@ -18,7 +18,8 @@
     "dos": "personnage vu de dos",
     "face": "caméra à hauteur des yeux",
     "plongee": "caméra en plongée, au-dessus, qui écrase le personnage",
-    "profil": "personnage de profil"
+    "profil": "personnage de profil",
+    "trois_quarts": "caméra de trois quarts, le visage à moitié tourné, qui donne du relief"
   },
   "cadrages": {
     "AMORCE": "plan par-dessus l'épaule d'un personnage flou au premier plan, vers celui qui parle",
@@ -30,7 +31,8 @@
     "POV": "vue subjective, à travers les yeux d'un personnage",
     "PR": "plan rapproché, de la tête à la poitrine",
     "PT": "plan taille",
-    "TGP": "très gros plan sur le visage, les yeux remplissent le cadre"
+    "TGP": "très gros plan sur le visage, les yeux remplissent le cadre",
+    "PM": "plan moyen, personnages en pied dans leur décor proche"
   },
   "cameras": {
     "choc": "caméra fixe avec une secousse brève au moment de l'impact",
@@ -41,7 +43,7 @@
     "travelling_arriere": "travelling arrière qui révèle le décor",
     "travelling_avant": "lent travelling avant vers le visage",
     "travelling_lateral": "travelling latéral qui suit le personnage",
-    "zoom_dramatique": "zoom rapide et court sur le visage au moment de la révélation (une seule fois par épisode maximum)",
+    "zoom_dramatique": "zoom rapide et court sur le visage au moment de la révélation",
     "whip_pan": "panoramique filé ultra rapide (whip pan) qui claque vers le personnage suivant",
     "crash_zoom": "zoom éclair sur le visage au moment de la réplique-choc",
     "ralenti": "ralenti dramatique d'une seconde puis reprise à vitesse normale",
@@ -94,5 +96,18 @@
     "orage": "lumière grise d'orage, éclairs par la fenêtre",
     "tele": "obscurité seulement éclairée par la lueur bleue d'un écran"
   },
-  "_dynamisme": "Un seul code camera par plan (champ camera du plan), choisi parmi les caméras sûres pour Grok (bible.py CAMERAS_GROK). Pas de caméra dans la timeline. Un plan de 6 s = 2 actions simples max, un plan de 10 s = 3 max. Les ruptures se font au montage."
+  "_dynamisme": "Un seul code camera par plan (champ camera du plan), choisi parmi les caméras sûres pour Grok (bible.py CAMERAS_GROK). Pas de caméra dans la timeline. Un plan de 6 s = 2 actions simples max, un plan de 10 s = 3 max. Les ruptures se font au montage. zoom_dramatique : une seule fois par épisode (verifier.py).",
+  "apports": {
+    "revelation": "on apprend ou on voit quelque chose qui change la lecture de l'histoire",
+    "reaction": "l'effet d'un événement sur un personnage (souvent celui qui écoute, pas celui qui parle)",
+    "confrontation": "deux forces face à face, le rapport de force se joue",
+    "information": "un fait nécessaire pour comprendre la suite",
+    "action": "un geste ou un événement physique qui change la situation",
+    "escalade": "le conflit ou l'enjeu monte d'un cran",
+    "decision": "un personnage choisit, et ce choix aura des conséquences",
+    "consequence": "le prix ou le résultat d'un acte précédent",
+    "suspense": "une attente ou une menace qu'on ne résout pas encore",
+    "transition": "faire passer d'un lieu ou d'un temps à l'autre (rare : à justifier)"
+  },
+  "_apports": "Champ apport de chaque plan (épisodes controle 4) : ce que le plan apporte à l'histoire. Champ focus : ce que le spectateur doit regarder. La pertinence se juge au Script Doctor, pas au vérificateur."
 }

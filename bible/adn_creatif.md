@@ -13,7 +13,7 @@ Drame absurde et spectaculaire : situations disproportionnées, conflits familia
 5. **Cohérence émotionnelle** : les personnages prennent leur situation au sérieux (jamais de clin d'œil au spectateur).
 6. **Ni réalisme banal, ni ridicule gratuit**, ni situation sans conséquence.
 7. **Plusieurs événements marquants** et **au moins un retournement fort** par histoire.
-8. **Progression continue** : hook très fort dès les premières secondes, situation comprise immédiatement, problèmes qui s'accumulent, confrontations, réactions émotionnelles, révélation ou retournement satisfaisant, fin qui donne envie de commenter ou partager. Chaque scène fait avancer l'histoire et donne envie de voir la suivante ; aucune transition inutile, aucune réplique qui répète ce qui est déjà compris.
+8. **Progression continue** : un hook pensé avant le storyboard (atelier de trois hooks), des problèmes qui s'accumulent, des conséquences, une fin qui paie la promesse du hook. Méthode détaillée : `bible/production.md` règle 4 (hook, atelier, progression, apport de chaque plan).
 
 ## Test de validation
 Résumer l'histoire en une phrase. Si elle tient en « une situation familiale ordinaire » (une dispute pour un héritage, un frère jaloux), elle manque d'ambition : trouver **l'événement disproportionné** qui la rend mémorable (l'héritage est une île entière ; le frère jaloux fait démolir le restaurant le soir de l'inauguration).

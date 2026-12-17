@@ -15,12 +15,14 @@ Tu es le **Script Doctor**. Tu n'as pas écrit cet épisode et tu n'as pas à le
 1. `projets/<projet>/episodes/<ep>/episode.json` (l'objet jugé), `projet.json`, `personnages.json` (objectif, secret, caractère).
 2. `projets/<projet>/histoire.json` s'il existe : la variante validée (`choix`) = le contrat. Un écart non annoncé est une faiblesse.
 3. Série : `episodes/historique.json` (épisodes précédents) et `saison.json`.
-4. `bible/controles.json` : `grille_narrative` (11 critères) et `script_doctor.faiblesses` (15 types). `bible/adn_creatif.md` : le ton attendu (drame absurde maîtrisé) et son test de validation. `bible/production.md` : durée, mise en scène, variété, coûts et les six questions par plan.
+4. `bible/controles.json` : `grille_narrative` (11 critères ; 13 pour un épisode `"controle": 4` : + `promesse_payoff`, `intensite`, voir `criteres_controle4`) et `script_doctor.faiblesses` (15 types). `bible/adn_creatif.md` : le ton attendu (drame absurde maîtrisé) et son test de validation. `bible/production.md` : durée, mise en scène, variété, coûts et les six questions par plan.
 5. `bible/editorial.json` : `capacites_generation` (ce que Grok rate) et les moteurs `sature`.
 6. `python3 outils/doctor.py <projet> <ep>` : indices automatiques. Ce sont des signaux mesurés, aveugles au sens : tu peux les contredire, mais tu dois le dire et pourquoi dans le constat.
 
 ## 2. Regarder la vidéo dans sa tête
 Reconstituer ce que voit et entend le spectateur, plan par plan, avec les timecodes : seulement les dialogues, les actions de `timeline`, `texte_ecran`, `texte_decor`. Ce qui n'est que dans `moteur`, `resume` ou `histoire.json` n'existe PAS pour lui. Noter à 2 s, 10 s, 30 s, 50 s et à la fin : qu'a-t-il compris ? que veut-il savoir ? a-t-il une raison de ne pas swiper ?
+
+**Épisode `"controle": 4`** : lire aussi `atelier_hooks` (ou `hooks` de la variante validée) et `focus` / `apport` de chaque plan. Juger ce que le plan montre vraiment, pas ce que son `focus` prétend : un `apport` « revelation » qui ne révèle rien est une faiblesse. Le hook tient-il sa promesse (`payoff`, `payoff_plan`) ? Une suite de têtes parlantes (un seul personnage, qui parle, serré, de face) ou des plans proches au même apport = `plan_illustratif` ou `composition_repetee` avec une autre mise en scène proposée (écoute, réaction, deux dans le cadre, détail, action pendant le dialogue). Audio : 3 locuteurs ou plus dans un clip, échange à deux mal ordonné, réplique difficile à dire (chiffre, sigle, nom propre) = `trop_complexe_grok` avec la reformulation proposée.
 
 **Six questions, sur chaque plan** (`bible/production.md` règle 7) : comprend-on ce qui se passe ? montre-t-il quelque chose d'intéressant ? fait-il progresser l'histoire ? le cadrage apporte-t-il quelque chose ? donne-t-il envie de voir la suite ? peut-on le supprimer sans rien perdre ? Chaque « non » (ou « oui » à la 6e) devient une faiblesse ci-dessous (`plan_confus`, `plan_illustratif`, `scene_inutile`, `composition_repetee`) avec sa correction de mise en scène. Durée finale estimée au-delà de 70 s sans `duree_autorisee` : `scene_inutile` sur les plans à couper ou fusionner en premier.
 
@@ -38,7 +40,7 @@ Reconstituer ce que voit et entend le spectateur, plan par plan, avec les timeco
 | `fin_decevante` | La promesse du hook est-elle payée ? La fin donne-t-elle envie de commenter ou de revoir ? |
 | `ambition_ordinaire` | Résumée en une phrase, l'histoire tient-elle en une situation familiale ordinaire ? Y a-t-il un événement disproportionné, plusieurs moments marquants, des émotions non édulcorées ? |
 | `ridicule_gratuit` | Un personnage cesse-t-il de prendre sa situation au sérieux ? Un gag ou une absurdité reste-t-il sans conséquence sur l'histoire ? |
-| `trop_complexe_grok` | Combat, foule, transformation, petit objet suivi, plus de 2 bouches en 6 s, texte qui bouge ? |
+| `trop_complexe_grok` | Combat, foule, transformation, petit objet suivi, 3 personnes ou plus qui parlent dans le même clip (2 qui se répondent sans chevauchement = normal), texte qui bouge ? |
 | `plan_confus` | Sans le contexte écrit, comprend-on qui fait quoi dans ce plan ? |
 | `plan_illustratif` | Le plan ne montre-t-il qu'un personnage qui parle, sans action, réaction, interaction ni information ? Le cadrage apporte-t-il quelque chose ? Proposer un geste simple, un objet, une réaction ou un autre cadrage. |
 | `composition_repetee` | Même lieu, même cadrage, mêmes personnages que le plan précédent ? Le décor apporte-t-il encore une information ? |
@@ -61,7 +63,7 @@ Chaque faiblesse et chaque critère non valide reçoit **une correction locale e
  "risques_production": ["plan 7 : trois personnages se battent, Grok déforme les mains → montrer l'avant et l'après"],
  "verdict": "solide|correct|faible", "resume": "2 phrases : la plus grande force, le plus gros risque"}
 ```
-Les 11 critères de la grille sont obligatoires. `independant` : `true` si tu tournes en sous-agent, `false` si tu as aussi écrit l'épisode. Le verdict calculé par `verifier.py` (faible dès un `probleme`, correct à partir de 3 `a_ameliorer`, sinon solide) l'emporte sur le tien s'il est plus sévère.
+Les critères de la grille sont obligatoires (`python3 outils/doctor.py <projet> <ep> --modele` écrit exactement ceux de l'épisode : 11, ou 13 en `"controle": 4`). `promesse_payoff` : la question du hook reçoit-elle une réponse forte ? `intensite` : les émotions sont-elles visibles et non édulcorées ? Pour un `probleme` sur le hook, proposer une première image concrète de remplacement. La revue éclaire la décision, elle ne bloque pas : un critère subjectif reste « à améliorer » sauf si le spectateur décroche vraiment. `independant` : `true` si tu tournes en sous-agent, `false` si tu as aussi écrit l'épisode. Le verdict calculé par `verifier.py` (faible dès un `probleme`, correct à partir de 3 `a_ameliorer`, sinon solide) l'emporte sur le tien s'il est plus sévère.
 
 ## 6. Rendre
 `python3 outils/verifier.py <projet> <ep>` → rendre tel quel le rapport : verdict technique, verdict éditorial, 1. erreurs bloquantes, 2. améliorations recommandées, 3. points forts, 4. risques de production, 5. verdict. Corriger d'abord une revue « incomplète ».
