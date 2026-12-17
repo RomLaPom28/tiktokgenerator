@@ -1,0 +1,326 @@
+{
+  "meta": {
+    "id": "7651705196229250336",
+    "url": "https://www.tiktok.com/video/7651705196229250336",
+    "compte": null,
+    "description": null,
+    "vues": null,
+    "likes": null,
+    "commentaires": null,
+    "partages": null,
+    "favoris": null,
+    "abonnes": null,
+    "date": null,
+    "duree": 76.4,
+    "releve_le": null,
+    "musique": null,
+    "fichier": "snaptik_7651705196229250336_v3.mp4",
+    "stats": "inconnues"
+  },
+  "langue": "en",
+  "texte_complet": "What the fuck is this? This is not my son. Look at this cheap logo. A fucking Honda? In my family? Are you shitting me right now? This garbage is gonna ruin our entire legacy! Get that disgusting thing away from me. I refuse to raise a budget class peasant. It makes me sick to look at him. Don't touch our toys, Honda. Dad says you belong in a fucking scrap yard. You will never be one of us! You are a cheap, worthless mistake! Get the fuck out of my sight! Don't listen to that arrogant bastard, my boy. Let him yell. You might not have their luxury badge, but you have an engine never dies. You are reliable, all of these pretentious fucks. He is right. I am done crying. It is time to show these rich assholes what a real engine looks like. Okay, first day of hell. Let's get this shit over with. Holy shit, look! Is that a fucking Honda? Bro, did you get lost on your way to the grocery store? Fucking peasant. Shut the fuck up before I total your expensive ass. My maintenance costs are low, but my tolerance for your bullshit is zero. Whoa, bro, chill. You don't have to be so psycho. We were just joking around.",
+  "accroche_3s": "What the fuck is this? This is not my",
+  "fin_5s": "bro, chill. You don't have to be so psycho. We were just joking around.",
+  "mots_par_seconde": 2.84,
+  "premier_mot_a": 0.0,
+  "nombre_plans": 19,
+  "duree_moyenne_plan": 4.02,
+  "phrases": [
+    {
+      "debut": 0.0,
+      "fin": 1.12,
+      "texte": "What the fuck is this?"
+    },
+    {
+      "debut": 2.26,
+      "fin": 3.3,
+      "texte": "This is not my son."
+    },
+    {
+      "debut": 3.54,
+      "fin": 4.76,
+      "texte": "Look at this cheap logo."
+    },
+    {
+      "debut": 5.04,
+      "fin": 6.0,
+      "texte": "A fucking Honda?"
+    },
+    {
+      "debut": 6.36,
+      "fin": 7.48,
+      "texte": "In my family?"
+    },
+    {
+      "debut": 8.28,
+      "fin": 9.7,
+      "texte": "Are you shitting me right now?"
+    },
+    {
+      "debut": 10.12,
+      "fin": 12.42,
+      "texte": "This garbage is gonna ruin our entire legacy!"
+    },
+    {
+      "debut": 13.14,
+      "fin": 15.32,
+      "texte": "Get that disgusting thing away from me."
+    },
+    {
+      "debut": 15.64,
+      "fin": 18.52,
+      "texte": "I refuse to raise a budget class peasant."
+    },
+    {
+      "debut": 18.86,
+      "fin": 20.3,
+      "texte": "It makes me sick to look at him."
+    },
+    {
+      "debut": 20.56,
+      "fin": 21.86,
+      "texte": "Don't touch our toys, Honda."
+    },
+    {
+      "debut": 22.28,
+      "fin": 24.9,
+      "texte": "Dad says you belong in a fucking scrap yard."
+    },
+    {
+      "debut": 25.2,
+      "fin": 27.1,
+      "texte": "You will never be one of us!"
+    },
+    {
+      "debut": 27.92,
+      "fin": 30.32,
+      "texte": "You are a cheap, worthless mistake!"
+    },
+    {
+      "debut": 30.78,
+      "fin": 32.2,
+      "texte": "Get the fuck out of my sight!"
+    },
+    {
+      "debut": 32.74,
+      "fin": 35.12,
+      "texte": "Don't listen to that arrogant bastard, my boy."
+    },
+    {
+      "debut": 35.72,
+      "fin": 36.42,
+      "texte": "Let him yell."
+    },
+    {
+      "debut": 36.82,
+      "fin": 38.66,
+      "texte": "You might not have their luxury badge,"
+    },
+    {
+      "debut": 39.22,
+      "fin": 40.68,
+      "texte": "but you have an engine never dies."
+    },
+    {
+      "debut": 41.64,
+      "fin": 44.16,
+      "texte": "You are reliable, all of these pretentious fucks."
+    },
+    {
+      "debut": 44.36,
+      "fin": 44.96,
+      "texte": "He is right."
+    },
+    {
+      "debut": 45.64,
+      "fin": 46.6,
+      "texte": "I am done crying."
+    },
+    {
+      "debut": 47.36,
+      "fin": 49.46,
+      "texte": "It is time to show these rich assholes"
+    },
+    {
+      "debut": 49.46,
+      "fin": 50.96,
+      "texte": "what a real engine looks like."
+    },
+    {
+      "debut": 51.12,
+      "fin": 52.6,
+      "texte": "Okay, first day of hell."
+    },
+    {
+      "debut": 53.36,
+      "fin": 54.92,
+      "texte": "Let's get this shit over with."
+    },
+    {
+      "debut": 55.62,
+      "fin": 56.88,
+      "texte": "Holy shit, look!"
+    },
+    {
+      "debut": 57.4,
+      "fin": 58.58,
+      "texte": "Is that a fucking Honda?"
+    },
+    {
+      "debut": 59.28,
+      "fin": 61.52,
+      "texte": "Bro, did you get lost on your way to the grocery store?"
+    },
+    {
+      "debut": 61.94,
+      "fin": 62.96,
+      "texte": "Fucking peasant."
+    },
+    {
+      "debut": 63.56,
+      "fin": 66.08,
+      "texte": "Shut the fuck up before I total your expensive ass."
+    },
+    {
+      "debut": 66.5,
+      "fin": 67.78,
+      "texte": "My maintenance costs are low,"
+    },
+    {
+      "debut": 68.1,
+      "fin": 70.18,
+      "texte": "but my tolerance for your bullshit is zero."
+    },
+    {
+      "debut": 70.9,
+      "fin": 72.2,
+      "texte": "Whoa, bro, chill."
+    },
+    {
+      "debut": 72.78,
+      "fin": 73.92,
+      "texte": "You don't have to be so psycho."
+    },
+    {
+      "debut": 74.42,
+      "fin": 75.54,
+      "texte": "We were just joking around."
+    }
+  ],
+  "plans": [
+    {
+      "n": 1,
+      "debut": 0.0,
+      "fin": 1.43,
+      "duree": 1.43
+    },
+    {
+      "n": 2,
+      "debut": 1.43,
+      "fin": 2.37,
+      "duree": 0.93
+    },
+    {
+      "n": 3,
+      "debut": 2.37,
+      "fin": 3.6,
+      "duree": 1.23
+    },
+    {
+      "n": 4,
+      "debut": 3.6,
+      "fin": 4.93,
+      "duree": 1.33
+    },
+    {
+      "n": 5,
+      "debut": 4.93,
+      "fin": 12.93,
+      "duree": 8.0
+    },
+    {
+      "n": 6,
+      "debut": 12.93,
+      "fin": 20.47,
+      "duree": 7.53
+    },
+    {
+      "n": 7,
+      "debut": 20.47,
+      "fin": 24.27,
+      "duree": 3.8
+    },
+    {
+      "n": 8,
+      "debut": 24.27,
+      "fin": 25.4,
+      "duree": 1.13
+    },
+    {
+      "n": 9,
+      "debut": 25.4,
+      "fin": 32.83,
+      "duree": 7.43
+    },
+    {
+      "n": 10,
+      "debut": 32.83,
+      "fin": 36.53,
+      "duree": 3.7
+    },
+    {
+      "n": 11,
+      "debut": 36.53,
+      "fin": 44.27,
+      "duree": 7.73
+    },
+    {
+      "n": 12,
+      "debut": 44.27,
+      "fin": 51.07,
+      "duree": 6.8
+    },
+    {
+      "n": 13,
+      "debut": 51.07,
+      "fin": 53.5,
+      "duree": 2.43
+    },
+    {
+      "n": 14,
+      "debut": 53.5,
+      "fin": 55.47,
+      "duree": 1.97
+    },
+    {
+      "n": 15,
+      "debut": 55.47,
+      "fin": 59.2,
+      "duree": 3.73
+    },
+    {
+      "n": 16,
+      "debut": 59.2,
+      "fin": 60.3,
+      "duree": 1.1
+    },
+    {
+      "n": 17,
+      "debut": 60.3,
+      "fin": 63.3,
+      "duree": 3.0
+    },
+    {
+      "n": 18,
+      "debut": 63.3,
+      "fin": 70.4,
+      "duree": 7.1
+    },
+    {
+      "n": 19,
+      "debut": 70.4,
+      "fin": 76.43,
+      "duree": 6.03
+    }
+  ]
+}

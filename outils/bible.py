@@ -114,8 +114,8 @@ def _etiquette(b, p):
 
 
 def _texte(plan, b=None):
-    reels = bool(b and b.projet.get("maillots_reels"))  # projet.json : vrais maillots/écussons validés par l'utilisateur
-    logos = ("seuls logos autorisés : ceux des vrais maillots et du club décrits ci-dessus." if reels
+    reels = bool(b and b.projet.get("maillots_reels"))  # projet.json : vrais logos (maillots, écussons, marques) validés par l'utilisateur
+    logos = ("seuls vrais logos autorisés : ceux décrits ci-dessus (personnages, tenues, décor)." if reels
              else "aucun vrai logo.")
     if plan.get("texte_decor"):
         return (f"Seul texte visible, écrit lisiblement et sans faute dans le décor : {plan['texte_decor']}. "
@@ -321,7 +321,7 @@ def prompt_portrait_tenue(b, pid, tenue):
             f"mêmes couleurs{sig}. Change seulement ce que décrit cette tenue : {b.tenue(pid, tenue)}. "
             f"Même pose en pied de trois quarts face, même fond uni dégradé chaud, même lumière studio douce. "
             f"{b.univers.get('portrait', '')} STYLE : {b.style} Vertical 9:16, aucun texte"
-            + (" en dehors des écussons et sponsors des vrais maillots." if b.projet.get("maillots_reels")
+            + (" en dehors des vrais logos, écussons et sponsors décrits." if b.projet.get("maillots_reels")
                else " ni vrai logo en dehors de ce que décrit la fiche."))
 
 
@@ -361,7 +361,7 @@ def ouverture_v5(b, ep):
             "- La composition change à chaque plan : cadrage, angle et placement sont ceux que je donne, pas ceux de "
             "l'image précédente. Seule une image « FIN » reprend exactement le plan de son image de début.\n\n"
             f"STYLE : {b.style}\n\n"
-            + (f"MAILLOTS : {b.projet['maillots_reels']}\n\n" if b.projet.get("maillots_reels") else "")
+            + (f"VRAIS LOGOS ET MAILLOTS : {b.projet['maillots_reels']}\n\n" if b.projet.get("maillots_reels") else "")
             + "PERSONNAGES DE CET ÉPISODE (référence jointe entre guillemets) :\n" + "\n".join(fiches) + "\n\n"
             + (ab + " Oublie les images des épisodes précédents.\n\n" if ab else "")
             + "Je vais t'envoyer \"Image 1 : …\", \"Image 2 : …\". Pour chaque message, génère uniquement l'image "
@@ -582,7 +582,7 @@ def ouverture_chatgpt(b, ep):
             "(tableau d'affichage, banderole, maillot), écrit sans faute. " + b.univers["regle"] + " Un personnage dit "
             "« sur l'écran » est une image vidéo affichée sur l'écran, jamais en vrai dans la pièce.\n\n"
             f"STYLE : {b.style}\n\n"
-            + (f"MAILLOTS : {b.projet['maillots_reels']}\n\n" if b.projet.get("maillots_reels") else "")
+            + (f"VRAIS LOGOS ET MAILLOTS : {b.projet['maillots_reels']}\n\n" if b.projet.get("maillots_reels") else "")
             + f"PERSONNAGES DE CET ÉPISODE (looks fixes) :\n{fiches}\n\n"
             + (absents(b, ep) + " Oublie les images des épisodes précédents.\n\n" if absents(b, ep) else "") +
             "Si leurs portraits ont déjà été générés plus haut dans cette conversation, ou si je joins des images de "
@@ -599,7 +599,7 @@ def prompt_portrait(b, pid):
             f"expression typique de son caractère ({x.get('caractere', '')}), fond uni dégradé chaud, lumière studio douce. "
             f"{b.univers.get('portrait', '')} "
             f"STYLE : {b.style} Vertical 9:16, aucun texte"
-            + (" en dehors des écussons et sponsors des vrais maillots." if b.projet.get("maillots_reels")
+            + (" en dehors des vrais logos, écussons et sponsors décrits." if b.projet.get("maillots_reels")
                else " ni vrai logo en dehors de ce que décrit la fiche."))
 
 

@@ -1,0 +1,26 @@
+{
+  "id": "bmw-contre-honda",
+  "type": "unique",
+  "titre": "Le fils Honda",
+  "sujet": "Un père BMW, riche et arrogant, découvre à la maternité que son nouveau-né porte un logo Honda. Rejeté par son père, par sa mère Audi et par son grand frère BMW, le petit Honda est consolé par son grand-père Rolls-Royce : « T'as pas leur logo de luxe, mais t'as un moteur qui meurt jamais. » Adolescent, il entre à l'Académie Autobahn Elite, se fait humilier par le fils Porsche, et le fait reculer en retournant l'insulte « pas cher » contre lui.",
+  "concept": "reproduction fidèle (plan par plan, réplique par réplique) d'une vidéo TikTok de voitures humanoïdes : famille de marques de luxe qui rejette l'enfant d'une marque populaire",
+  "moteur_narratif": "revanche_humiliation",
+  "domaine": "famille_riche",
+  "reproduction": {
+    "source": "7651705196229250336",
+    "lien": null,
+    "vues": 38300000,
+    "stats": "38,3 M de vues : chiffre donné par l'utilisateur le 2026-12-17, non relevé sur le lien (likes, commentaires, partages inconnus)",
+    "mode": "reproduction fidèle demandée par l'utilisateur le 2026-12-17 : mêmes marques, mêmes rôles, même ordre des scènes, mêmes compositions, répliques traduites en français et légèrement reformulées",
+    "dossier": "projets/bmw-contre-honda/REPRODUCTION.md",
+    "images_reference": "analyses/7651705196229250336/plans/ (copies 540 px versionnées) ; pleine résolution sur le PC : python outils/reproduire.py images 7651705196229250336",
+    "repliques": "r1-r36",
+    "coupees": [
+      "r6",
+      "r10"
+    ],
+    "pourquoi_pas_adaptation": "Pas de bloc adaptation : ses contrôles (anti-copie, noms propres de la source, espèces différentes) interdisent par construction une reproduction fidèle avec les mêmes marques, ce que l'utilisateur demande explicitement."
+  },
+  "cree": "2026-12-17",
+  "maillots_reels": "Les logos en relief sur les fronts sont les vrais logos des marques automobiles, reproduits fidèlement, nets et lisibles sur chaque personnage et figurant : BMW (rond bleu et blanc), Audi (quatre anneaux), Rolls-Royce (double R dans un cadre), Honda (H rouge vif), Porsche (blason rouge, noir et or), Mercedes (étoile à trois branches dans un cercle). Aucun autre logo réel nulle part."
+}

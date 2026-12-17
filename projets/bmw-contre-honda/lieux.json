@@ -1,0 +1,47 @@
+{
+  "_lisez_moi": "desc = recopiée dans les prompts image des plans larges ; decor_court = plans serrés ; son = ambiance des prompts Grok. Décors repris de la source 7651705196229250336 (reproduction fidèle).",
+  "lieux": [
+    {
+      "id": "suite_maternite",
+      "nom": "Suite de maternité de luxe, la nuit",
+      "desc": "suite privée de maternité de grand luxe la nuit : immense baie vitrée sur les gratte-ciel illuminés d'une grande ville, lit d'hôpital moderne aux draps et oreillers de satin argenté, moniteurs médicaux et perfusion sur pied à gauche, murs en boiseries claires avec éclairage indirect doré au plafond, fauteuil en cuir près de la fenêtre",
+      "decor_court": "baie vitrée floue sur les lumières bleues et dorées des gratte-ciel la nuit, bord d'oreiller en satin argenté",
+      "son": "bips réguliers d'un moniteur, rumeur lointaine de la ville"
+    },
+    {
+      "id": "salle_de_jeux",
+      "nom": "Salle de jeux du manoir familial",
+      "desc": "salle de jeux d'un manoir en plein jour : hautes boiseries vernies, grande fenêtre en arc aux rideaux crème ouverte sur un parc, lustre en cristal, étagères chargées de voitures miniatures dorées, épais tapis persan rouge et bleu, circuit de voitures en bois doré au sol, château de cubes en or massif, petites voitures dorées",
+      "decor_court": "boiseries vernies et étagères de voitures miniatures dorées floues, coin de tapis persan",
+      "son": "silence feutré d'un grand manoir, cubes qui s'entrechoquent"
+    },
+    {
+      "id": "bureau_pere",
+      "nom": "Bureau du père au manoir, la nuit",
+      "desc": "bureau de directeur dans un manoir la nuit : bibliothèques en bois sombre du sol au plafond, hautes fenêtres à petits carreaux sur la nuit bleue, grand bureau en acajou couvert de contrats et d'un stylo plume, lampe de banquier allumée, applique murale dorée, fauteuil en cuir, pénombre autour du cercle de lumière",
+      "decor_court": "rayonnages de livres sombres dans la pénombre, halo jaune d'une lampe de banquier",
+      "son": "silence lourd, tic-tac d'une horloge, pluie fine contre les vitres"
+    },
+    {
+      "id": "bibliotheque_cheminee",
+      "nom": "Bibliothèque du manoir avec cheminée",
+      "desc": "grande bibliothèque du manoir le soir : cheminée de pierre sculptée où brûle un grand feu, boiseries et rayonnages de vieux livres reliés, lampes à abat-jour allumées, tapis persan, grand miroir ancien au cadre doré mouluré contre le mur",
+      "decor_court": "rayonnages de livres reliés flous dans la lumière orangée du feu, abat-jour allumés",
+      "son": "crépitement du feu de cheminée"
+    },
+    {
+      "id": "cour_academie",
+      "nom": "Cour d'entrée de l'Académie Autobahn Elite",
+      "desc": "cour pavée devant la façade gothique d'une école privée prestigieuse en pierre grise, tourelles pointues, grand portail en arc, inscription gravée en grosses lettres au-dessus du portail « AUTOBAHN ELITE ACADEMY », bannières bleues et rouges à blason, haies taillées, grands arbres, élèves en uniforme qui discutent par petits groupes",
+      "decor_court": "façade gothique en pierre grise floue avec l'inscription « AUTOBAHN ELITE ACADEMY », élèves en uniforme au loin",
+      "son": "brouhaha lointain d'élèves, pas sur les pavés, oiseaux"
+    },
+    {
+      "id": "salle_de_classe",
+      "nom": "Salle de classe de l'Académie",
+      "desc": "salle de classe d'école privée ancienne : boiseries sombres sculptées, grand blason en bois au mur gravé « AUTOBAHN ELITE ACADEMY », tableau noir couvert d'équations à la craie, globe terrestre ancien sur une étagère, bibliothèques, parquet en chêne, pupitres en bois, élèves en uniforme",
+      "decor_court": "tableau noir couvert d'équations à la craie, blason en bois « AUTOBAHN ELITE ACADEMY », globe ancien",
+      "son": "rumeur de classe, chaises qui raclent le parquet"
+    }
+  ]
+}

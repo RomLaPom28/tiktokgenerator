@@ -1,0 +1,121 @@
+{
+ "empreinte": "3e447ff10dad",
+ "date": "2026-12-17",
+ "independant": true,
+ "grille": {
+  "hook": {
+   "note": "valide",
+   "constat": "Plan 1 (0-2 s) : homme chromé au logo BMW en costume qui toise avec dégoût le nouveau-né qu'il tient, mère dans un lit de luxe : « C'est quoi, ça ?! ». Le rejet se lit sans le son ; le H rouge devient lisible à 2 s (plan 2, GP plongée). Je contredis le signal deja_vu (revanche_humiliation saturé) : l'angle neuf, la marque de voiture comme classe sociale, se voit dès les deux premiers plans.",
+   "correction": ""
+  },
+  "raison_rester": {
+   "note": "valide",
+   "constat": "Injustice qui monte sans pause : bébé renié (1-3), mère dégoûtée (4), frère qui l'exclut (5-6), père qui le chasse (7). À 10 s : que va devenir ce bébé ? À 30 s : qui va le défendre ? (réponse plan 8). À 50 s : il entre chez les riches, comment va-t-il riposter ?",
+   "correction": ""
+  },
+  "desir": {
+   "note": "valide",
+   "constat": "Honda subit jusqu'au plan 9 ; le désir est dit au plan 10 (≈41 s) : « Ces bourges vont voir ce qu'est un vrai moteur ». Avant, l'injustice porte, comme dans la source : acceptable en reproduction fidèle.",
+   "correction": ""
+  },
+  "conflit": {
+   "note": "valide",
+   "constat": "Logo populaire contre famille de luxe, posé en une réplique au plan 2 (« Regarde-moi ce logo de pauvre »), puis transporté à l'Académie (plan 12 « Sale pauvre »).",
+   "correction": ""
+  },
+  "enjeux_montent": {
+   "note": "valide",
+   "constat": "Maternité → salle de jeux → bureau (expulsion) → Académie devant témoins : le rejet passe de la famille au monde et devient public.",
+   "correction": ""
+  },
+  "motivations": {
+   "note": "valide",
+   "constat": "Tous les agresseurs agissent par snobisme de marque, règle du monde (le frère répète « Papa dit »). Le grand-père Rolls-Royce, marque la plus prestigieuse, en contrepoint. Pourquoi il n'intervient qu'après des années reste flou, comme dans la source : pas bloquant.",
+   "correction": ""
+  },
+  "retournements": {
+   "note": "valide",
+   "constat": "Plan 9 → 10 : les mots du grand-père arrêtent les larmes et produisent une décision. Plan 13 → 14 : le caïd recule et ravale ses insultes devant la classe.",
+   "correction": ""
+  },
+  "dialogues": {
+   "note": "valide",
+   "constat": "Les corrections de la revue précédente sont faites : plan 13 « Mon entretien coûte pas cher… mais ma patience pour tes conneries, elle est à zéro » retrouve l'opposition faible → nulle de la source. Insultes dans l'univers (logo de pauvre, entrée de gamme, la casse) et callback « ta place, c'est la casse » (5) → « je t'envoie à la casse » (13). Seul souci restant : le débit de la dernière réplique du plan 13, traité en faiblesse.",
+   "correction": ""
+  },
+  "scenes_visuelles": {
+   "note": "valide",
+   "constat": "Plan 12 corrigé (PM trois quarts conforme à 017-b), plan 4 (main sur la poitrine, bouche visible). Cadrages variés et calqués sur la source : PE, GP plongée, TGP, GP réaction, PE enfants, GP larmes muettes, PM bureau, PA câlin, GP deux visages, miroir, marche, classe en trois cadrages différents (PM, AMORCE, PE). Pas de suite de têtes parlantes.",
+   "correction": ""
+  },
+  "climax": {
+   "note": "valide",
+   "constat": "Plan 13 : Honda, muet depuis le miroir, bloque le poignet du bras qui le pointait et retourne les deux insultes (« casse », « pas cher ») ; la prise au poignet est plus sûre pour Grok et sans violence montrée. Satisfaction promise par le hook, avec témoin Mercedes figé en fond.",
+   "correction": ""
+  },
+  "fin": {
+   "note": "valide",
+   "constat": "Plan 14 : « On rigolait, c'est tout. », le caïd recule mains levées, sac et copies par terre. Kicker lâche et drôle qui appelle les commentaires, fidèle à la source ; dette envers le père laissée ouverte et assumée (commentaire épinglé « Partie 2 », choix fin_sur_porsche).",
+   "correction": ""
+  },
+  "promesse_payoff": {
+   "note": "valide",
+   "constat": "Question du hook : que deviendra cet enfant renié ? Réponse forte au plan 13 : l'enfant traité de pauvre fait plier un fils de riche en public, avec la phrase même de son frère. Le père reste impuni, annoncé comme suite.",
+   "correction": ""
+  },
+  "intensite": {
+   "note": "valide",
+   "constat": "Émotions visibles et non édulcorées : père qui hurle et postillonne sur un bébé en pleurs (3), mère écœurée (4), larmes muettes d'un enfant de 3 ans (6), Honda chassé (7), larmes contre le grand-père (8-9), regard qui se durcit (10), panique du caïd (14).",
+   "correction": ""
+  }
+ },
+ "faiblesses": [
+  {
+   "type": "trop_complexe_grok",
+   "gravite": "a_ameliorer",
+   "plans": [
+    13
+   ],
+   "constat": "Dernière réplique « mais ma patience pour tes conneries, elle est à zéro » : 10 mots en 2,4 s (4.6-7.0), soit 4,2 mots/s, la limite bloquante du studio ; c'est la phrase payoff, si Grok l'accélère ou la tronque, le climax tombe. Le clip de 10 s a la place.",
+   "correction": "Plan 13 : élargir la réplique à 4.6-7.6 et garder à [0.0, 8.2] (durée totale ≈ 69,5 s, toujours < 70 s) ; texte inchangé."
+  },
+  {
+   "type": "plan_confus",
+   "gravite": "a_ameliorer",
+   "plans": [
+    13
+   ],
+   "constat": "Le plan 13 a été corrigé à moitié : timeline, jeu et focus parlent du poignet, mais « comprendre » dit encore « attrape le doigt, le plie vers le bas » (et moteur.payoff « il attrape le doigt »). Si ce champ passe dans le prompt, ChatGPT et Grok reçoivent deux gestes contradictoires, dont la torsion écartée.",
+   "correction": "Plan 13, comprendre : « Honda saisit le poignet du fils Porsche, abaisse son bras et le menace en face : le rapport de force s'inverse. » ; moteur.payoff : « il bloque le poignet du fils Porsche… »."
+  },
+  {
+   "type": "plan_confus",
+   "gravite": "a_ameliorer",
+   "plans": [
+    10
+   ],
+   "constat": "continuite du plan 10 : « quelques années ont passé : il a 13 ans », alors que Honda a déjà 13 ans et le même sweat aux plans 7-9 (choix honda_un_seul_age). Ce texte part dans le prompt image (vérifié dans pack.json) et pousse le générateur à vieillir le visage entre le plan 9 et le plan 10.",
+   "correction": "Plan 10, continuite : « même soir, même sweat bleu marine, même âge que dans la bibliothèque »."
+  }
+ ],
+ "points_forts": [
+  "Plans 1-3 : trois cadrages (PE, GP plongée sur le H rouge, TGP hurlé) qui posent l'injustice en 11 s, calqués sur une source à 38 M de vues.",
+  "Callback ajouté sans réplique de plus : « Papa dit que ta place, c'est la casse » (5) → « Ta gueule, ou je t'envoie à la casse » (13).",
+  "Grand-père Rolls-Royce (8-9) : la marque la plus prestigieuse est la seule à défendre la Honda, force cachée en une image (« un moteur qui meurt jamais »).",
+  "Silences qui tendent le ressort : plan 6 (larmes muettes) et plan 12 (Honda ne répond pas, mâchoire serrée) avant l'explosion du plan 13.",
+  "Corrections de la revue précédente appliquées proprement (plan 4 bouche visible, plan 12 conforme à 017-b, plan 13 au poignet, chute « pas cher / zéro ») et écarts restants déclarés dans choix_creatifs."
+ ],
+ "risques_production": [
+  "pack.json / pack.html sont PÉRIMÉS : ils contiennent encore « plie l'index », « le plie lentement vers le bas, grimace et se tasse » (13) et « main devant la bouche » (4). Relancer python3 outils/pack.py bmw-contre-honda avant toute génération.",
+  "REPRODUCTION.md n'est pas à jour : plan 13 (prise du doigt, ancienne réplique « coûte que dalle »), plan 4 (main devant la bouche), plan 12 (PR profil) et plan 3 (« 10 s de clip »). C'est le dossier que l'utilisateur lira sur son PC : le régénérer après pack.py.",
+  "Plans 1-3 : bébé chromé (signal automatique) ; plan 2 : seul le bas du visage du père, en amorce, dit deux répliques : préciser dans le prompt Grok que le bébé garde la bouche fermée et que seule la bouche en haut à gauche parle.",
+  "Plan 7 : poussée du front gardée (choix poussee_front) : le père est assis, Honda debout à côté du bureau ; dans l'image, placer Honda à portée de bras, sinon Grok allonge le bras ou rate le contact. Geste physique adulte → enfant : risque de modération.",
+  "Plan 10 : réplique dite par le reflet, nuque floue au premier plan : prompt Grok « seul le reflet bouge les lèvres, la tête au premier plan reste immobile ».",
+  "Plan 14 : le sac renversé et les copies par terre n'ont pas été montrés en train de tomber au plan 13 (comme dans la source) ; garder le travelling du plan 13 et la coupe franche pour que le spectateur lise « il y a eu bousculade ».",
+  "Vraies marques et logos (choix conformite_marques_enfants) : ChatGPT peut refuser ou déformer certains logos (Rolls-Royce, Porsche) ; prévoir une relance avec « emblème stylisé ».",
+  "Débit à 3,8 mots/s aux plans 3, 5 et 7 : élargir les fenêtres garder de 0,2-0,3 s si les clips Grok accélèrent."
+ ],
+ "verdict": "correct",
+ "resume": "Reproduction fidèle et efficace : injustice qui monte en 11 s, grand-père Rolls-Royce en contrepoint et callback « à la casse » qui paie au climax, corrections précédentes bien appliquées. Plus gros risques : la réplique payoff du plan 13 à 4,2 mots/s, deux restes de l'ancienne version (comprendre du plan 13, continuité du plan 10) et un pack.json/REPRODUCTION.md périmés à régénérer avant de générer.",
+ "note_mise_a_jour": "2026-12-17 : empreinte 7cf29e83f1b1 → 3e447ff10dad après application telle quelle des 3 corrections demandées par cette revue (plan 13 timecode 4.6-7.6 et garder 8.2, comprendre et moteur.payoff « poignet », continuité du plan 10). Aucun autre changement."
+}

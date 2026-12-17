@@ -1,0 +1,984 @@
+{
+ "numero": 1,
+ "titre": "Le fils Honda",
+ "format": "vidéo unique à chute",
+ "accroche_type": "insulte choc",
+ "cliff_type": "twist final",
+ "centre": "honda",
+ "controle": 5,
+ "version": 1,
+ "reproduction": {
+  "source": "7651705196229250336",
+  "correspondance": "REPRODUCTION.md (plan source → notre plan)",
+  "coupees": [
+   "r6",
+   "r10"
+  ]
+ },
+ "moteur": {
+  "desir": "Honda veut être accepté par sa famille, puis respecté",
+  "conflit": "toute sa famille de marques de luxe le rejette dès sa naissance à cause de son logo populaire",
+  "antagoniste": "le père BMW, riche et arrogant, puis le fils Porsche à l'Académie",
+  "enjeu": "sa place dans la famille et sa dignité à l'Académie des riches",
+  "injustice": "un nouveau-né insulté et renié pour son logo, puis chassé du bureau de son père",
+  "force_cachee": "fiable, un moteur qui ne meurt jamais (dit par le grand-père Rolls-Royce)",
+  "payoff": "il saisit le poignet du fils Porsche qui le pointait du doigt et le fait reculer en public",
+  "callback": "« Papa dit que ta place, c'est à la casse » → « Ta gueule, ou je t'envoie à la casse » ; « logo de pauvre » → « Mon entretien coûte pas cher »",
+  "kicker": "« On rigolait, c'est tout. »"
+ },
+ "atelier_hooks": {
+  "options": [
+   {
+    "id": "A",
+    "mecanisme": "injustice",
+    "premiere_image": "plan large de la suite de maternité de luxe : le père BMW tient son nouveau-né au logo Honda rouge et le toise avec dégoût, la mère Audi dans le lit",
+    "replique": "C'est quoi, ça ?!",
+    "question": "que va faire ce père à ce bébé, et que deviendra l'enfant ?",
+    "payoff": "l'enfant rejeté fait plier le fils de riche à l'Académie"
+   },
+   {
+    "id": "B",
+    "mecanisme": "surprise_visuelle",
+    "premiere_image": "gros plan plongeant : un doigt de métal tapote un logo Honda rouge sur le front d'un nouveau-né chromé",
+    "replique": "C'est pas mon fils !",
+    "question": "pourquoi ce père renie-t-il son bébé ?",
+    "payoff": "le logo méprisé devient la force du héros"
+   },
+   {
+    "id": "C",
+    "mecanisme": "conflit_immediat",
+    "premiere_image": "très gros plan du père BMW qui hurle et postillonne sur le bébé qui pleure",
+    "replique": "Une Honda dans ma famille ?",
+    "question": "jusqu'où ira la cruauté du père ?",
+    "payoff": "Honda ne pleure plus et retourne les insultes"
+   }
+  ],
+  "choisi": "A",
+  "pourquoi": "hook de la source (reproduction fidèle) : le contexte de luxe, le bébé et le dégoût du père se comprennent en une image et une réplique ; B et C arrivent juste après, aux plans 2 et 3.",
+  "payoff_plan": 13
+ },
+ "texte_accroche": "Renié pour son logo.",
+ "resume": "À la maternité, le père BMW découvre que son nouveau-né porte un logo Honda : « C'est pas mon fils ! » Il hurle, la mère Audi détourne les yeux, dégoûtée. Trois ans plus tard, le grand frère BMW lui interdit les jouets dorés. Des années plus tard, son père le chasse de son bureau. Seul le grand-père Rolls-Royce le console : « T'as un moteur qui meurt jamais. » Devant le miroir, Honda arrête de pleurer. Premier jour à l'Académie Autobahn Elite : le fils Porsche l'humilie, Honda lui attrape le doigt et le menace ; le caïd recule, mains levées.",
+ "fin": "Le fils Porsche recule, mains levées, son sac par terre : « On rigolait, c'est tout. »",
+ "mecaniques_utilisees": [
+  "humiliation_injuste",
+  "renversement_statut",
+  "regle_du_monde",
+  "temoin_reaction"
+ ],
+ "plans": [
+  {
+   "n": 1,
+   "role": "accroche",
+   "duree": 6,
+   "garder": [
+    0.0,
+    2.0
+   ],
+   "lieu": "suite_maternite",
+   "lumiere": "nuit_lampe",
+   "cadrage": "PE",
+   "angle": "trois_quarts",
+   "camera": "travelling_avant",
+   "comprendre": "À la maternité, un père BMW tient son nouveau-né et le regarde avec horreur : le bébé porte un logo Honda.",
+   "focus": "le visage furieux du père BMW penché sur le bébé au logo Honda rouge",
+   "apport": "revelation",
+   "persos": [
+    {
+     "id": "bmw_pere",
+     "place": "debout à droite, à côté du lit",
+     "jeu": "tient le bébé emmailloté au creux du bras gauche, le toise de haut, sourcils froncés, bouche tordue de dégoût, index droit pointé vers le bébé"
+    },
+    {
+     "id": "audi_mere",
+     "place": "allongée dans le lit au premier plan à gauche, adossée aux oreillers",
+     "jeu": "bouche entrouverte, regarde son mari, inquiète, une main sur le ventre"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 001-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Dans les bras du père : un nouveau-né en métal chromé argenté emmailloté dans une couverture bleu ciel, logo Honda en H rouge vif en relief au milieu du front, endormi. Au fond, entre le lit et le père, un médecin en métal chromé en blouse blanche, logo Rolls-Royce à double R sur le front, tablette à la main, qui baisse les yeux sur son écran.",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "l'homme chromé au logo BMW baisse les yeux vers le bébé et recule la tête, écœuré"
+    },
+    {
+     "t": "3-6",
+     "action": "il écarte le bébé de son torse, le bras tendu"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-1.4",
+     "parle": "bmw_pere",
+     "emotion": "stupeur dégoûtée, voix qui monte",
+     "fonction": "attaque",
+     "texte": "C'est quoi, ça ?!",
+     "source": [
+      "r1"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    3.8
+   ],
+   "lieu": "suite_maternite",
+   "lumiere": "nuit_lampe",
+   "cadrage": "GP",
+   "angle": "plongee",
+   "camera": "fixe",
+   "comprendre": "Le père tapote du doigt le logo Honda sur le front du bébé : ce n'est pas son fils.",
+   "focus": "l'index métallique du père posé sur le logo Honda rouge du front du bébé",
+   "apport": "confrontation",
+   "persos": [
+    {
+     "id": "bmw_pere",
+     "place": "en haut à gauche de l'image, en amorce",
+     "jeu": "le bas de son visage bien visible en haut à gauche, bouche ouverte et tordue de mépris ; il tapote du bout de l'index le logo sur le front du bébé"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 003-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Au centre, net : un nouveau-né en métal chromé argenté emmailloté dans une couverture bleu ciel, logo Honda en H rouge vif en relief au milieu du front, les yeux fermés et la bouche fermée, calé contre le costume noir du père ; le H rouge est grand et parfaitement lisible.",
+   "continuite": "même suite de maternité, le père tient toujours le bébé dans le bras gauche",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "l'index de l'homme chromé tapote deux fois le logo rouge sur le front du bébé"
+    },
+    {
+     "t": "3-6",
+     "action": "le bébé plisse les yeux et grimace"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.2-1.6",
+     "parle": "bmw_pere",
+     "emotion": "colère, refus",
+     "fonction": "attaque",
+     "texte": "C'est pas mon fils !",
+     "source": [
+      "r2"
+     ]
+    },
+    {
+     "t": "1.8-3.2",
+     "parle": "bmw_pere",
+     "emotion": "mépris écœuré",
+     "fonction": "attaque",
+     "texte": "Regarde-moi ce logo de pauvre.",
+     "source": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    5.0
+   ],
+   "lieu": "suite_maternite",
+   "lumiere": "nuit_lampe",
+   "cadrage": "TGP",
+   "angle": "face",
+   "camera": "epaule",
+   "comprendre": "Fou de rage, le père hurle sur le bébé qui pleure : une Honda dans sa famille, c'est la honte.",
+   "focus": "la bouche hurlante du père et son index pointé sur le bébé qui pleure",
+   "apport": "escalade",
+   "persos": [
+    {
+     "id": "bmw_pere",
+     "place": "centre, son visage énorme remplit le haut de l'image",
+     "jeu": "hurle de face, gouttelettes de métal qui jaillissent de sa bouche, sourcils écrasés, index pointé vers le bébé en bas"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 005-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). En bas à droite, dans le creux de son bras : un nouveau-né en métal chromé argenté emmailloté dans une couverture bleu ciel, logo Honda en H rouge vif en relief au milieu du front, qui pleure bouche grande ouverte, une larme argentée sur la joue.",
+   "continuite": "même costume noir, le bébé dans le même bras",
+   "timeline": [
+    {
+     "t": "0-4",
+     "action": "l'homme chromé au logo BMW secoue la tête, l'index pointé vers le bébé qui pleure en gigotant"
+    },
+    {
+     "t": "4-6",
+     "action": "il se penche vers le bébé, épaules levées de rage"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.2-2.3",
+     "parle": "bmw_pere",
+     "emotion": "incrédule, furieux",
+     "fonction": "attaque",
+     "texte": "Une putain de Honda dans ma famille ?",
+     "source": [
+      "r4",
+      "r5"
+     ]
+    },
+    {
+     "t": "2.6-4.5",
+     "parle": "bmw_pere",
+     "emotion": "hurlé, postillonne",
+     "fonction": "attaque",
+     "texte": "Cette camelote va ruiner notre héritage !",
+     "source": [
+      "r7"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    4.9
+   ],
+   "lieu": "suite_maternite",
+   "lumiere": "nuit_lampe",
+   "cadrage": "GP",
+   "angle": "trois_quarts",
+   "camera": "fixe",
+   "comprendre": "La mère Audi, dans son lit, détourne les yeux du bébé avec dégoût : elle non plus n'en veut pas.",
+   "focus": "le regard en coin, dégoûté, de la mère vers le bébé hors champ",
+   "apport": "reaction",
+   "persos": [
+    {
+     "id": "audi_mere",
+     "place": "centre, adossée aux oreillers de satin",
+     "jeu": "tête de trois quarts, main posée sur la poitrine, nez plissé, lèvres retroussées de dégoût, regard en coin vers la droite hors champ, bouche bien visible"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 006-a.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Personne d'autre dans le cadre : le bébé est hors champ à droite.",
+   "timeline": [
+    {
+     "t": "0-2",
+     "action": "la femme chromée au logo Audi plisse le nez, écœurée, la main sur la poitrine"
+    },
+    {
+     "t": "2-6",
+     "action": "elle détourne lentement la tête vers la fenêtre"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.5-2.0",
+     "parle": "audi_mere",
+     "emotion": "dégoût froid",
+     "fonction": "attaque",
+     "texte": "Éloigne cette horreur de moi.",
+     "source": [
+      "r8"
+     ]
+    },
+    {
+     "t": "2.3-4.3",
+     "parle": "audi_mere",
+     "emotion": "snob, méprisante, sèche",
+     "fonction": "attaque",
+     "texte": "J'élèverai pas un modèle d'entrée de gamme.",
+     "source": [
+      "r9"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    5.1
+   ],
+   "lieu": "salle_de_jeux",
+   "lumiere": "jour",
+   "cadrage": "PE",
+   "angle": "trois_quarts",
+   "camera": "fixe",
+   "comprendre": "Trois ans plus tard, dans la salle de jeux, le grand frère BMW interdit au petit Honda de toucher aux jouets dorés.",
+   "focus": "le grand frère BMW qui pointe le doigt sur le petit Honda assis par terre",
+   "apport": "escalade",
+   "persos": [
+    {
+     "id": "bmw_frere",
+     "place": "debout à gauche, derrière le circuit doré",
+     "jeu": "penché en avant, index pointé vers le petit Honda, rictus moqueur"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 007-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Assis par terre à droite, recroquevillé : le petit Honda à 3 ans : petit garçon en métal chromé argenté, logo Honda en H rouge vif sur le front, sweat à capuche gris, jean, pieds nus, qui serre un cube en or contre lui, tête baissée. Au centre, assis sur le tapis : un petit garçon de 3 ans en métal chromé, logo Audi à quatre anneaux sur le front, pull crème à rayures bleu marine, qui rit. Entre eux, le château de cubes en or et le circuit doré.",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "le petit garçon chromé au logo BMW avance d'un pas, le doigt pointé"
+    },
+    {
+     "t": "3-6",
+     "action": "le petit au pull rayé éclate de rire, le petit Honda serre son cube contre lui"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-2.1",
+     "parle": "bmw_frere",
+     "emotion": "méchant, capricieux",
+     "fonction": "attaque",
+     "texte": "Touche pas à nos jouets, Honda.",
+     "source": [
+      "r11"
+     ]
+    },
+    {
+     "t": "2.4-4.5",
+     "parle": "bmw_frere",
+     "emotion": "cruel, ravi",
+     "fonction": "attaque",
+     "texte": "Papa dit que ta place, c'est la casse.",
+     "source": [
+      "r12"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    2.2
+   ],
+   "lieu": "salle_de_jeux",
+   "lumiere": "jour",
+   "cadrage": "GP",
+   "angle": "profil",
+   "camera": "travelling_avant",
+   "comprendre": "Le petit Honda pleure en silence, son cube en or serré contre lui.",
+   "focus": "les larmes argentées sur la joue du petit Honda",
+   "apport": "reaction",
+   "persos": [
+    {
+     "id": "bmw_frere",
+     "place": "arrière-plan, flou",
+     "jeu": "blazer bleu marine et jambes flous au fond, immobile"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 008-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Au premier plan, net, en gros plan : le petit Honda à 3 ans : petit garçon en métal chromé argenté, logo Honda en H rouge vif sur le front, sweat à capuche gris, jean, pieds nus, assis par terre genoux repliés, qui pleure en silence, larmes argentées qui coulent, cube en or serré dans les mains.",
+   "continuite": "même salle de jeux, même cube en or dans ses mains",
+   "muet": "aucune parole : le chagrin silencieux d'un enfant de 3 ans suffit après l'insulte",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "le petit garçon au H rouge baisse la tête, ses épaules tremblent"
+    },
+    {
+     "t": "3-6",
+     "action": "une larme argentée coule jusqu'à son menton"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "role": "developpement",
+   "duree": 10,
+   "garder": [
+    0.0,
+    6.7
+   ],
+   "lieu": "bureau_pere",
+   "lumiere": "nuit_lampe",
+   "cadrage": "PM",
+   "angle": "trois_quarts",
+   "camera": "fixe",
+   "comprendre": "Des années plus tard, le père, assis à son bureau, humilie Honda debout devant lui et le chasse.",
+   "focus": "le père qui frappe le bureau du poing et Honda, tête basse, debout à côté",
+   "apport": "confrontation",
+   "persos": [
+    {
+     "id": "bmw_pere",
+     "place": "assis au bureau à gauche, dans le cercle de lumière de la lampe",
+     "jeu": "penché sur ses contrats, poing serré sur le bureau, tête tournée vers Honda, bouche ouverte de colère"
+    },
+    {
+     "id": "honda",
+     "tenue": "sweat",
+     "place": "debout à droite du bureau, de trois quarts",
+     "jeu": "tête baissée, mains dans la poche du sweat, épaules rentrées, yeux brillants de larmes"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 009.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Contrats et stylo plume sur l'acajou ; la lampe de banquier éclaire le visage du père, Honda est à moitié dans la pénombre.",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "l'homme chromé au logo BMW frappe le bureau du poing"
+    },
+    {
+     "t": "3-5",
+     "action": "il pointe l'index vers le garçon au H rouge"
+    },
+    {
+     "t": "5-7",
+     "action": "il pousse du doigt le front du garçon, qui recule d'un pas"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-2.4",
+     "parle": "bmw_pere",
+     "emotion": "hurlé, haineux",
+     "fonction": "attaque",
+     "texte": "Tu seras jamais l'un des nôtres !",
+     "source": [
+      "r13"
+     ]
+    },
+    {
+     "t": "2.6-4.5",
+     "parle": "bmw_pere",
+     "emotion": "mépris hurlé",
+     "fonction": "attaque",
+     "texte": "T'es une erreur bas de gamme !",
+     "source": [
+      "r14"
+     ]
+    },
+    {
+     "t": "4.8-6.1",
+     "parle": "bmw_pere",
+     "emotion": "rage, ordre",
+     "fonction": "menace",
+     "texte": "Dégage de ma vue !",
+     "source": [
+      "r15"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    4.3
+   ],
+   "lieu": "bibliotheque_cheminee",
+   "lumiere": "nuit_lampe",
+   "cadrage": "PA",
+   "angle": "trois_quarts",
+   "camera": "travelling_avant",
+   "comprendre": "Devant la cheminée, le grand-père Rolls-Royce serre Honda en larmes contre lui : enfin quelqu'un le défend.",
+   "focus": "la grande main ridée du grand-père posée dans le dos de Honda qui pleure",
+   "apport": "action",
+   "persos": [
+    {
+     "id": "rolls_papy",
+     "place": "à gauche, penché, un genou fléchi",
+     "jeu": "serre Honda contre son flanc, une main sur son épaule, l'autre dans son dos, regard dur tourné vers la porte"
+    },
+    {
+     "id": "honda",
+     "tenue": "sweat",
+     "place": "à droite, blotti contre le grand-père",
+     "jeu": "joue contre la veste du grand-père, pleure, larmes argentées"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 010-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Derrière eux, le grand feu de la cheminée de pierre éclaire le métal en orangé.",
+   "continuite": "Honda porte le même sweat bleu marine qu'au bureau",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "le vieil homme au logo Rolls-Royce attire le garçon contre lui"
+    },
+    {
+     "t": "3-6",
+     "action": "il lui frotte doucement le dos"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-2.4",
+     "parle": "rolls_papy",
+     "emotion": "calme et ferme",
+     "fonction": "riposte",
+     "texte": "Écoute pas cette ordure arrogante, mon grand.",
+     "source": [
+      "r16"
+     ]
+    },
+    {
+     "t": "2.7-3.7",
+     "parle": "rolls_papy",
+     "emotion": "doux, plein de mépris pour le père",
+     "fonction": "riposte",
+     "texte": "Laisse-le gueuler.",
+     "source": [
+      "r17"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "role": "retournement",
+   "duree": 10,
+   "garder": [
+    0.0,
+    6.5
+   ],
+   "lieu": "bibliotheque_cheminee",
+   "lumiere": "nuit_lampe",
+   "cadrage": "GP",
+   "angle": "trois_quarts",
+   "camera": "fixe",
+   "comprendre": "Joue contre le crâne de Honda, le grand-père lui dit sa vraie force : il est fiable, son moteur ne lâche jamais.",
+   "focus": "la joue du grand-père contre le crâne de Honda, puis Honda qui relève les yeux vers lui",
+   "apport": "revelation",
+   "persos": [
+    {
+     "id": "rolls_papy",
+     "place": "à gauche, visage de trois quarts",
+     "jeu": "tête penchée, joue contre le crâne de Honda, main posée sur sa tête, yeux mi-clos"
+    },
+    {
+     "id": "honda",
+     "tenue": "sweat",
+     "place": "à droite, plus bas",
+     "jeu": "joue humide de larmes argentées, yeux baissés"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 011-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Le logo Rolls-Royce et le H rouge sont tous les deux nets et lisibles, l'un au-dessus de l'autre.",
+   "timeline": [
+    {
+     "t": "0-4",
+     "action": "le vieil homme garde sa joue contre le crâne du garçon, la main sur sa tête"
+    },
+    {
+     "t": "4-6",
+     "action": "le garçon au H rouge relève lentement les yeux vers lui, ses larmes s'arrêtent"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-2.0",
+     "parle": "rolls_papy",
+     "emotion": "tendre, presque un murmure",
+     "fonction": "revelation",
+     "texte": "T'as pas leur logo de luxe…",
+     "source": [
+      "r18"
+     ]
+    },
+    {
+     "t": "2.2-4.2",
+     "parle": "rolls_papy",
+     "emotion": "tendre, fier",
+     "fonction": "revelation",
+     "texte": "mais t'as un moteur qui meurt jamais.",
+     "source": [
+      "r19"
+     ]
+    },
+    {
+     "t": "4.5-5.9",
+     "parle": "rolls_papy",
+     "emotion": "ferme, grave",
+     "fonction": "riposte",
+     "texte": "T'es fiable. Pas comme eux.",
+     "source": [
+      "r20"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "role": "developpement",
+   "duree": 10,
+   "garder": [
+    0.0,
+    6.2
+   ],
+   "lieu": "bibliotheque_cheminee",
+   "lumiere": "nuit_lampe",
+   "cadrage": "AMORCE",
+   "angle": "face",
+   "camera": "travelling_avant",
+   "comprendre": "Devant le grand miroir, Honda essuie ses larmes et décide de ne plus jamais pleurer.",
+   "focus": "le reflet de Honda dans le miroir doré, son regard qui se durcit",
+   "apport": "decision",
+   "persos": [
+    {
+     "id": "honda",
+     "tenue": "sweat",
+     "place": "de dos, flou, au premier plan à droite ; son reflet net et de face au centre du miroir",
+     "jeu": "dans le reflet : visage encore humide, mâchoire serrée, regard dur droit dans les yeux, bouche bien visible"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 012-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Le bas du cadre doré mouluré du miroir traverse le bas de l'image ; derrière le reflet, la bibliothèque et deux abat-jour allumés.",
+   "continuite": "même soir, même sweat bleu marine, même âge qu'aux plans précédents",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "le garçon au H rouge s'essuie la joue du dos de la main"
+    },
+    {
+     "t": "3-6",
+     "action": "il serre la mâchoire et fixe son reflet droit dans les yeux"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-1.2",
+     "parle": "honda",
+     "emotion": "voix basse, calme",
+     "fonction": "decision",
+     "texte": "Il a raison.",
+     "source": [
+      "r21"
+     ]
+    },
+    {
+     "t": "1.5-2.7",
+     "parle": "honda",
+     "emotion": "froid, déterminé",
+     "fonction": "decision",
+     "texte": "J'ai fini de pleurer.",
+     "source": [
+      "r22"
+     ]
+    },
+    {
+     "t": "3.0-5.6",
+     "parle": "honda",
+     "emotion": "menace sourde, détache les mots",
+     "fonction": "promesse",
+     "texte": "Ces bourges vont voir ce qu'est un vrai moteur.",
+     "source": [
+      "r23",
+      "r24"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    3.4
+   ],
+   "lieu": "cour_academie",
+   "lumiere": "jour",
+   "cadrage": "PE",
+   "angle": "face",
+   "camera": "fixe",
+   "comprendre": "Honda, en uniforme, entre à l'Académie Autobahn Elite, l'école des voitures de luxe.",
+   "focus": "Honda qui marche vers la caméra, sac sur l'épaule, devant le portail gravé",
+   "apport": "transition",
+   "persos": [
+    {
+     "id": "honda",
+     "place": "centre, avance vers la caméra",
+     "jeu": "marche d'un pas décidé, main crispée sur la bretelle du sac, mâchoire serrée, regard droit"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 013-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Derrière lui, au-dessus du portail, l'inscription gravée est nette et lisible. Au fond, des élèves chromés en uniforme le dévisagent.",
+   "texte_decor": "« AUTOBAHN ELITE ACADEMY » gravé en grosses lettres au-dessus du portail",
+   "continuite": "changement de tenue : il porte maintenant l'uniforme de l'Académie, plus le sweat",
+   "timeline": [
+    {
+     "t": "0-6",
+     "action": "le garçon au H rouge marche vers la caméra d'un pas décidé"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-1.5",
+     "parle": "honda",
+     "emotion": "las, sarcastique",
+     "fonction": "reaction",
+     "texte": "Premier jour en enfer.",
+     "source": [
+      "r25"
+     ]
+    },
+    {
+     "t": "1.8-2.8",
+     "parle": "honda",
+     "emotion": "souffle, déterminé",
+     "fonction": "decision",
+     "texte": "Qu'on en finisse.",
+     "source": [
+      "r26"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "role": "developpement",
+   "duree": 6,
+   "garder": [
+    0.0,
+    5.3
+   ],
+   "lieu": "salle_de_classe",
+   "lumiere": "jour",
+   "cadrage": "PM",
+   "angle": "trois_quarts",
+   "camera": "fixe",
+   "comprendre": "En classe, le fils Porsche repère Honda, le pointe du doigt sous les rires et le traite de pauvre.",
+   "focus": "l'index du fils Porsche pointé à quelques centimètres du visage de Honda",
+   "apport": "escalade",
+   "persos": [
+    {
+     "id": "porsche",
+     "place": "à gauche, de trois quarts, bouche visible",
+     "jeu": "bras tendu, index pointé vers le visage de Honda, sourire méprisant, sourcils levés"
+    },
+    {
+     "id": "honda",
+     "place": "à droite, de trois quarts",
+     "jeu": "ne bouge pas, regard baissé sur le doigt pointé, mâchoire serrée, bouche fermée"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 017-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Derrière eux : une fille chromée aux longs cheveux de métal blond argenté et un garçon chromé, tous deux avec l'étoile Mercedes sur le front et le même uniforme, qui se cachent la bouche pour rire.",
+   "son": "rires moqueurs d'élèves",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "le garçon au blason Porsche tend le bras et pointe le doigt vers le garçon au H rouge"
+    },
+    {
+     "t": "3-6",
+     "action": "les élèves derrière se plient de rire"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-1.5",
+     "parle": "porsche",
+     "emotion": "excité, moqueur",
+     "fonction": "attaque",
+     "texte": "Regardez, une Honda !",
+     "source": [
+      "r27",
+      "r28"
+     ]
+    },
+    {
+     "t": "1.8-3.6",
+     "parle": "porsche",
+     "emotion": "moqueur, ricanant",
+     "fonction": "attaque",
+     "texte": "Frérot, la supérette, c'est pas ici.",
+     "source": [
+      "r29"
+     ]
+    },
+    {
+     "t": "3.9-4.7",
+     "parle": "porsche",
+     "emotion": "mépris craché",
+     "fonction": "attaque",
+     "texte": "Sale pauvre.",
+     "source": [
+      "r30"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "role": "climax",
+   "duree": 10,
+   "garder": [
+    0.0,
+    8.2
+   ],
+   "lieu": "salle_de_classe",
+   "lumiere": "jour",
+   "cadrage": "AMORCE",
+   "angle": "trois_quarts",
+   "camera": "travelling_avant",
+   "comprendre": "Honda saisit le poignet du fils Porsche, abaisse son bras pointé et le menace en face : le rapport de force s'inverse.",
+   "focus": "la main de Honda refermée sur le poignet du fils Porsche, et le visage glacial de Honda",
+   "apport": "confrontation",
+   "persos": [
+    {
+     "id": "porsche",
+     "place": "premier plan à gauche, de trois quarts, net",
+     "jeu": "bouche ouverte, yeux écarquillés de surprise, son bras tendu bloqué au poignet par la main de Honda, figé"
+    },
+    {
+     "id": "honda",
+     "place": "à droite, face à lui, visage de trois quarts bien visible",
+     "jeu": "tient fermement le poignet du garçon Porsche et abaisse son bras, regard glacial planté dans ses yeux"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 018-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Derrière eux, une élève Mercedes aux cheveux blond argenté regarde, bouche ouverte, figée.",
+   "continuite": "même salle de classe, mêmes élèves que le plan précédent",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "le garçon au H rouge saisit le poignet du bras pointé du garçon au blason Porsche"
+    },
+    {
+     "t": "3-8",
+     "action": "il abaisse lentement ce bras, le garçon Porsche se fige"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-2.6",
+     "parle": "honda",
+     "emotion": "menace froide, voix basse",
+     "fonction": "menace",
+     "texte": "Ta gueule, ou je t'envoie à la casse.",
+     "source": [
+      "r31"
+     ]
+    },
+    {
+     "t": "2.9-4.3",
+     "parle": "honda",
+     "emotion": "calme, glacial",
+     "fonction": "riposte",
+     "texte": "Mon entretien coûte pas cher…",
+     "source": [
+      "r32"
+     ]
+    },
+    {
+     "t": "4.6-7.6",
+     "parle": "honda",
+     "emotion": "menaçant, détache chaque mot",
+     "fonction": "menace",
+     "texte": "mais ma patience pour tes conneries, elle est à zéro.",
+     "source": [
+      "r33"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "role": "fin",
+   "duree": 6,
+   "garder": [
+    0.0,
+    5.9
+   ],
+   "lieu": "salle_de_classe",
+   "lumiere": "jour",
+   "cadrage": "PE",
+   "angle": "face",
+   "camera": "fixe",
+   "comprendre": "Le sac du fils Porsche gît par terre, ses copies éparpillées ; il recule les mains levées et ravale tout.",
+   "focus": "le fils Porsche qui recule les mains levées, son sac et ses copies par terre",
+   "apport": "consequence",
+   "persos": [
+    {
+     "id": "porsche",
+     "place": "centre, devant le tableau noir",
+     "jeu": "recule d'un pas, deux mains levées paumes en avant, sourire forcé et paniqué"
+    },
+    {
+     "id": "honda",
+     "place": "premier plan à droite, de dos, flou",
+     "jeu": "immobile, épaules carrées, bouche fermée"
+    }
+   ],
+   "detail_image": "Composition calquée sur l'image de référence jointe « 019-b.jpg » (cadrage, angle et placement seulement ; les visages viennent des portraits). Au sol devant lui : son sac en cuir renversé, une tablette et des copies éparpillées sur le parquet, un peu de poussière qui retombe. Derrière : une fille chromée aux longs cheveux de métal blond argenté et un garçon chromé, tous deux avec l'étoile Mercedes sur le front et le même uniforme, figés, une main sur la poitrine.",
+   "continuite": "même salle de classe que les plans 12 et 13 ; le sac du garçon Porsche est maintenant par terre, ses copies éparpillées",
+   "timeline": [
+    {
+     "t": "0-3",
+     "action": "le garçon au blason Porsche recule d'un pas, les mains levées"
+    },
+    {
+     "t": "3-6",
+     "action": "il lâche un petit rire nerveux et baisse lentement les mains"
+    }
+   ],
+   "dialogues": [
+    {
+     "t": "0.3-1.5",
+     "parle": "porsche",
+     "emotion": "panique, rétropédale",
+     "fonction": "reaction",
+     "texte": "Wow, calme-toi, frérot.",
+     "source": [
+      "r34"
+     ]
+    },
+    {
+     "t": "1.8-3.8",
+     "parle": "porsche",
+     "emotion": "nerveux, voix qui grimpe",
+     "fonction": "reaction",
+     "texte": "T'es pas obligé de faire le psychopathe.",
+     "source": [
+      "r35"
+     ]
+    },
+    {
+     "t": "4.1-5.3",
+     "parle": "porsche",
+     "emotion": "rire jaune",
+     "fonction": "mensonge",
+     "texte": "On rigolait, c'est tout.",
+     "source": [
+      "r36"
+     ]
+    }
+   ]
+  }
+ ],
+ "titre_couverture": "Rejeté pour son logo",
+ "legende": "Son père BMW l'a renié à la naissance… parce qu'il est né Honda 🚗💔 #honda #bmw",
+ "hashtags": [
+  "#honda",
+  "#bmw",
+  "#voiture",
+  "#drame",
+  "#ia"
+ ],
+ "commentaire_epingle": "Partie 2 : Honda contre son père BMW ? 🔧 Oui / 🏁 Il doit d'abord régler l'Académie",
+ "hooks_alternatifs": [
+  "C'est pas mon fils ! Regarde-moi ce logo de pauvre.",
+  "Une Honda dans MA famille ?",
+  "Son père l'a renié pour son logo. Dix ans plus tard…"
+ ],
+ "choix_creatifs": {
+  "reproduction_fidele": "Demande explicite de l'utilisateur (2026-12-17) : reproduire la vidéo 7651705196229250336 plan par plan, mêmes marques et mêmes rôles. Les préférences de rythme du studio (clashs, ping-pong, retournement avant 35 s) cèdent devant la structure de la source.",
+  "monologues": "Le père parle seul aux plans 1 à 3, le grand-père aux plans 8-9, Porsche aux plans 12 et 14 : c'est la structure de la source (insultes en rafale, pas d'échange).",
+  "clashs_pingpong": "La source n'a aucun échange attaque → riposte avant le climax : le héros encaisse en silence jusqu'au plan 13. Ajouter des ripostes changerait le personnage.",
+  "personnages_6": "Limite technique de 6 personnages : bébé Honda, Honda à 3 ans, petit frère Audi, médecin Rolls-Royce et élèves Mercedes sont des figurants décrits dans detail_image (fiches dans REPRODUCTION.md).",
+  "honda_un_seul_age": "La source montre Honda enfant (~10 ans, bureau et câlin) puis ado (~14 ans, miroir et école) dans le même sweat. Fusionnés en un seul Honda de 13 ans pour tenir dans 6 personnages et garder un visage stable sur 8 plans.",
+  "repliques_reattribuees": "« Regardez » (élève Mercedes dans la source) et « Calme-toi… on rigolait » (élève Mercedes dans la source) passent au fils Porsche : 2 voix d'élèves en moins, et c'est le caïd lui-même qui recule après s'être fait attraper le doigt.",
+  "jurons": "Règle de conformité du studio (2 mots orange max, aucun au plan 1) : « putain » au plan 3 et « ta gueule » au plan 13. Les autres jurons de la source deviennent de l'argot non listé (camelote, ordure, gueuler, bourges, conneries, sale pauvre).",
+  "cameras": "3 mouvements seulement (fixe, travelling avant, épaule) : la source est presque entièrement en plans fixes et Grok gère mieux une caméra simple.",
+  "moteur_sature": "revanche_humiliation est saturé dans bible/editorial.json, mais c'est le moteur de la vidéo reproduite (demande de l'utilisateur).",
+  "question_milieu": "Pas de question à l'écran au milieu : la source n'en a pas et l'utilisateur veut un montage sobre.",
+  "fusion_plans_15_17": "Plans source 15, 16 et 17 (repérage, réaction muette, moquerie) fusionnés en un plan 12 pour tenir 70 s.",
+  "mere_rejette": "La consigne de l'utilisateur décrivait une mère Audi qui soutient son fils ; la vidéo montre l'inverse (S6 : c'est elle qui dit « Get that disgusting thing away from me ») et c'est un vieil homme Rolls-Royce qui console (S10-S11). L'épisode suit la vidéo (priorité fidélité) : la mère rejette, le grand-père Rolls-Royce soutient.",
+  "conformite_marques_enfants": "Écarts assumés à bible/conformite.json, imposés par la reproduction demandée : vraies marques et vrais logos automobiles (risque de réclamation de marque ou de refus de ChatGPT de dessiner un logo), bébé et enfants dans des scènes d'humiliation verbale. Pas de violence montrée : Honda bloque un poignet, personne n'est frappé.",
+  "rendu_realiste": "Rendu 3D réaliste métallique au lieu du 3D cartoon par défaut : identité visuelle de la source, demandée par l'utilisateur (matériaux métalliques réalistes, rendu cinématographique).",
+  "poussee_front": "Plan 7 : le père pousse le front de Honda du doigt comme dans la source (31 s) ; geste simple gardé malgré la remarque du Script Doctor.",
+  "fin_sur_porsche": "Plan 14 : la dernière image reste le caïd qui recule (comme la source) ; pas de témoin admiratif ajouté.",
+  "garder_previsionnel": "Les fenêtres garder sont une prévision (≈3,4 mots/s). monter.py coupe exactement à ces fenêtres : les recaler sur les vrais clips Grok (ou les retirer pour laisser la coupe automatique) avant /monter."
+ }
+}

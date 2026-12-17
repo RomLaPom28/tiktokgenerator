@@ -1,0 +1,1489 @@
+{
+  "langue": "en",
+  "phrases": [
+    {
+      "debut": 0.0,
+      "fin": 1.12,
+      "texte": "What the fuck is this?"
+    },
+    {
+      "debut": 2.26,
+      "fin": 3.3,
+      "texte": "This is not my son."
+    },
+    {
+      "debut": 3.54,
+      "fin": 4.76,
+      "texte": "Look at this cheap logo."
+    },
+    {
+      "debut": 5.04,
+      "fin": 6.0,
+      "texte": "A fucking Honda?"
+    },
+    {
+      "debut": 6.36,
+      "fin": 7.48,
+      "texte": "In my family?"
+    },
+    {
+      "debut": 8.28,
+      "fin": 9.7,
+      "texte": "Are you shitting me right now?"
+    },
+    {
+      "debut": 10.12,
+      "fin": 12.42,
+      "texte": "This garbage is gonna ruin our entire legacy!"
+    },
+    {
+      "debut": 13.14,
+      "fin": 15.32,
+      "texte": "Get that disgusting thing away from me."
+    },
+    {
+      "debut": 15.64,
+      "fin": 18.52,
+      "texte": "I refuse to raise a budget class peasant."
+    },
+    {
+      "debut": 18.86,
+      "fin": 20.3,
+      "texte": "It makes me sick to look at him."
+    },
+    {
+      "debut": 20.56,
+      "fin": 21.86,
+      "texte": "Don't touch our toys, Honda."
+    },
+    {
+      "debut": 22.28,
+      "fin": 24.9,
+      "texte": "Dad says you belong in a fucking scrap yard."
+    },
+    {
+      "debut": 25.2,
+      "fin": 27.1,
+      "texte": "You will never be one of us!"
+    },
+    {
+      "debut": 27.92,
+      "fin": 30.32,
+      "texte": "You are a cheap, worthless mistake!"
+    },
+    {
+      "debut": 30.78,
+      "fin": 32.2,
+      "texte": "Get the fuck out of my sight!"
+    },
+    {
+      "debut": 32.74,
+      "fin": 35.12,
+      "texte": "Don't listen to that arrogant bastard, my boy."
+    },
+    {
+      "debut": 35.72,
+      "fin": 36.42,
+      "texte": "Let him yell."
+    },
+    {
+      "debut": 36.82,
+      "fin": 38.66,
+      "texte": "You might not have their luxury badge,"
+    },
+    {
+      "debut": 39.22,
+      "fin": 40.68,
+      "texte": "but you have an engine never dies."
+    },
+    {
+      "debut": 41.64,
+      "fin": 44.16,
+      "texte": "You are reliable, all of these pretentious fucks."
+    },
+    {
+      "debut": 44.36,
+      "fin": 44.96,
+      "texte": "He is right."
+    },
+    {
+      "debut": 45.64,
+      "fin": 46.6,
+      "texte": "I am done crying."
+    },
+    {
+      "debut": 47.36,
+      "fin": 49.46,
+      "texte": "It is time to show these rich assholes"
+    },
+    {
+      "debut": 49.46,
+      "fin": 50.96,
+      "texte": "what a real engine looks like."
+    },
+    {
+      "debut": 51.12,
+      "fin": 52.6,
+      "texte": "Okay, first day of hell."
+    },
+    {
+      "debut": 53.36,
+      "fin": 54.92,
+      "texte": "Let's get this shit over with."
+    },
+    {
+      "debut": 55.62,
+      "fin": 56.88,
+      "texte": "Holy shit, look!"
+    },
+    {
+      "debut": 57.4,
+      "fin": 58.58,
+      "texte": "Is that a fucking Honda?"
+    },
+    {
+      "debut": 59.28,
+      "fin": 61.52,
+      "texte": "Bro, did you get lost on your way to the grocery store?"
+    },
+    {
+      "debut": 61.94,
+      "fin": 62.96,
+      "texte": "Fucking peasant."
+    },
+    {
+      "debut": 63.56,
+      "fin": 66.08,
+      "texte": "Shut the fuck up before I total your expensive ass."
+    },
+    {
+      "debut": 66.5,
+      "fin": 67.78,
+      "texte": "My maintenance costs are low,"
+    },
+    {
+      "debut": 68.1,
+      "fin": 70.18,
+      "texte": "but my tolerance for your bullshit is zero."
+    },
+    {
+      "debut": 70.9,
+      "fin": 72.2,
+      "texte": "Whoa, bro, chill."
+    },
+    {
+      "debut": 72.78,
+      "fin": 73.92,
+      "texte": "You don't have to be so psycho."
+    },
+    {
+      "debut": 74.42,
+      "fin": 75.54,
+      "texte": "We were just joking around."
+    }
+  ],
+  "mots": [
+    {
+      "debut": 0.0,
+      "fin": 0.24,
+      "mot": "What",
+      "p": 0.46
+    },
+    {
+      "debut": 0.24,
+      "fin": 0.42,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 0.42,
+      "fin": 0.72,
+      "mot": "fuck",
+      "p": 0.85
+    },
+    {
+      "debut": 0.72,
+      "fin": 0.88,
+      "mot": "is",
+      "p": 0.99
+    },
+    {
+      "debut": 0.88,
+      "fin": 1.12,
+      "mot": "this?",
+      "p": 0.99
+    },
+    {
+      "debut": 2.26,
+      "fin": 2.5,
+      "mot": "This",
+      "p": 0.88
+    },
+    {
+      "debut": 2.5,
+      "fin": 2.62,
+      "mot": "is",
+      "p": 0.99
+    },
+    {
+      "debut": 2.62,
+      "fin": 2.82,
+      "mot": "not",
+      "p": 0.99
+    },
+    {
+      "debut": 2.82,
+      "fin": 3.0,
+      "mot": "my",
+      "p": 1.0
+    },
+    {
+      "debut": 3.0,
+      "fin": 3.3,
+      "mot": "son.",
+      "p": 1.0
+    },
+    {
+      "debut": 3.54,
+      "fin": 3.74,
+      "mot": "Look",
+      "p": 0.99
+    },
+    {
+      "debut": 3.74,
+      "fin": 3.88,
+      "mot": "at",
+      "p": 1.0
+    },
+    {
+      "debut": 3.88,
+      "fin": 4.06,
+      "mot": "this",
+      "p": 1.0
+    },
+    {
+      "debut": 4.06,
+      "fin": 4.34,
+      "mot": "cheap",
+      "p": 0.97
+    },
+    {
+      "debut": 4.34,
+      "fin": 4.76,
+      "mot": "logo.",
+      "p": 0.99
+    },
+    {
+      "debut": 5.04,
+      "fin": 5.08,
+      "mot": "A",
+      "p": 0.92
+    },
+    {
+      "debut": 5.08,
+      "fin": 5.5,
+      "mot": "fucking",
+      "p": 0.93
+    },
+    {
+      "debut": 5.5,
+      "fin": 6.0,
+      "mot": "Honda?",
+      "p": 0.92
+    },
+    {
+      "debut": 6.36,
+      "fin": 6.82,
+      "mot": "In",
+      "p": 0.98
+    },
+    {
+      "debut": 6.82,
+      "fin": 7.04,
+      "mot": "my",
+      "p": 0.99
+    },
+    {
+      "debut": 7.04,
+      "fin": 7.48,
+      "mot": "family?",
+      "p": 1.0
+    },
+    {
+      "debut": 8.28,
+      "fin": 8.54,
+      "mot": "Are",
+      "p": 0.98
+    },
+    {
+      "debut": 8.54,
+      "fin": 8.68,
+      "mot": "you",
+      "p": 1.0
+    },
+    {
+      "debut": 8.68,
+      "fin": 9.04,
+      "mot": "shitting",
+      "p": 0.98
+    },
+    {
+      "debut": 9.04,
+      "fin": 9.26,
+      "mot": "me",
+      "p": 1.0
+    },
+    {
+      "debut": 9.26,
+      "fin": 9.44,
+      "mot": "right",
+      "p": 0.99
+    },
+    {
+      "debut": 9.44,
+      "fin": 9.7,
+      "mot": "now?",
+      "p": 1.0
+    },
+    {
+      "debut": 10.12,
+      "fin": 10.46,
+      "mot": "This",
+      "p": 0.99
+    },
+    {
+      "debut": 10.46,
+      "fin": 10.8,
+      "mot": "garbage",
+      "p": 0.99
+    },
+    {
+      "debut": 10.8,
+      "fin": 11.02,
+      "mot": "is",
+      "p": 0.99
+    },
+    {
+      "debut": 11.02,
+      "fin": 11.14,
+      "mot": "gonna",
+      "p": 0.64
+    },
+    {
+      "debut": 11.14,
+      "fin": 11.4,
+      "mot": "ruin",
+      "p": 1.0
+    },
+    {
+      "debut": 11.4,
+      "fin": 11.56,
+      "mot": "our",
+      "p": 1.0
+    },
+    {
+      "debut": 11.56,
+      "fin": 11.88,
+      "mot": "entire",
+      "p": 1.0
+    },
+    {
+      "debut": 11.88,
+      "fin": 12.42,
+      "mot": "legacy!",
+      "p": 0.99
+    },
+    {
+      "debut": 13.14,
+      "fin": 13.6,
+      "mot": "Get",
+      "p": 0.84
+    },
+    {
+      "debut": 13.6,
+      "fin": 13.8,
+      "mot": "that",
+      "p": 1.0
+    },
+    {
+      "debut": 13.8,
+      "fin": 14.34,
+      "mot": "disgusting",
+      "p": 1.0
+    },
+    {
+      "debut": 14.34,
+      "fin": 14.62,
+      "mot": "thing",
+      "p": 1.0
+    },
+    {
+      "debut": 14.62,
+      "fin": 14.88,
+      "mot": "away",
+      "p": 1.0
+    },
+    {
+      "debut": 14.88,
+      "fin": 15.1,
+      "mot": "from",
+      "p": 1.0
+    },
+    {
+      "debut": 15.1,
+      "fin": 15.32,
+      "mot": "me.",
+      "p": 1.0
+    },
+    {
+      "debut": 15.64,
+      "fin": 16.12,
+      "mot": "I",
+      "p": 0.99
+    },
+    {
+      "debut": 16.12,
+      "fin": 16.5,
+      "mot": "refuse",
+      "p": 0.98
+    },
+    {
+      "debut": 16.5,
+      "fin": 16.82,
+      "mot": "to",
+      "p": 1.0
+    },
+    {
+      "debut": 16.82,
+      "fin": 17.02,
+      "mot": "raise",
+      "p": 1.0
+    },
+    {
+      "debut": 17.02,
+      "fin": 17.14,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 17.14,
+      "fin": 17.5,
+      "mot": "budget",
+      "p": 0.99
+    },
+    {
+      "debut": 17.5,
+      "fin": 17.88,
+      "mot": "class",
+      "p": 0.63
+    },
+    {
+      "debut": 17.88,
+      "fin": 18.52,
+      "mot": "peasant.",
+      "p": 0.99
+    },
+    {
+      "debut": 18.86,
+      "fin": 19.02,
+      "mot": "It",
+      "p": 0.99
+    },
+    {
+      "debut": 19.02,
+      "fin": 19.22,
+      "mot": "makes",
+      "p": 1.0
+    },
+    {
+      "debut": 19.22,
+      "fin": 19.38,
+      "mot": "me",
+      "p": 1.0
+    },
+    {
+      "debut": 19.38,
+      "fin": 19.66,
+      "mot": "sick",
+      "p": 1.0
+    },
+    {
+      "debut": 19.66,
+      "fin": 19.84,
+      "mot": "to",
+      "p": 1.0
+    },
+    {
+      "debut": 19.84,
+      "fin": 19.98,
+      "mot": "look",
+      "p": 1.0
+    },
+    {
+      "debut": 19.98,
+      "fin": 20.14,
+      "mot": "at",
+      "p": 1.0
+    },
+    {
+      "debut": 20.14,
+      "fin": 20.3,
+      "mot": "him.",
+      "p": 1.0
+    },
+    {
+      "debut": 20.56,
+      "fin": 20.8,
+      "mot": "Don't",
+      "p": 0.99
+    },
+    {
+      "debut": 20.8,
+      "fin": 21.06,
+      "mot": "touch",
+      "p": 1.0
+    },
+    {
+      "debut": 21.06,
+      "fin": 21.2,
+      "mot": "our",
+      "p": 1.0
+    },
+    {
+      "debut": 21.2,
+      "fin": 21.44,
+      "mot": "toys,",
+      "p": 1.0
+    },
+    {
+      "debut": 21.58,
+      "fin": 21.86,
+      "mot": "Honda.",
+      "p": 0.98
+    },
+    {
+      "debut": 22.28,
+      "fin": 22.66,
+      "mot": "Dad",
+      "p": 0.99
+    },
+    {
+      "debut": 22.66,
+      "fin": 22.88,
+      "mot": "says",
+      "p": 0.99
+    },
+    {
+      "debut": 22.88,
+      "fin": 23.08,
+      "mot": "you",
+      "p": 0.99
+    },
+    {
+      "debut": 23.08,
+      "fin": 23.38,
+      "mot": "belong",
+      "p": 1.0
+    },
+    {
+      "debut": 23.38,
+      "fin": 23.54,
+      "mot": "in",
+      "p": 1.0
+    },
+    {
+      "debut": 23.54,
+      "fin": 23.68,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 23.68,
+      "fin": 24.04,
+      "mot": "fucking",
+      "p": 0.98
+    },
+    {
+      "debut": 24.04,
+      "fin": 24.46,
+      "mot": "scrap",
+      "p": 0.98
+    },
+    {
+      "debut": 24.46,
+      "fin": 24.9,
+      "mot": "yard.",
+      "p": 0.62
+    },
+    {
+      "debut": 25.2,
+      "fin": 25.72,
+      "mot": "You",
+      "p": 0.92
+    },
+    {
+      "debut": 25.72,
+      "fin": 25.88,
+      "mot": "will",
+      "p": 0.99
+    },
+    {
+      "debut": 25.88,
+      "fin": 26.22,
+      "mot": "never",
+      "p": 0.94
+    },
+    {
+      "debut": 26.22,
+      "fin": 26.5,
+      "mot": "be",
+      "p": 1.0
+    },
+    {
+      "debut": 26.5,
+      "fin": 26.7,
+      "mot": "one",
+      "p": 1.0
+    },
+    {
+      "debut": 26.7,
+      "fin": 26.86,
+      "mot": "of",
+      "p": 1.0
+    },
+    {
+      "debut": 26.86,
+      "fin": 27.1,
+      "mot": "us!",
+      "p": 1.0
+    },
+    {
+      "debut": 27.92,
+      "fin": 28.4,
+      "mot": "You",
+      "p": 0.11
+    },
+    {
+      "debut": 28.4,
+      "fin": 28.58,
+      "mot": "are",
+      "p": 0.87
+    },
+    {
+      "debut": 28.58,
+      "fin": 28.68,
+      "mot": "a",
+      "p": 0.96
+    },
+    {
+      "debut": 28.68,
+      "fin": 29.04,
+      "mot": "cheap,",
+      "p": 0.98
+    },
+    {
+      "debut": 29.28,
+      "fin": 29.74,
+      "mot": "worthless",
+      "p": 1.0
+    },
+    {
+      "debut": 29.74,
+      "fin": 30.32,
+      "mot": "mistake!",
+      "p": 0.98
+    },
+    {
+      "debut": 30.78,
+      "fin": 31.02,
+      "mot": "Get",
+      "p": 0.96
+    },
+    {
+      "debut": 31.02,
+      "fin": 31.16,
+      "mot": "the",
+      "p": 1.0
+    },
+    {
+      "debut": 31.16,
+      "fin": 31.48,
+      "mot": "fuck",
+      "p": 0.92
+    },
+    {
+      "debut": 31.48,
+      "fin": 31.66,
+      "mot": "out",
+      "p": 0.77
+    },
+    {
+      "debut": 31.66,
+      "fin": 31.74,
+      "mot": "of",
+      "p": 0.99
+    },
+    {
+      "debut": 31.74,
+      "fin": 31.86,
+      "mot": "my",
+      "p": 1.0
+    },
+    {
+      "debut": 31.86,
+      "fin": 32.2,
+      "mot": "sight!",
+      "p": 0.98
+    },
+    {
+      "debut": 32.74,
+      "fin": 33.14,
+      "mot": "Don't",
+      "p": 0.97
+    },
+    {
+      "debut": 33.14,
+      "fin": 33.38,
+      "mot": "listen",
+      "p": 1.0
+    },
+    {
+      "debut": 33.38,
+      "fin": 33.52,
+      "mot": "to",
+      "p": 1.0
+    },
+    {
+      "debut": 33.52,
+      "fin": 33.68,
+      "mot": "that",
+      "p": 1.0
+    },
+    {
+      "debut": 33.68,
+      "fin": 34.08,
+      "mot": "arrogant",
+      "p": 0.99
+    },
+    {
+      "debut": 34.08,
+      "fin": 34.62,
+      "mot": "bastard,",
+      "p": 0.96
+    },
+    {
+      "debut": 34.78,
+      "fin": 34.86,
+      "mot": "my",
+      "p": 0.99
+    },
+    {
+      "debut": 34.86,
+      "fin": 35.12,
+      "mot": "boy.",
+      "p": 0.99
+    },
+    {
+      "debut": 35.72,
+      "fin": 35.96,
+      "mot": "Let",
+      "p": 0.99
+    },
+    {
+      "debut": 35.96,
+      "fin": 36.14,
+      "mot": "him",
+      "p": 1.0
+    },
+    {
+      "debut": 36.14,
+      "fin": 36.42,
+      "mot": "yell.",
+      "p": 1.0
+    },
+    {
+      "debut": 36.82,
+      "fin": 37.12,
+      "mot": "You",
+      "p": 1.0
+    },
+    {
+      "debut": 37.12,
+      "fin": 37.28,
+      "mot": "might",
+      "p": 0.99
+    },
+    {
+      "debut": 37.28,
+      "fin": 37.48,
+      "mot": "not",
+      "p": 1.0
+    },
+    {
+      "debut": 37.48,
+      "fin": 37.72,
+      "mot": "have",
+      "p": 1.0
+    },
+    {
+      "debut": 37.72,
+      "fin": 37.88,
+      "mot": "their",
+      "p": 0.99
+    },
+    {
+      "debut": 37.88,
+      "fin": 38.26,
+      "mot": "luxury",
+      "p": 0.99
+    },
+    {
+      "debut": 38.26,
+      "fin": 38.66,
+      "mot": "badge,",
+      "p": 1.0
+    },
+    {
+      "debut": 39.22,
+      "fin": 39.48,
+      "mot": "but",
+      "p": 0.95
+    },
+    {
+      "debut": 39.48,
+      "fin": 39.6,
+      "mot": "you",
+      "p": 0.99
+    },
+    {
+      "debut": 39.6,
+      "fin": 39.72,
+      "mot": "have",
+      "p": 1.0
+    },
+    {
+      "debut": 39.72,
+      "fin": 39.84,
+      "mot": "an",
+      "p": 1.0
+    },
+    {
+      "debut": 39.84,
+      "fin": 40.1,
+      "mot": "engine",
+      "p": 0.99
+    },
+    {
+      "debut": 40.1,
+      "fin": 40.36,
+      "mot": "never",
+      "p": 0.45
+    },
+    {
+      "debut": 40.36,
+      "fin": 40.68,
+      "mot": "dies.",
+      "p": 1.0
+    },
+    {
+      "debut": 41.64,
+      "fin": 41.86,
+      "mot": "You",
+      "p": 0.99
+    },
+    {
+      "debut": 41.86,
+      "fin": 41.98,
+      "mot": "are",
+      "p": 0.99
+    },
+    {
+      "debut": 41.98,
+      "fin": 42.32,
+      "mot": "reliable,",
+      "p": 0.94
+    },
+    {
+      "debut": 42.72,
+      "fin": 42.74,
+      "mot": "all",
+      "p": 0.89
+    },
+    {
+      "debut": 42.74,
+      "fin": 42.84,
+      "mot": "of",
+      "p": 0.98
+    },
+    {
+      "debut": 42.84,
+      "fin": 42.98,
+      "mot": "these",
+      "p": 0.99
+    },
+    {
+      "debut": 42.98,
+      "fin": 43.62,
+      "mot": "pretentious",
+      "p": 0.99
+    },
+    {
+      "debut": 43.62,
+      "fin": 44.16,
+      "mot": "fucks.",
+      "p": 0.99
+    },
+    {
+      "debut": 44.36,
+      "fin": 44.58,
+      "mot": "He",
+      "p": 0.98
+    },
+    {
+      "debut": 44.58,
+      "fin": 44.72,
+      "mot": "is",
+      "p": 0.99
+    },
+    {
+      "debut": 44.72,
+      "fin": 44.96,
+      "mot": "right.",
+      "p": 1.0
+    },
+    {
+      "debut": 45.64,
+      "fin": 45.84,
+      "mot": "I",
+      "p": 1.0
+    },
+    {
+      "debut": 45.84,
+      "fin": 45.96,
+      "mot": "am",
+      "p": 0.99
+    },
+    {
+      "debut": 45.96,
+      "fin": 46.18,
+      "mot": "done",
+      "p": 0.99
+    },
+    {
+      "debut": 46.18,
+      "fin": 46.6,
+      "mot": "crying.",
+      "p": 1.0
+    },
+    {
+      "debut": 47.36,
+      "fin": 47.84,
+      "mot": "It",
+      "p": 0.99
+    },
+    {
+      "debut": 47.84,
+      "fin": 47.96,
+      "mot": "is",
+      "p": 0.96
+    },
+    {
+      "debut": 47.96,
+      "fin": 48.16,
+      "mot": "time",
+      "p": 1.0
+    },
+    {
+      "debut": 48.16,
+      "fin": 48.32,
+      "mot": "to",
+      "p": 1.0
+    },
+    {
+      "debut": 48.32,
+      "fin": 48.5,
+      "mot": "show",
+      "p": 1.0
+    },
+    {
+      "debut": 48.5,
+      "fin": 48.7,
+      "mot": "these",
+      "p": 1.0
+    },
+    {
+      "debut": 48.7,
+      "fin": 49.02,
+      "mot": "rich",
+      "p": 1.0
+    },
+    {
+      "debut": 49.02,
+      "fin": 49.46,
+      "mot": "assholes",
+      "p": 0.97
+    },
+    {
+      "debut": 49.46,
+      "fin": 49.68,
+      "mot": "what",
+      "p": 0.99
+    },
+    {
+      "debut": 49.68,
+      "fin": 49.8,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 49.8,
+      "fin": 50.04,
+      "mot": "real",
+      "p": 0.99
+    },
+    {
+      "debut": 50.04,
+      "fin": 50.4,
+      "mot": "engine",
+      "p": 1.0
+    },
+    {
+      "debut": 50.4,
+      "fin": 50.62,
+      "mot": "looks",
+      "p": 1.0
+    },
+    {
+      "debut": 50.62,
+      "fin": 50.96,
+      "mot": "like.",
+      "p": 1.0
+    },
+    {
+      "debut": 51.12,
+      "fin": 51.46,
+      "mot": "Okay,",
+      "p": 0.88
+    },
+    {
+      "debut": 51.82,
+      "fin": 52.02,
+      "mot": "first",
+      "p": 0.95
+    },
+    {
+      "debut": 52.02,
+      "fin": 52.26,
+      "mot": "day",
+      "p": 0.99
+    },
+    {
+      "debut": 52.26,
+      "fin": 52.38,
+      "mot": "of",
+      "p": 1.0
+    },
+    {
+      "debut": 52.38,
+      "fin": 52.6,
+      "mot": "hell.",
+      "p": 0.83
+    },
+    {
+      "debut": 53.36,
+      "fin": 53.84,
+      "mot": "Let's",
+      "p": 0.99
+    },
+    {
+      "debut": 53.84,
+      "fin": 53.94,
+      "mot": "get",
+      "p": 1.0
+    },
+    {
+      "debut": 53.94,
+      "fin": 54.14,
+      "mot": "this",
+      "p": 1.0
+    },
+    {
+      "debut": 54.14,
+      "fin": 54.38,
+      "mot": "shit",
+      "p": 0.99
+    },
+    {
+      "debut": 54.38,
+      "fin": 54.62,
+      "mot": "over",
+      "p": 1.0
+    },
+    {
+      "debut": 54.62,
+      "fin": 54.92,
+      "mot": "with.",
+      "p": 1.0
+    },
+    {
+      "debut": 55.62,
+      "fin": 56.14,
+      "mot": "Holy",
+      "p": 0.51
+    },
+    {
+      "debut": 56.14,
+      "fin": 56.58,
+      "mot": "shit,",
+      "p": 0.89
+    },
+    {
+      "debut": 56.74,
+      "fin": 56.88,
+      "mot": "look!",
+      "p": 0.99
+    },
+    {
+      "debut": 57.4,
+      "fin": 57.48,
+      "mot": "Is",
+      "p": 0.97
+    },
+    {
+      "debut": 57.48,
+      "fin": 57.64,
+      "mot": "that",
+      "p": 1.0
+    },
+    {
+      "debut": 57.64,
+      "fin": 57.74,
+      "mot": "a",
+      "p": 1.0
+    },
+    {
+      "debut": 57.74,
+      "fin": 58.14,
+      "mot": "fucking",
+      "p": 0.93
+    },
+    {
+      "debut": 58.14,
+      "fin": 58.58,
+      "mot": "Honda?",
+      "p": 0.97
+    },
+    {
+      "debut": 59.28,
+      "fin": 59.48,
+      "mot": "Bro,",
+      "p": 0.98
+    },
+    {
+      "debut": 59.62,
+      "fin": 59.72,
+      "mot": "did",
+      "p": 0.99
+    },
+    {
+      "debut": 59.72,
+      "fin": 59.82,
+      "mot": "you",
+      "p": 1.0
+    },
+    {
+      "debut": 59.82,
+      "fin": 59.96,
+      "mot": "get",
+      "p": 0.99
+    },
+    {
+      "debut": 59.96,
+      "fin": 60.22,
+      "mot": "lost",
+      "p": 1.0
+    },
+    {
+      "debut": 60.22,
+      "fin": 60.38,
+      "mot": "on",
+      "p": 0.99
+    },
+    {
+      "debut": 60.38,
+      "fin": 60.46,
+      "mot": "your",
+      "p": 0.99
+    },
+    {
+      "debut": 60.46,
+      "fin": 60.62,
+      "mot": "way",
+      "p": 1.0
+    },
+    {
+      "debut": 60.62,
+      "fin": 60.68,
+      "mot": "to",
+      "p": 1.0
+    },
+    {
+      "debut": 60.68,
+      "fin": 60.78,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 60.78,
+      "fin": 61.08,
+      "mot": "grocery",
+      "p": 1.0
+    },
+    {
+      "debut": 61.08,
+      "fin": 61.52,
+      "mot": "store?",
+      "p": 0.99
+    },
+    {
+      "debut": 61.94,
+      "fin": 62.36,
+      "mot": "Fucking",
+      "p": 0.85
+    },
+    {
+      "debut": 62.36,
+      "fin": 62.96,
+      "mot": "peasant.",
+      "p": 0.96
+    },
+    {
+      "debut": 63.56,
+      "fin": 63.86,
+      "mot": "Shut",
+      "p": 0.93
+    },
+    {
+      "debut": 63.86,
+      "fin": 64.0,
+      "mot": "the",
+      "p": 0.99
+    },
+    {
+      "debut": 64.0,
+      "fin": 64.26,
+      "mot": "fuck",
+      "p": 0.99
+    },
+    {
+      "debut": 64.26,
+      "fin": 64.42,
+      "mot": "up",
+      "p": 1.0
+    },
+    {
+      "debut": 64.42,
+      "fin": 64.64,
+      "mot": "before",
+      "p": 0.94
+    },
+    {
+      "debut": 64.64,
+      "fin": 64.8,
+      "mot": "I",
+      "p": 0.99
+    },
+    {
+      "debut": 64.8,
+      "fin": 65.06,
+      "mot": "total",
+      "p": 0.95
+    },
+    {
+      "debut": 65.06,
+      "fin": 65.28,
+      "mot": "your",
+      "p": 0.99
+    },
+    {
+      "debut": 65.28,
+      "fin": 65.7,
+      "mot": "expensive",
+      "p": 0.99
+    },
+    {
+      "debut": 65.7,
+      "fin": 66.08,
+      "mot": "ass.",
+      "p": 0.99
+    },
+    {
+      "debut": 66.5,
+      "fin": 66.62,
+      "mot": "My",
+      "p": 1.0
+    },
+    {
+      "debut": 66.62,
+      "fin": 66.92,
+      "mot": "maintenance",
+      "p": 1.0
+    },
+    {
+      "debut": 66.92,
+      "fin": 67.32,
+      "mot": "costs",
+      "p": 1.0
+    },
+    {
+      "debut": 67.32,
+      "fin": 67.5,
+      "mot": "are",
+      "p": 1.0
+    },
+    {
+      "debut": 67.5,
+      "fin": 67.78,
+      "mot": "low,",
+      "p": 1.0
+    },
+    {
+      "debut": 68.1,
+      "fin": 68.2,
+      "mot": "but",
+      "p": 0.99
+    },
+    {
+      "debut": 68.2,
+      "fin": 68.32,
+      "mot": "my",
+      "p": 1.0
+    },
+    {
+      "debut": 68.32,
+      "fin": 68.7,
+      "mot": "tolerance",
+      "p": 1.0
+    },
+    {
+      "debut": 68.7,
+      "fin": 68.96,
+      "mot": "for",
+      "p": 1.0
+    },
+    {
+      "debut": 68.96,
+      "fin": 69.08,
+      "mot": "your",
+      "p": 1.0
+    },
+    {
+      "debut": 69.08,
+      "fin": 69.52,
+      "mot": "bullshit",
+      "p": 0.99
+    },
+    {
+      "debut": 69.52,
+      "fin": 69.84,
+      "mot": "is",
+      "p": 1.0
+    },
+    {
+      "debut": 69.84,
+      "fin": 70.18,
+      "mot": "zero.",
+      "p": 0.97
+    },
+    {
+      "debut": 70.9,
+      "fin": 71.26,
+      "mot": "Whoa,",
+      "p": 0.76
+    },
+    {
+      "debut": 71.46,
+      "fin": 71.68,
+      "mot": "bro,",
+      "p": 0.93
+    },
+    {
+      "debut": 71.94,
+      "fin": 72.2,
+      "mot": "chill.",
+      "p": 1.0
+    },
+    {
+      "debut": 72.78,
+      "fin": 72.92,
+      "mot": "You",
+      "p": 1.0
+    },
+    {
+      "debut": 72.92,
+      "fin": 73.04,
+      "mot": "don't",
+      "p": 1.0
+    },
+    {
+      "debut": 73.04,
+      "fin": 73.14,
+      "mot": "have",
+      "p": 1.0
+    },
+    {
+      "debut": 73.14,
+      "fin": 73.24,
+      "mot": "to",
+      "p": 1.0
+    },
+    {
+      "debut": 73.24,
+      "fin": 73.36,
+      "mot": "be",
+      "p": 1.0
+    },
+    {
+      "debut": 73.36,
+      "fin": 73.54,
+      "mot": "so",
+      "p": 1.0
+    },
+    {
+      "debut": 73.54,
+      "fin": 73.92,
+      "mot": "psycho.",
+      "p": 0.95
+    },
+    {
+      "debut": 74.42,
+      "fin": 74.52,
+      "mot": "We",
+      "p": 1.0
+    },
+    {
+      "debut": 74.52,
+      "fin": 74.62,
+      "mot": "were",
+      "p": 0.99
+    },
+    {
+      "debut": 74.62,
+      "fin": 74.78,
+      "mot": "just",
+      "p": 1.0
+    },
+    {
+      "debut": 74.78,
+      "fin": 75.1,
+      "mot": "joking",
+      "p": 1.0
+    },
+    {
+      "debut": 75.1,
+      "fin": 75.54,
+      "mot": "around.",
+      "p": 1.0
+    }
+  ]
+}

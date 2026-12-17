@@ -1,0 +1,176 @@
+{
+  "_lisez_moi": "Reproduction fidèle de la vidéo 7651705196229250336. identite = recopiée dans chaque prompt image (portrait joint) ; adn = portrait ; voix = recopiée mot pour mot dans chaque prompt Grok ; etiquette = comment Grok désigne le personnage. Personnages limités à 6 (contrôle nb_persos_max) : bébé Honda, Honda à 3 ans, petit frère Audi, médecin Rolls-Royce et élèves Mercedes sont des figurants décrits dans les plans (fiches dans REPRODUCTION.md).",
+  "univers": {
+    "casting": "creatures",
+    "rendu": "3d_realiste",
+    "regle": "Tous les personnages et tous les figurants sont des humanoïdes en métal chromé argenté poli, chacun avec le logo de sa marque automobile en relief sur le front ; aucun humain de chair, aucun animal, aucune voiture roulante.",
+    "figurants": "figurants humanoïdes en métal chromé, chacun avec un logo de marque automobile sur le front"
+  },
+  "style": "Image 3D cinématographique au rendu réaliste haut de gamme : humanoïdes entièrement en métal chromé argenté poli (visage, crâne lisse et chauve, mains articulées en métal), reflets réalistes de l'éclairage sur le métal, rayures et micro-reflets visibles, le logo de la marque automobile de chaque personnage en relief net sur le front ; vêtements en vrais tissus détaillés (laine, velours, satin, coton) ; expressions faciales très marquées et lisibles (sourcils métalliques, rides gravées, larmes de mercure argenté) ; décors de luxe très détaillés (marbre, boiseries, cuir, lustres, skyline de nuit), lumière de cinéma contrastée et chaude, profondeur de champ. Jamais cartoon plat, jamais photo d'humain réel.",
+  "personnages": [
+    {
+      "id": "bmw_pere",
+      "nom": "le père BMW",
+      "nature": "homme de 45 ans en métal chromé",
+      "etiquette": "l'homme chromé au logo BMW",
+      "identite": "Homme de 45 ans en métal chromé argenté poli, tête ovale très lisse et chauve un peu trop grosse pour le corps, logo BMW rond bleu et blanc en relief au milieu du front, sourcils métalliques épais toujours froncés, mâchoire carrée crispée.",
+      "signature": [
+        "logo BMW rond bleu et blanc sur le front",
+        "costume noir cintré et cravate noire fine"
+      ],
+      "adn": "Homme de 45 ans entièrement en métal chromé argenté poli, tête ovale très lisse et chauve un peu trop grosse pour son corps, logo BMW rond bleu et blanc en relief au milieu du front, sourcils métalliques épais et froncés, petits yeux durs, nez droit, mâchoire carrée crispée, mains articulées en métal brillant",
+      "tenues": {
+        "base": "costume noir cintré, chemise blanche, cravate noire fine"
+      },
+      "voix": "voix d'homme de 45 ans, grave et sèche, accent parisien neutre, débit rapide et tranchant",
+      "jeu_vocal": "hurle, postillonne, crache les mots ; jamais un mot doux (à écrire dans l'emotion des répliques)",
+      "caractere": "père riche et arrogant, obsédé par le prestige de sa marque, méprise tout ce qui est populaire",
+      "objectif": "un héritier BMW digne de la lignée",
+      "secret": "aucun dans cet épisode",
+      "tics": [
+        "pointe l'index comme une arme",
+        "plisse le nez de dégoût",
+        "frappe du poing sur son bureau"
+      ],
+      "replique_fetiche": "Cette merde va ruiner notre héritage.",
+      "ref": "refs/bmw_pere.png"
+    },
+    {
+      "id": "audi_mere",
+      "nom": "la mère Audi",
+      "nature": "femme de 40 ans en métal chromé",
+      "etiquette": "la femme chromée au logo Audi",
+      "identite": "Femme de 40 ans en métal chromé argenté poli, carré plongeant ondulé sculpté dans le métal, logo Audi à quatre anneaux gravé sur le front, yeux en amande aux cils fins, pommettes hautes, lèvres pincées.",
+      "signature": [
+        "logo Audi à quatre anneaux sur le front",
+        "carré ondulé en métal"
+      ],
+      "adn": "Femme de 40 ans entièrement en métal chromé argenté poli, carré plongeant ondulé et brillant sculpté dans le métal, logo Audi à quatre anneaux gravé en relief sur le front, yeux en amande aux cils fins, sourcils arqués, pommettes hautes, nez fin, lèvres pincées et hautaines",
+      "tenues": {
+        "base": "chemise de nuit d'hôpital en satin argenté à col en V"
+      },
+      "voix": "voix de femme de 40 ans, médium et pincée, ton snob, débit posé",
+      "jeu_vocal": "dégoût froid, mots crachés du bout des lèvres",
+      "caractere": "épouse snob, soucieuse des apparences, aussi méprisante que son mari",
+      "objectif": "garder son rang",
+      "secret": "aucun dans cet épisode",
+      "tics": [
+        "main devant la bouche",
+        "regard en coin",
+        "détourne la tête"
+      ],
+      "replique_fetiche": "Éloigne cette horreur de moi.",
+      "ref": "refs/audi_mere.png"
+    },
+    {
+      "id": "bmw_frere",
+      "nom": "le grand frère BMW",
+      "nature": "garçon de 7 ans en métal chromé",
+      "etiquette": "le petit garçon chromé au logo BMW en blazer bleu marine",
+      "identite": "Garçon de 7 ans en métal chromé argenté poli, grosse tête ronde et chauve, logo BMW rond bleu et blanc sur le front, sourire narquois, blazer de velours bleu marine sur chemise blanche.",
+      "signature": [
+        "logo BMW sur le front",
+        "blazer de velours bleu marine"
+      ],
+      "adn": "Garçon de 7 ans entièrement en métal chromé argenté poli, grosse tête ronde et chauve, logo BMW rond bleu et blanc en relief sur le front, grands yeux moqueurs, petit nez retroussé, sourire narquois de petit prince",
+      "tenues": {
+        "base": "blazer de velours bleu marine, chemise blanche, pantalon gris, mocassins noirs"
+      },
+      "voix": "voix de garçon de 7 ans, aiguë et capricieuse, débit rapide",
+      "caractere": "enfant gâté qui répète le mépris de son père",
+      "objectif": "garder les jouets dorés pour lui",
+      "secret": "aucun",
+      "tics": [
+        "pointe du doigt",
+        "met les poings sur les hanches",
+        "ricane"
+      ],
+      "replique_fetiche": "Touche pas à nos jouets.",
+      "ref": "refs/bmw_frere.png"
+    },
+    {
+      "id": "rolls_papy",
+      "nom": "le grand-père Rolls-Royce",
+      "nature": "homme de 75 ans en métal chromé",
+      "etiquette": "le vieil homme chromé au logo Rolls-Royce en smoking",
+      "identite": "Homme de 75 ans en métal chromé argenté patiné, crâne chauve, rides profondes gravées dans le métal, logo Rolls-Royce à double R encadré en relief sur le front, grandes oreilles, regard doux, smoking noir et nœud papillon.",
+      "signature": [
+        "logo Rolls-Royce à double R encadré sur le front",
+        "smoking noir et nœud papillon noir"
+      ],
+      "adn": "Homme de 75 ans entièrement en métal chromé argenté légèrement patiné, crâne chauve, rides profondes gravées dans le métal du front et des joues, logo Rolls-Royce à double R encadré en relief sur le front, grandes oreilles, nez long, regard doux et fatigué, grandes mains ridées en métal",
+      "tenues": {
+        "base": "smoking noir à revers satinés, chemise blanche plissée, nœud papillon noir"
+      },
+      "voix": "voix d'homme de 75 ans, très grave, chaude et rocailleuse, débit lent",
+      "jeu_vocal": "tendre, presque un murmure, ferme quand il parle des autres",
+      "caractere": "patriarche de la famille, vieux luxe silencieux, le seul qui voit la valeur de Honda",
+      "objectif": "que son petit-fils ne se brise pas",
+      "secret": "aucun dans cet épisode",
+      "tics": [
+        "pose la main sur la tête de l'enfant",
+        "colle sa joue contre son crâne",
+        "parle sans hausser la voix"
+      ],
+      "replique_fetiche": "T'as un moteur qui meurt jamais.",
+      "ref": "refs/rolls_papy.png"
+    },
+    {
+      "id": "honda",
+      "nom": "le fils Honda",
+      "nature": "garçon de 13 ans en métal chromé",
+      "etiquette": "le garçon chromé au logo Honda rouge",
+      "identite": "Garçon de 13 ans en métal chromé argenté poli, mince, crâne lisse et chauve, logo Honda en H rouge vif en relief au milieu du front, grands yeux clairs, sourcils droits, mâchoire fine.",
+      "signature": [
+        "logo Honda en H rouge vif sur le front"
+      ],
+      "adn": "Garçon de 13 ans entièrement en métal chromé argenté poli, silhouette mince, crâne lisse et chauve, logo Honda en H rouge vif en relief au milieu du front, grands yeux clairs et tristes, sourcils droits, nez fin, mâchoire fine, mains articulées en métal",
+      "tenues": {
+        "base": "uniforme d'école privée : pull sans manches marron col en V brodé d'un écusson doré, chemise grise, cravate rayée bleu marine et argent, pantalon gris, chaussures noires, sac à dos kaki",
+        "sweat": "sweat à capuche bleu marine uni, jean foncé"
+      },
+      "voix": "voix de garçon de 13 ans, basse pour son âge et posée, débit lent",
+      "jeu_vocal": "enfant : larmes muettes ; ado : voix basse, menace froide, jamais de cri",
+      "caractere": "rejeté depuis sa naissance, encaisse en silence puis décide de ne plus pleurer ; calme et dangereux quand on le pousse",
+      "objectif": "prouver à ces riches ce que vaut un vrai moteur",
+      "secret": "aucun",
+      "tics": [
+        "serre la mâchoire",
+        "baisse les yeux puis les relève lentement",
+        "attrape le doigt qu'on pointe sur lui"
+      ],
+      "replique_fetiche": "Ma patience pour tes conneries est à zéro.",
+      "ref": "refs/honda.png",
+      "refs_tenues": {
+        "sweat": "refs/honda-sweat.png"
+      }
+    },
+    {
+      "id": "porsche",
+      "nom": "le fils Porsche",
+      "nature": "garçon de 14 ans en métal chromé",
+      "etiquette": "le garçon chromé au blason Porsche",
+      "identite": "Garçon de 14 ans en métal chromé argenté poli, grand et dégingandé, crâne chauve un peu allongé, blason Porsche en couleurs (rouge, noir, or) en relief sur le front, grand sourire moqueur, oreilles décollées.",
+      "signature": [
+        "blason Porsche rouge noir et or sur le front",
+        "uniforme : pull marron sans manches et cravate rayée"
+      ],
+      "adn": "Garçon de 14 ans entièrement en métal chromé argenté poli, grand et dégingandé, crâne chauve un peu allongé, blason Porsche en couleurs rouge, noir et or en relief sur le front, yeux plissés de moquerie, grand sourire aux dents de métal, oreilles décollées",
+      "tenues": {
+        "base": "uniforme d'école privée : pull sans manches marron foncé col en V, chemise gris clair, cravate rayée bleu marine et argent, pantalon gris anthracite, chaussures noires"
+      },
+      "voix": "voix de garçon de 14 ans, nasillarde et moqueuse, débit rapide",
+      "jeu_vocal": "ricane entre les mots ; à la fin, panique et rétropédale",
+      "caractere": "caïd de la classe, fils de riche qui humilie les nouveaux, lâche dès qu'on lui résiste",
+      "objectif": "rester le roi de l'Académie",
+      "secret": "aucun",
+      "tics": [
+        "pointe du doigt",
+        "se cache la bouche pour rire",
+        "lève les mains en reculant"
+      ],
+      "replique_fetiche": "Sale pauvre.",
+      "ref": "refs/porsche.png"
+    }
+  ]
+}
